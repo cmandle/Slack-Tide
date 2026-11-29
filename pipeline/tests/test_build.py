@@ -85,7 +85,14 @@ def test_build_writes_pages_and_reads_config(data, tmp_path):
     assert 'id="category"' not in html and 'id="section"' not in html   # removed 2026-11-08; tiles and tabs replace them
     assert '<a class="tab" href="groups/">' in html and "Volunteer opportunities" not in html
     assert 'data-source="viva-fall-river"' in html and 'class="card-prov" title="Viva Fall River">Read by a person' in html
-    assert "Tide data unavailable" in html and 'data-state="unavailable"' in html
+    assert 'class="tide"' not in html and "Tide data unavailable" not in html and '<div class="hero">' in html   # the panel is parked (build.SHOW_TIDE)
+    # The logo is the wordmark: drawn in the header of every page, at its resting level when there is no tide data.
+    rest_bar, rest_water = build.logo_place(config.TIDE_LOGO_REST)
+    assert '<a class="wordmark" href="" aria-label="Slack Tide, home"><svg class="logo"' in html and 'id="logo-tide"' not in html
+    assert f'<rect class="logo-water" x="0" y="{rest_water:.2f}"' in html and f'y="{rest_bar:.2f}"' in html and "family=Inter" in html
+    # tide dissolves into time on hover: the i is drawn once, and "de" and "me" start at the same place after it.
+    assert f'<text x="{build.LOGO_X_REST:.2f}" y="{build.LOGO_BASE2}" class="logo-text logo-de"' in html and "text=sackidem" in html
+    assert f'<text x="{build.LOGO_X_REST:.2f}" y="{build.LOGO_BASE2}" class="logo-text logo-me"' in html and ">me</text>" in html
     assert "Too far out" in html and "Already over" not in html   # no horizon on upcoming events
     assert "Waiting for review" not in html and "Rejected gig" not in html   # decision 11: only approved series publish
     assert r["published"] == 7 and r["pending"] == 1
@@ -220,6 +227,22 @@ def test_repository_art_and_icons_cover_every_category():
     for base in (build.DESIGN / "reference" / "icons", build.ASSETS / "icons"):
         assert {p.stem for p in base.glob("*.svg")} == {c.lower() for c in config.CATEGORIES} | {"all"}
 
+def test_logo_crossbar_rides_low_water_then_rests():
+    lo, hi = config.TIDE_LOGO_RANGE
+    rest = build.LOGO_BAR_REST
+    low_bar, low_water = build.logo_place(lo)
+    assert low_bar == build.LOGO_BASE2 - build.LOGO_BAR and low_bar > rest       # at the foot of the staff, on tide's baseline
+    a_bar, a_water = build.logo_place(0.3)
+    b_bar, b_water = build.logo_place(0.8)
+    assert rest < b_bar < a_bar and abs((a_water - a_bar) - build.LOGO_BAR / 2) < 1e-9   # rising with the water, centred on it
+    for ft in (1.5, 3.0, hi, hi + 2):
+        bar, water = build.logo_place(ft)
+        assert bar == rest and water < rest                                       # the bar stays where a t wears it; the water goes on
+    assert build.logo_place(hi)[1] == build.logo_place(hi + 2)[1] > build.LOGO_TOP   # and stops short of the staff's top
+    assert "h" in build.logo_marks(*build.logo_place(lo)) and build.logo_marks(build.LOGO_TOP, build.LOGO_TOP) == ""
+    levels = {"levels": [{"t": "2098-12-31 11:30", "v": 2.0}, {"t": "2098-12-31 12:30", "v": 3.0}]}
+    assert build.tide_level_at(levels, NOW) == 2.5 and build.tide_level_at(levels, NOW + timedelta(hours=2)) is None
+
 def test_tide_parse_and_freshness(tmp_path):
     hilo = tide.parse_predictions(fixture_text("coops_hilo.json"))
     assert hilo[0] == {"t": "2098-12-31 01:57", "v": 3.37, "type": "H"} and len(hilo) == 8
@@ -234,7 +257,8 @@ def test_tide_parse_and_freshness(tmp_path):
     assert tide.load(p, now=fresh + timedelta(hours=25)) is None
     assert tide.load(tmp_path / "missing.json") is None
 
-def test_tide_panel_renders_staff_and_readings(data, tmp_path):
+def test_tide_panel_renders_staff_and_readings(data, tmp_path, monkeypatch):
+    monkeypatch.setattr(build, "SHOW_TIDE", True)   # parked on the live site; the panel must still work when switched back on
     hilo = tide.parse_predictions(fixture_text("coops_hilo.json"))
     payload = {"station": "8447386", "station_name": "Fall River", "datum": "MLLW", "units": "ft",
                "fetched_at": NOW.astimezone(timezone.utc).isoformat(), "hilo": hilo,
@@ -245,4 +269,12 @@ def test_tide_panel_renders_staff_and_readings(data, tmp_path):
     html = (tmp_path / "site" / "index.html").read_text(encoding="utf-8")
     assert 'class="tide-staff"' in html and "2.6 ft ↑<span class=long> rising</span>" in html
     assert "High 2:21 PM" in html and "Low 8:01 PM" in html      # the next high and low after noon
-    assert 'id="tide-data"' in html
+    assert 'id="tide-data"' in html and '<div class="hero has-tide">' in html
+    # The logo's staff stands at the same reading (2.6 ft at noon), and every page carries the predictions for site.js.
+    bar, water = build.logo_place(2.6)
+    assert f'<rect class="logo-water" x="0" y="{water:.2f}"' in html and '"levels":[[0,2.1],[30,2.6],[60,3.0]]' in html
+    about = (tmp_path / "site" / "about" / "index.html").read_text(encoding="utf-8")
+    assert 'id="logo-tide"' in about and '"utc_offset_minutes":-300' in about and '"station":"Fall River"' in about
+    monkeypatch.setattr(build, "SHOW_TIDE", False)
+    build.build(data, tmp_path / "site", now=NOW)
+    assert 'class="tide' not in (tmp_path / "site" / "index.html").read_text(encoding="utf-8")

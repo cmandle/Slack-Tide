@@ -34,7 +34,15 @@ SITE_NAME = "Slack Tide"
 REGION = "Swansea to Little Compton"
 UPCOMING_LIMIT = 60   # cards on the home page; the calendar carries the rest
 FONT_URL = "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap"
+# The logo's eight letters (slack, tide and the m of time) in Inter Extra Bold, asked for as a
+# subset of exactly those letters so the file is a few kilobytes. To be replaced by outlines drawn into the logo itself.
+LOGO_FONT_URL = "https://fonts.googleapis.com/css2?family=Inter:wght@800&text=sackidem&display=swap"
 CONTACT = "mailto:hello@slack-tide.org"
+# The tide panel is parked (2026-11-29): taken off the Today page when the tide moved into the
+# logo (see logo() below), whose staff now shows the level. Everything behind it stays in place and tested: tide.py and the ingest
+# still write data/tide.json, tide_box() draws the panel, site.css styles it and site.js keeps it
+# on the clock. Set this to True to put it back beside the heading.
+SHOW_TIDE = False
 SUMMARY_CUT = 290   # series.py keeps 300 characters; a summary this long was cut mid-sentence
 
 SECTIONS = [  # tabs; Volunteer opportunities was removed on 8 November 2026
@@ -42,7 +50,9 @@ SECTIONS = [  # tabs; Volunteer opportunities was removed on 8 November 2026
     # The tab was "Community groups & meetups" until 2026-11-22 and "Groups & meetups" until 2026-11-29, when the tab and the page heading both became "Groups".
     ("groups", "Groups", "Groups", "groups/"),
     ("about", "About", "About", "about/"),                  # added 2026-11-29
-    ("add", "Add an event", "Add an event", "add/"),          # was the "Add your event" button under the lists until 2026-11-29
+    # Was the "Add your event" button under the lists until 2026-11-29. "Add" on the phone, where
+    # the four tabs share the header's one line with the logo.
+    ("add", "Add an event", "Add", "add/"),
 ]
 LISTING_KINDS = ("events", "groups")   # the sections that hold listings: the form's "Listing type" choices
 RETIRED = ("volunteer",)  # pages an earlier build wrote; build() deletes them so the URL stops serving
@@ -285,6 +295,7 @@ def page(title: str, body: str, rel: str, description: str, generated: datetime,
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONT_URL}">
+<link rel="stylesheet" href="{LOGO_FONT_URL}">
 <link rel="stylesheet" href="{rel}assets/tokens.css?v={v}">
 {style_tags}<link rel="stylesheet" href="{rel}assets/site.css?v={v}">
 </head>
@@ -298,12 +309,95 @@ def page(title: str, body: str, rel: str, description: str, generated: datetime,
 </html>
 """
 
+# ---------------------------------------------------------------- logo
+
+# The logo (chosen 29 November 2026 from design/explorations/logo, option 6b with behaviour D):
+# slack over tide in Inter Extra Bold, one long tide staff standing as the l of slack and the stem
+# of the t of tide. The staff is a gauge for TIDE_STATION: the blue is the water, the coral bar
+# is the t's crossbar. At the lowest tides the bar rides the water, down to tide's baseline; once
+# it reaches the height where a t wears its crossbar it stays, and the water goes on up the staff
+# alone. site.js keeps the level on the clock from the predictions embedded beside the drawing.
+# Units are hundredths of the font size; slack's baseline is y = 0.
+LOGO_XH, LOGO_ASC, LOGO_LEAD = 54.6, 75.6, 13.0      # Inter's x-height and ascender; the air between the lines
+LOGO_STEM, LOGO_BAR, LOGO_ARM_L, LOGO_ARM_R = 14.5, 10.5, 13.0, 15.0
+LOGO_BASE2 = LOGO_ASC + LOGO_LEAD                     # tide's baseline
+LOGO_TOP, LOGO_BOTTOM = -LOGO_ASC, LOGO_BASE2         # the staff
+LOGO_BAR_REST = LOGO_BASE2 - LOGO_XH                  # the crossbar where a t wears it
+LOGO_MARKS = 12
+LOGO_VIEWBOX = "-63 -78 270 169"
+# On hover tide dissolves into time: slack time. Both words are set at Inter's own spacing. The
+# i is drawn once and stays put; after it the letters "de" and "me" are two pieces of text in the
+# same place, one shown at a time (site.css). time is the longer word, so the drawing is as wide
+# as time needs. LOGO_ADV_I is the i's advance width in Inter Extra Bold, in hundredths of an em
+# (measured 2026-11-29); LOGO_TRACK is the tracking.
+LOGO_ADV_I = 28.32
+LOGO_TRACK = -2.0
+LOGO_X_I = LOGO_STEM + LOGO_ARM_R - 3
+LOGO_X_REST = LOGO_X_I + LOGO_ADV_I + LOGO_TRACK       # where "de" and "me" both start
+_HEADER = {"tide": None, "now": None}                 # set by build(); head() draws the logo from it
+
+def logo_place(ft: float) -> tuple[float, float]:
+    """(top of the crossbar, top of the water) for a level in feet. site.js mirrors this."""
+    lo, hi = config.TIDE_LOGO_RANGE
+    k = max(0.0, min(1.0, (ft - lo) / (hi - lo)))
+    water = (LOGO_BASE2 - LOGO_BAR / 2) + ((LOGO_TOP + 14) - (LOGO_BASE2 - LOGO_BAR / 2)) * k
+    bar = max(LOGO_BAR_REST, min(LOGO_BASE2 - LOGO_BAR, water - LOGO_BAR / 2))
+    return bar, water
+
+def logo_marks(bar: float, water: float) -> str:
+    """Path data for the foot marks cut into the dry part of the staff."""
+    d = []
+    for i in range(1, LOGO_MARKS):
+        y = LOGO_TOP + (LOGO_BOTTOM - LOGO_TOP) * i / LOGO_MARKS
+        if y < min(bar, water) - 3:
+            d.append(f'M0 {y:.2f}h{LOGO_STEM * (0.6 if i % 2 == 0 else 0.38):.2f}')
+    return "".join(d)
+
+def tide_level_at(tide: dict | None, now: datetime | None) -> float | None:
+    """The predicted height at `now`, between the two half-hour predictions around it, or None
+    when there is no prediction for the moment."""
+    if not tide or not tide.get("levels") or now is None:
+        return None
+    local = now.replace(tzinfo=None)
+    pts = [(datetime.strptime(l["t"], "%Y-%m-%d %H:%M"), l["v"]) for l in tide["levels"]]
+    for (t0, v0), (t1, v1) in zip(pts, pts[1:]):
+        if t0 <= local <= t1 and t1 > t0:
+            return v0 + (v1 - v0) * ((local - t0) / (t1 - t0))
+    return None
+
+def logo() -> str:
+    tide, now = _HEADER["tide"], _HEADER["now"]
+    ft = tide_level_at(tide, now)
+    bar, water = logo_place(config.TIDE_LOGO_REST if ft is None else ft)
+    data = ""
+    if tide and tide.get("levels") and now is not None:
+        first = datetime.strptime(tide["levels"][0]["t"], "%Y-%m-%d %H:%M")
+        lo, hi = config.TIDE_LOGO_RANGE
+        payload = {"t0": first.strftime("%Y-%m-%dT%H:%M"), "utc_offset_minutes": int(now.utcoffset().total_seconds() // 60),
+                   "levels": [[int((datetime.strptime(l["t"], "%Y-%m-%d %H:%M") - first).total_seconds() // 60), l["v"]] for l in tide["levels"]],
+                   "lo": lo, "hi": hi, "rest": config.TIDE_LOGO_REST, "station": tide.get("station_name") or config.TIDE_STATION_NAME,
+                   "geom": {"top": LOGO_TOP, "bottom": LOGO_BOTTOM, "base2": LOGO_BASE2, "stem": LOGO_STEM, "bar": LOGO_BAR,
+                            "bar_rest": LOGO_BAR_REST, "marks": LOGO_MARKS}}
+        data = '<script type="application/json" id="logo-tide">' + json.dumps(payload, separators=(",", ":")).replace("</", "<\\/") + '</script>'
+    text = 'class="logo-text" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="100" letter-spacing="-2"'
+    return (f'<svg class="logo" viewBox="{LOGO_VIEWBOX}" role="img" aria-label="Slack Tide"><title>Slack Tide</title>'
+            f'<text x="-2.5" y="0" text-anchor="end" {text}>s</text>'
+            f'<text x="{LOGO_STEM + 1.5}" y="0" {text}>ack</text>'
+            f'<text x="{LOGO_X_I:.2f}" y="{LOGO_BASE2}" {text}>i</text>'
+            f'<text x="{LOGO_X_REST:.2f}" y="{LOGO_BASE2}" {text.replace("logo-text", "logo-text logo-de")}>de</text>'
+            f'<text x="{LOGO_X_REST:.2f}" y="{LOGO_BASE2}" {text.replace("logo-text", "logo-text logo-me")} aria-hidden="true">me</text>'
+            f'<rect class="logo-staff" x="0" y="{LOGO_TOP}" width="{LOGO_STEM}" height="{LOGO_BOTTOM - LOGO_TOP:.2f}"/>'
+            f'<rect class="logo-water" x="0" y="{water:.2f}" width="{LOGO_STEM}" height="{LOGO_BOTTOM - water:.2f}"/>'
+            f'<path class="logo-marks" d="{logo_marks(bar, water)}" fill="none"/>'
+            f'<rect class="logo-bar" x="{-LOGO_ARM_L}" y="{bar:.2f}" width="{LOGO_ARM_L + LOGO_STEM + LOGO_ARM_R}" height="{LOGO_BAR}"/>'
+            f'</svg>{data}')
+
 def head(active: str, rel: str) -> str:
     tabs = []
     for key, long, short, href in SECTIONS:
         cur = ' aria-current="page"' if key == active else ""
         tabs.append(f'<a class="tab" href="{rel}{href}"{cur}><span class="long">{esc(long)}</span><span class="short">{esc(short)}</span></a>')
-    return (f'<header class="head"><div class="brandbar"><a class="wordmark" href="{rel}">slack-tide</a></div>'
+    return (f'<header class="head"><div class="brandbar"><a class="wordmark" href="{rel}" aria-label="Slack Tide, home">{logo()}</a></div>'
             f'<nav class="tabs" aria-label="Sections">{"".join(tabs)}</nav></header>')
 
 def stickers() -> str:
@@ -411,9 +505,9 @@ def events_page(events: dict, tide: dict | None, now: datetime) -> str:
             '<main class="content" id="main">'
             # The controls lead every Events view (2026-11-29); the heading names what they produced.
             + filters(towns, "") +
-            f'<div class="hero"><div class="hero-text"><div class="hero-title"><h1>Today</h1>{stickers()}</div>'
+            f'<div class="hero{" has-tide" if SHOW_TIDE else ""}"><div class="hero-text"><div class="hero-title"><h1>Today</h1>{stickers()}</div>'
             f'<div class="dateline">{esc(dateline)}<span class="long"> · {n_towns} town{"" if n_towns == 1 else "s"}</span></div></div>'
-            + tide_box(tide, now) + '</div>' +
+            + (tide_box(tide, now) if SHOW_TIDE else "") + '</div>' +
             f'<div class="cards" aria-label="Today">{cards_html}</div>'
             f'<p class="empty" id="tonight-empty"{"" if not tonight else " hidden"}>Nothing listed for today in this view.</p>'
             f'<section class="week" aria-labelledby="week-h"><h2 id="week-h">Upcoming events</h2>'
@@ -1195,6 +1289,7 @@ def build(data_dir: Path, out: Path, now: datetime | None = None) -> dict:
     tide = tide_mod.load(data_dir / "tide.json", now=now.astimezone(timezone.utc))
     out.mkdir(parents=True, exist_ok=True)
     used = write_assets(out)
+    _HEADER.update(tide=tide, now=now)   # every page's header draws the logo at this moment's tide
     sources = source_index()
     (out / "index.html").write_text(events_page(events, tide, now), encoding="utf-8")
     groups = load_groups()

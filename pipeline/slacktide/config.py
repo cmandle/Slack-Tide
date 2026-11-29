@@ -151,6 +151,12 @@ CLOSURE_PATTERNS = [
 TIDE_STATION = "8447636"
 TIDE_STATION_NAME = "New Bedford Harbor"
 TIDE_MAX_AGE_HOURS = 24
+# The logo's staff is a tide gauge: its water runs from the foot of the staff at the first figure
+# to near the top at the second, in feet above mean lower low water at TIDE_STATION. New Bedford
+# Harbor's predictions stay inside this through the year. The third figure is the level the logo
+# shows when it has no prediction for the moment (no data, no JavaScript on a stale page).
+TIDE_LOGO_RANGE = (-0.5, 5.0)
+TIDE_LOGO_REST = 2.5
 
 # Provenance line on every published card. Sources may override with a `provenance:` key in
 # sources.yaml; the default is the human review step every record passes through.

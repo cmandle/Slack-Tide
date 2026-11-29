@@ -65,14 +65,18 @@ svg { display: block; }
 .frame::before { left: calc(var(--margin-inset) - var(--st-border-frame)); }
 .frame::after { right: calc(var(--margin-inset) - var(--st-border-frame)); }
 
-/* Header: yellow wordmark block registered on the left margin line, 2 px blue rule */
-.head { display: flex; flex-direction: column; position: relative; }
+/* Header (one line at every width since 29 November 2026): the yellow logo block registered on
+   the left margin line, the tabs to its right, and one 2 px blue rule under both. The tabs stand
+   on that rule, right justified to the content's edge. */
+.head {
+  display: flex; flex-direction: row; align-items: stretch; position: relative;
+  padding-left: calc(var(--margin-inset) - var(--st-border-frame));
+  border-bottom: var(--st-border-rule) solid var(--st-rule);
+}
 .brandbar {
   display: flex;
   align-items: stretch;
-  justify-content: space-between;
-  padding: 0 calc(var(--margin-inset) + 10px) 0 calc(var(--margin-inset) - var(--st-border-frame));
-  border-bottom: var(--st-border-rule) solid var(--st-rule);
+  flex: 0 0 auto;
   position: relative;   /* no z-index: the margin lines (z 5) paint over the yellow block */
 }
 .wordmark {
@@ -85,24 +89,46 @@ svg { display: block; }
   letter-spacing: var(--st-letterspacing-display);
 }
 .wordmark:hover { color: var(--st-ink); }
+/* The logo: slack over tide, the staff between them a tide gauge that site.js keeps on the clock.
+   Drawn by build.logo(); the colours are the tokens, the marks are cut in the block's yellow. */
+.wordmark { padding: 6px 14px; }
+.logo { display: block; height: 46px; width: auto; aspect-ratio: 270 / 169; }
+.logo-text, .logo-staff { fill: var(--st-ink); }
+.logo-water { fill: var(--st-blue); }
+.logo-bar { fill: var(--st-coral); }
+.logo-marks { stroke: var(--st-yellow); stroke-width: 2.1; }
+.logo-water, .logo-bar { transition: y 1.2s ease, height 1.2s ease; }
+/* Hover or keyboard focus: tide dissolves into time, and back on leaving. "de" and "me" lie in
+   the same place and cross-fade over 0.8 s. The dissolve is a change of opacity, not movement,
+   so it also plays for visitors who ask for reduced motion; only the water's travel stops. */
+.logo-de, .logo-me { transition: opacity 0.8s ease-in-out; }
+.logo-me { opacity: 0; }
+.wordmark:hover .logo-de, .wordmark:focus-visible .logo-de { opacity: 0; }
+.wordmark:hover .logo-me, .wordmark:focus-visible .logo-me { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .logo-water, .logo-bar { transition: none; } }
 .tabs {
   display: flex;
+  flex: 1 1 auto;
+  min-width: 0;
   align-items: flex-end;
-  gap: 4px;
-  padding: 14px calc(var(--margin-inset) - var(--st-border-frame)) 0;
+  gap: 3px;
+  /* Right justified (29 November 2026): the first tab's auto margin pushes the row to the right
+     edge and gives way when the tabs do not fit, so a narrow phone can still scroll to all of them. */
+  padding: 0 var(--content-pad) 0 8px;
   position: relative;
   z-index: 1;
   overflow-x: auto;
   scrollbar-width: none;
 }
 .tabs::-webkit-scrollbar { display: none; }
+.tab:first-child { margin-left: auto; }
 .tab {
   flex: 0 0 auto;
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 36px;
-  padding: 0 10px;
+  height: 32px;
+  padding: 0 7px;
   border: var(--st-border-tab) solid var(--st-rule);
   border-radius: var(--radius-tab);
   background: var(--st-tab-idle);
@@ -112,18 +138,28 @@ svg { display: block; }
   white-space: nowrap;
 }
 .tab[aria-current="page"] {
-  height: 40px;
-  padding: 0 16px;
+  height: 36px;
+  padding: 0 9px;
   border-bottom: 0;
   background: var(--st-green);
   font: var(--st-tab-phone);
 }
 .tab:hover { color: var(--st-ink); }
-/* Phone: the tabs stand on a second blue rule that runs margin line to margin line. */
-.head::after {
-  content: ""; display: block;
-  height: var(--st-border-rule); background: var(--st-rule);
-  margin: 0 calc(var(--margin-inset) - var(--st-border-frame) - 1px) 0 calc(var(--margin-inset) - var(--st-border-frame));
+/* Phone: four tabs beside the logo is a tight fit, so they are set small and close; the smallest
+   phones also take a smaller logo. If they still do not fit, the row scrolls. */
+@media (max-width: 699px) {
+  .tabs { gap: 2px; padding: 0 calc(var(--margin-inset) + 2px) 0 4px; }
+  .tab { padding: 0 5px; font-size: 11px; }
+  .tab[aria-current="page"] { padding: 0 8px; font-size: 12px; }
+}
+@media (max-width: 374px) {
+  .wordmark { padding: 6px 10px; }
+  .logo { height: 40px; }
+}
+/* Just past the phone the desktop tabs are a little narrower so the widest one still fits. */
+@media (min-width: 700px) and (max-width: 819px) {
+  .tabs .tab { padding: 0 12px; }
+  .tabs .tab[aria-current="page"] { padding: 0 16px; }
 }
 
 /* Content */
@@ -150,9 +186,10 @@ svg { display: block; }
 
 .hero { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; position: relative; }
 .hero-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-/* Phone: no room after the heading beside the tide panel, so the cluster takes the artboard's
-   spot at the panel's lower right corner instead of wrapping under the title. */
-.hero .stickers { position: absolute; right: 0; bottom: -10px; }
+/* Phone, with the tide panel shown (parked since 29 November 2026, build.SHOW_TIDE): no room
+   after the heading beside the panel, so the cluster takes the artboard's spot at the panel's
+   lower right corner instead of wrapping under the title. */
+.hero.has-tide .stickers { position: absolute; right: 0; bottom: -10px; }
 .hero h1 { font: var(--st-h1-phone); letter-spacing: var(--st-letterspacing-display); }
 .dateline { font: 400 11px/14px var(--st-font-mono); letter-spacing: var(--st-letterspacing-caps); text-transform: uppercase; }
 
@@ -357,16 +394,16 @@ svg { display: block; }
   body { padding: 16px 24px 32px; }
   .long { display: inline; }
   .short { display: none; }
-  /* Between the phone and 960 px the header keeps the phone's two rows (wordmark, then the tabs
-     on their own rule) at desktop sizes, because the three tabs do not fit beside the wordmark. */
-  .wordmark { padding: 14px 26px; font: var(--st-wordmark-desktop); letter-spacing: var(--st-letterspacing-display); }
-  .tabs { gap: 6px; flex-wrap: wrap; overflow: visible; }
+  .head { height: var(--st-header-height-desktop); }
+  .wordmark { padding: 8px 22px; font: var(--st-wordmark-desktop); letter-spacing: var(--st-letterspacing-display); }
+  .logo { height: 63px; }
+  .tabs { gap: 6px; padding-left: 16px; }
   .tab { height: 40px; padding: 0 18px; font: 700 14px/1 var(--st-font-sans); }
   .tab[aria-current="page"] { height: 46px; padding: 0 24px; font: var(--st-tab-desktop); }
   .content { padding-top: 28px; padding-bottom: 28px; }
   /* The artboard's cluster: three splats spread over about 136 x 56, starting just past the headline. */
   .hero-title { gap: 24px; }
-  .hero .stickers { position: relative; right: auto; bottom: auto; }
+  .hero.has-tide .stickers { position: relative; right: auto; bottom: auto; }
   .stickers { width: 140px; height: 56px; }
   .sticker-1 { left: 0; top: 0; width: 34px; height: 34px; }
   .sticker-2 { left: 42px; top: 34px; width: 22px; height: 22px; }
@@ -430,25 +467,6 @@ svg { display: block; }
   }
   .footer .towns { display: inline; }
   .footer .lead { max-width: 70ch; }
-}
-
-/* Short tab labels until the long ones fit on one tabs row. */
-@media (min-width: 700px) and (max-width: 819px) {
-  .tab .long { display: none; }
-  .tab .short { display: inline; }
-}
-
-/* Wide desktop: the artboard's 81 px header with the tabs beside the wordmark. */
-@media (min-width: 960px) {
-  .head {
-    flex-direction: row; align-items: stretch;
-    height: var(--st-header-height-desktop);
-    padding-left: calc(var(--margin-inset) - var(--st-border-frame));
-    border-bottom: var(--st-border-rule) solid var(--st-rule);
-  }
-  .head::after { display: none; }
-  .brandbar { padding: 0; border: 0; }
-  .tabs { flex: 1 1 auto; flex-wrap: nowrap; padding: 14px 20px 0 24px; }
 }
 
 /* Add an event: the form on its own tab. Same vocabulary as the controls: 1 px ink outlines,
