@@ -375,6 +375,7 @@ def logo() -> str:
         lo, hi = config.TIDE_LOGO_RANGE
         payload = {"t0": first.strftime("%Y-%m-%dT%H:%M"), "utc_offset_minutes": int(now.utcoffset().total_seconds() // 60),
                    "levels": [[int((datetime.strptime(l["t"], "%Y-%m-%d %H:%M") - first).total_seconds() // 60), l["v"]] for l in tide["levels"]],
+                   "hilo": [[int((datetime.strptime(h["t"], "%Y-%m-%d %H:%M") - first).total_seconds() // 60), h["type"]] for h in tide.get("hilo") or []],
                    "lo": lo, "hi": hi, "rest": config.TIDE_LOGO_REST, "station": tide.get("station_name") or config.TIDE_STATION_NAME,
                    "geom": {"top": LOGO_TOP, "bottom": LOGO_BOTTOM, "base2": LOGO_BASE2, "stem": LOGO_STEM, "bar": LOGO_BAR,
                             "bar_rest": LOGO_BAR_REST, "marks": LOGO_MARKS}}
@@ -392,13 +393,42 @@ def logo() -> str:
             f'<rect class="logo-bar" x="{-LOGO_ARM_L}" y="{bar:.2f}" width="{LOGO_ARM_L + LOGO_STEM + LOGO_ARM_R}" height="{LOGO_BAR}"/>'
             f'</svg>{data}')
 
+def tide_reading() -> str:
+    """The tide of the moment in words, for the About page's note: "Right now it is 1.9 ft and
+    falling; low water is at 6:35 PM." Empty when there is no prediction for the moment. site.js
+    writes the same sentence every minute from the predictions embedded with the logo."""
+    tide, now = _HEADER["tide"], _HEADER["now"]
+    ft = tide_level_at(tide, now)
+    if ft is None:
+        return ""
+    local = now.replace(tzinfo=None)
+    later = [l for l in tide["levels"] if datetime.strptime(l["t"], "%Y-%m-%d %H:%M") > local]
+    earlier = [l for l in tide["levels"] if datetime.strptime(l["t"], "%Y-%m-%d %H:%M") <= local]
+    trend = "slack"
+    if later and earlier and later[0]["v"] != earlier[-1]["v"]:
+        trend = "rising" if later[0]["v"] > earlier[-1]["v"] else "falling"
+    out = f"Right now it is {ft:.1f} ft and {trend}"
+    turn = next((h for h in tide.get("hilo") or [] if datetime.strptime(h["t"], "%Y-%m-%d %H:%M") > local), None)
+    if turn:
+        out += f'; {"high" if turn["type"] == "H" else "low"} water is at {fmt_time(datetime.strptime(turn["t"], "%Y-%m-%d %H:%M"))}'
+    return out + "."
+
+def tide_note(cls: str) -> str:
+    """The About page's aside about the logo. It is written twice, beside the logo in the header
+    where the header has room and at the foot of the page's text where it has not; site.css shows
+    one of them."""
+    station = esc((_HEADER["tide"] or {}).get("station_name") or config.TIDE_STATION_NAME)
+    return (f'<p class="{cls}">By the way, our logo reports the live tide at {station}. '
+            f'<span class="tide-reading">{esc(tide_reading())}</span></p>')
+
 def head(active: str, rel: str) -> str:
     tabs = []
     for key, long, short, href in SECTIONS:
         cur = ' aria-current="page"' if key == active else ""
         tabs.append(f'<a class="tab" href="{rel}{href}"{cur}><span class="long">{esc(long)}</span><span class="short">{esc(short)}</span></a>')
+    note = tide_note("head-note") if active == "about" else ""
     return (f'<header class="head"><div class="brandbar"><a class="wordmark" href="{rel}" aria-label="Slack Tide, home">{logo()}</a></div>'
-            f'<nav class="tabs" aria-label="Sections">{"".join(tabs)}</nav></header>')
+            f'{note}<nav class="tabs" aria-label="Sections">{"".join(tabs)}</nav></header>')
 
 def stickers() -> str:
     """Three splats in the empty space after the heading. They are laid out after the h1, so they
@@ -609,6 +639,7 @@ def about_page(now: datetime) -> str:
         ("The towns", f"{esc(towns)}."),
     ]
     prose = "".join(f'<section><h2>{esc(h)}</h2><p>{text}</p></section>' for h, text in parts)
+    prose += f'<section class="about-tide"><h2>The logo</h2>{tide_note("about-tide-note")}</section>'
     body = (head("about", rel) +
             f'<main class="content about" id="main"><div class="hero-text"><div class="hero-title"><h1>About</h1>{stickers()}</div>'
             f'<div class="dateline">{len(config.TOWNS)} towns · {esc(REGION)}</div></div>'

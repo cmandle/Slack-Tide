@@ -149,6 +149,7 @@ def test_build_writes_pages_and_reads_config(data, tmp_path):
     assert '<option value="Groups">' in add and '<option value="About">' not in add   # listing types are the two sections with listings
     about = (out / "about" / "index.html").read_text(encoding="utf-8")
     assert '<a class="tab" href="../about/" aria-current="page">' in about and "<h1>About</h1>" in about
+    assert 'our logo reports the live tide at New Bedford Harbor. <span class="tide-reading"></span>' in about   # no tide data here: the note stands, the reading is empty
     assert "read by a person" in about.lower() and "—" not in about and "robots" not in about
     for t in config.TOWNS:
         assert f'<option value="{t}">{t}</option>' in add
@@ -275,6 +276,10 @@ def test_tide_panel_renders_staff_and_readings(data, tmp_path, monkeypatch):
     assert f'<rect class="logo-water" x="0" y="{water:.2f}"' in html and '"levels":[[0,2.1],[30,2.6],[60,3.0]]' in html
     about = (tmp_path / "site" / "about" / "index.html").read_text(encoding="utf-8")
     assert 'id="logo-tide"' in about and '"utc_offset_minutes":-300' in about and '"station":"Fall River"' in about
+    # The About page says what the logo is doing, beside the logo and again in its text; other pages do not.
+    said = "By the way, our logo reports the live tide at Fall River. <span class=\"tide-reading\">Right now it is 2.6 ft and rising; high water is at 2:21 PM.</span>"
+    assert f'<p class="head-note">{said}</p><nav class="tabs"' in about and f'<p class="about-tide-note">{said}</p>' in about
+    assert "head-note" not in html and "By the way" not in html and '"hilo":[[' in about
     monkeypatch.setattr(build, "SHOW_TIDE", False)
     build.build(data, tmp_path / "site", now=NOW)
     assert 'class="tide' not in (tmp_path / "site" / "index.html").read_text(encoding="utf-8")

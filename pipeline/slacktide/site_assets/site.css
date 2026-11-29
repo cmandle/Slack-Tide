@@ -506,6 +506,17 @@ svg { display: block; }
 .about-prose h2 { font: 400 11px/14px var(--st-font-mono); letter-spacing: var(--st-letterspacing-caps); text-transform: uppercase; }
 .about-prose p { font: 400 15px/1.5 var(--st-font-sans); }
 .about-prose a { text-decoration: underline; }
+/* The note about the logo: beside the logo in the header from 1040 px, where there is room
+   between it and the tabs; below that, the last section of the page's text. */
+.head-note { display: none; }
+@media (min-width: 1040px) {
+  .head-note {
+    display: block; align-self: center; flex: 0 1 auto;
+    max-width: 44ch; margin: 0 0 0 18px;
+    font: 400 11px/16px var(--st-font-mono);
+  }
+  .about-tide { display: none !important; }
+}
 
 /* Calendar: a month at a time. Phone: a list of days, each a card in the week card's
    vocabulary (yellow date cell, list beside it), empty days left out. Desktop: the Sunday-first
