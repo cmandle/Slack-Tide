@@ -306,10 +306,16 @@ svg { display: block; }
   padding: 6px 4px; text-align: center;
 }
 .wk-day { font: 700 13px/1 var(--st-font-sans); }
+.wk-day span { display: block; white-space: nowrap; line-height: 1.15; }
 .wk-time { font: 400 10px/1.2 var(--st-font-mono); }
 .wk-body { flex: 1; min-width: 0; padding: 9px 10px; display: flex; flex-direction: column; gap: 4px; }
 .wk-title { font: 700 14px/1.2 var(--st-font-sans); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .wk-place { font: 400 10px/1.3 var(--st-font-mono); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* The description: two lines at most on the phone, three on the desktop, then an ellipsis. */
+.wk-desc {
+  font: 400 10px/1.45 var(--st-font-mono); opacity: 0.85;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
+}
 .wk-chips { display: flex; gap: 5px; margin-top: 2px; min-width: 0; }
 .wk-chip {
   font: 400 9px/1.2 var(--st-font-mono); letter-spacing: var(--st-letterspacing-caps); text-transform: uppercase;
@@ -321,6 +327,12 @@ svg { display: block; }
   writing-mode: vertical-rl; transform: rotate(180deg); overflow: hidden; white-space: nowrap;
   font: 400 9px/1 var(--st-font-mono); letter-spacing: 0.08em; text-transform: uppercase;
 }
+.week-show {
+  align-self: stretch; height: 40px; cursor: pointer;
+  background: var(--st-paper); color: var(--st-ink); border: var(--st-border-card) solid var(--st-ink);
+  font: 500 11px/1 var(--st-font-mono); letter-spacing: var(--st-letterspacing-caps); text-transform: uppercase;
+}
+.week-show:hover { background: var(--st-yellow); }
 .week-more { align-self: flex-start; font: 400 11px/28px var(--st-font-mono); text-decoration: underline; }
 
 /* Organiser call to action and footer */
@@ -405,6 +417,9 @@ svg { display: block; }
   .wk-body { padding: 12px 14px; gap: 5px; }
   .wk-title { font-size: 15px; }
   .wk-place { font-size: 11px; }
+  .wk-day span { display: inline; }
+  .wk-desc { font-size: 11px; -webkit-line-clamp: 3; line-clamp: 3; }
+  .week-show { align-self: flex-start; padding: 0 18px; font-size: 12px; }
   .wk-chips { gap: 6px; margin-top: 3px; }
   .wk-chip { font-size: 10px; padding: 3px 8px; }
   .wk-band { flex-basis: var(--st-week-band-w); font-size: 10px; }
