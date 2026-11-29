@@ -30,7 +30,8 @@ def data(tmp_path):
         series("Tonight gig", [today.replace(hour=19, minute=30)]),
         series("Already over", [today.replace(hour=8)]),
         series("Weekly bingo", [today - timedelta(days=5), today + timedelta(days=2, hours=18), today + timedelta(days=9, hours=18)],
-               town="Tiverton", category="Community", cadence="weekly", source="town-tiverton"),
+               town="Tiverton", category="Community", cadence="weekly", source="town-tiverton",
+               summary="Weekly bingo: Cards and prizes at the senior center."),
         series("Next weekend fair", [today + timedelta(days=4)], town="Dartmouth", category="Seasonal", all_day=True, source="dnrt"),
         series("Too far out", [today + timedelta(days=8)]),
         series("Unclassified talk", [today + timedelta(days=1, hours=10)], category="", town="Little Compton", source="brownell-library"),
@@ -46,19 +47,25 @@ def data(tmp_path):
     (tmp_path / "events.json").write_text(json.dumps(payload), encoding="utf-8")
     return tmp_path
 
-def test_select_tonight_and_week(data):
+def test_select_tonight_and_upcoming(data):
     events = build.load_events(data / "events.json")
-    tonight, week = build.select(build.published(events["series"]), NOW)
+    tonight, upcoming = build.select(build.published(events["series"]), NOW)
     assert [r["series"]["title"] for r in tonight] == ["Tonight gig", "Gallery jazz"]
-    titles = {d: [r["series"]["title"] for r in rows] for d, rows in week.items() if rows}
-    assert len(week) == 7 and set(sum(titles.values(), [])) == {"Weekly bingo", "Next weekend fair", "Unclassified talk"}
-    bingo_day = next(d for d, t in titles.items() if "Weekly bingo" in t)
-    assert bingo_day == (NOW + timedelta(days=2)).date()   # the next occurrence, not the past one, and only once
+    # Every later series, soonest first, with no horizon: the one eight days out is in the list.
+    assert [r["series"]["title"] for r in upcoming] == ["Unclassified talk", "Weekly bingo", "Next weekend fair", "Too far out"]
+    bingo = next(r for r in upcoming if r["series"]["title"] == "Weekly bingo")
+    assert bingo["start"].date() == (NOW + timedelta(days=2)).date()   # the next occurrence, not the past one, and only once
+
+def test_blurb_drops_the_repeated_title_and_ends_on_a_word():
+    assert build.blurb({"title": "Open house", "summary": "Open house  -  Drop by the\nstudio."}) == "Drop by the studio."
+    assert build.blurb({"title": "Open house", "summary": ""}) == "" and build.blurb({"title": "Open house"}) == ""
+    cut = build.blurb({"title": "Talk", "summary": ("word " * 60)[:300]})   # series.py's 300-character cut
+    assert cut.endswith("word…") and len(cut) < 300
 
 def test_build_writes_pages_and_reads_config(data, tmp_path):
     out = tmp_path / "site"
     r = build.build(data, out, now=NOW)
-    assert r["tonight"] == 2 and r["week"] == 3 and r["tide"] == "unavailable"
+    assert r["tonight"] == 2 and r["upcoming"] == 4 and r["tide"] == "unavailable"
     html = (out / "index.html").read_text(encoding="utf-8")
     for t in config.TOWNS:
         assert f'value="{t}"' in html
@@ -72,20 +79,22 @@ def test_build_writes_pages_and_reads_config(data, tmp_path):
     jazz = html.split('data-series="gallery-jazz"')[0].rsplit("<a ", 1)[1] + html.split('data-series="gallery-jazz"')[1].split("</a>")[0]
     assert 'data-cat="arts" data-category="Arts" data-cats="arts nightlife"' in jazz and 'style="--cat: var(--st-cat-arts)"' in jazz
     assert '<div class="card-strip" title="Arts, Nightlife">Arts · Nightlife</div>' in jazz and "Gallery jazz" in jazz and "Jazz @ Gallery X" not in html
-    assert html.count('class="card"') == 2 and html.count('class="week-card"') == 3 and 'class="week-grid"' in html
+    assert html.count('class="card"') == 2 and html.count('class="week-card"') == 4 and 'class="week-grid"' in html
+    assert '<h2 id="week-h">Upcoming events</h2>' in html and "week ahead" not in html and 'class="range"' not in html
+    assert '<span class="wk-desc">Cards and prizes at the senior center.</span>' in html and html.count('class="wk-desc"') == 1
     assert 'id="category"' not in html and 'id="section"' not in html   # removed 2026-11-08; tiles and tabs replace them
     assert '<a class="tab" href="groups/">' in html and "Volunteer opportunities" not in html
     assert 'data-source="viva-fall-river"' in html and 'class="card-prov" title="Viva Fall River">Read by a person' in html
     assert "Tide data unavailable" in html and 'data-state="unavailable"' in html
-    assert "Too far out" not in html and "Already over" not in html
+    assert "Too far out" in html and "Already over" not in html   # no horizon on upcoming events
     assert "Waiting for review" not in html and "Rejected gig" not in html   # decision 11: only approved series publish
     assert r["published"] == 7 and r["pending"] == 1
     # The week card: date cell, time, place, town chip and the category band, in start order.
-    assert '<span class="wk-day">FRI JAN 2</span><span class="wk-time">6:00 PM</span>' in html   # NOW is Dec 31, the week is January
+    assert '<span class="wk-day"><span>FRI</span> <span>JAN 2</span></span><span class="wk-time">6:00 PM</span>' in html   # the date cell always names the month
     assert '<span class="wk-chip">Tiverton</span>' in html and '<span class="wk-band" title="Community">Community</span>' in html
     assert '<span class="wk-time">All day</span>' in html
-    assert '<span class="wk-day">SUN JAN 4</span>' in html   # the month joins the day across the month boundary
-    order = [m for m in ("Unclassified talk", "Weekly bingo", "Next weekend fair") if m in html]
+    assert '<span class="wk-day"><span>SUN</span> <span>JAN 4</span></span>' in html
+    order = [m for m in ("Unclassified talk", "Weekly bingo", "Next weekend fair", "Too far out") if m in html]
     assert [html.index(t) for t in order] == sorted(html.index(t) for t in order)
     assert "Bricolage+Grotesque" in html and 'href="calendar/"' in html and 'href="map/"' in html
     assert 'id="week-empty" hidden' in html and 'id="tonight-empty" hidden' in html   # both lists have rows

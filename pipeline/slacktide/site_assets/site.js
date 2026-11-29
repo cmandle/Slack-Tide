@@ -9,6 +9,10 @@
   var rows = Array.prototype.slice.call(document.querySelectorAll(".week-card[data-town]"));
   var calDays = Array.prototype.slice.call(document.querySelectorAll(".cal-day"));
   var CAL_SHOW = 3;
+  /* Upcoming events: the first UP_STEP matches show, "Show more" adds UP_STEP at a time. Without
+     JavaScript the whole list is on the page. Changing a filter starts the count again. */
+  var UP_STEP = 12, upLimit = UP_STEP;
+  var showMore = document.getElementById("week-show");
   var state = { town: "", cat: "" };
 
   /* A listing carries every category it is in as data-cats (slugs, space-separated; the
@@ -26,7 +30,8 @@
   function applyFilters() {
     var shown = 0, weekShown = 0;
     cards.forEach(function (c) { var on = matches(c); c.hidden = !on; if (on) shown++; });
-    rows.forEach(function (r) { var on = matches(r); r.hidden = !on; if (on) weekShown++; });
+    rows.forEach(function (r) { var on = matches(r); r.hidden = !on || weekShown >= upLimit; if (on) weekShown++; });
+    if (showMore) showMore.hidden = weekShown <= upLimit;
     var tonightEmpty = document.getElementById("tonight-empty");
     if (tonightEmpty) tonightEmpty.hidden = shown > 0;
     var weekEmpty = document.getElementById("week-empty");
@@ -63,7 +68,11 @@
   }
 
   if (townSelect) {
-    townSelect.addEventListener("change", function () { state.town = townSelect.value; applyFilters(); });
+    townSelect.addEventListener("change", function () { state.town = townSelect.value; upLimit = UP_STEP; applyFilters(); });
+  }
+  if (showMore) {
+    showMore.addEventListener("click", function () { upLimit += UP_STEP; applyFilters(); });
+    applyFilters();
   }
   calDays.forEach(function (day) {
     var more = day.querySelector(".cal-more");
@@ -78,6 +87,7 @@
     t.addEventListener("click", function () {
       var cat = t.getAttribute("data-cat");
       state.cat = (state.cat === cat) ? "" : cat;
+      upLimit = UP_STEP;
       applyFilters();
     });
   });

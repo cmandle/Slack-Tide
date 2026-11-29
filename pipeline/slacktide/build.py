@@ -10,8 +10,10 @@ as the variable layer plus the component layer in ``site_assets/site.css``. When
 
 Towns and the category taxonomy come from ``config``; the template never lists them.
 Today (the first section, called tonight in the code) shows series whose next occurrence is
-today, at any hour; the badge and heading say "Today". The week ahead lists the following seven
-days with each collapsed series as one row, on the day of its next occurrence.
+today, at any hour; the badge and heading say "Today". Upcoming events lists every later series
+as one card, on the day of its next occurrence, soonest first, with no horizon, so a quiet day or
+week never leaves the page blank (29 November 2026; it replaced "The week ahead" and its seven
+days). The markup keeps the week-* class names of the list it grew out of.
 """
 from __future__ import annotations
 import hashlib, html, json, os, re, shutil
@@ -30,9 +32,10 @@ DESIGN = Path(os.environ.get("SLACKTIDE_DESIGN") or ROOT / "design")
 ART = DESIGN / "art"
 SITE_NAME = "Slack Tide"
 REGION = "Swansea to Little Compton"
-WEEK_DAYS = 7
+UPCOMING_LIMIT = 60   # cards on the home page; the calendar carries the rest
 FONT_URL = "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap"
 CONTACT = "mailto:hello@slack-tide.org"
+SUMMARY_CUT = 290   # series.py keeps 300 characters; a summary this long was cut mid-sentence
 
 SECTIONS = [  # tabs; Volunteer opportunities was removed on 8 November 2026
     ("events", "Events", "Events", ""),
@@ -59,12 +62,17 @@ def fmt_time_short(dt: datetime) -> str:
     m = f":{dt.minute:02d}" if dt.minute else ""
     return f"{h}{m}{'P' if dt.hour >= 12 else 'A'}"
 
-def week_range_label(today: date) -> str:
-    """'Oct 19 to 25', or 'Oct 29 to Nov 4' across a month boundary."""
-    a, b = today + timedelta(days=1), today + timedelta(days=WEEK_DAYS)
-    if a.month == b.month:
-        return f"{a.strftime('%b')} {a.day} to {b.day}"
-    return f"{a.strftime('%b')} {a.day} to {b.strftime('%b')} {b.day}"
+def blurb(s: dict) -> str:
+    """The card's description: the series summary (an approver's `description` edit lands
+    there), without a leading repeat of the title, and ending on a whole word when series.py cut
+    it at its length limit. "" when the source gave none."""
+    text = " ".join((s.get("summary") or "").split())
+    title = " ".join((s.get("title") or "").split())
+    if title and text.lower().startswith(title.lower()):
+        text = text[len(title):].lstrip(" -–:·.,")
+    if len(text) >= SUMMARY_CUT and " " in text:
+        text = text.rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
+    return text
 
 def family_of(cat: str) -> str:
     """The display family slug for a taxonomy category, or "" when unclassified."""
@@ -164,12 +172,11 @@ def next_occurrence(s: dict, now: datetime) -> tuple[datetime, dict] | None:
             return start, o
     return None
 
-def select(series: list[dict], now: datetime) -> tuple[list[dict], dict[date, list[dict]]]:
-    """Return (tonight, week) where tonight is a list of {series, start, occ} for today and week
-    maps each of the next seven dates to its rows. One row per series in each list."""
+def select(series: list[dict], now: datetime) -> tuple[list[dict], list[dict]]:
+    """Return (tonight, upcoming), each a list of {series, start, occ}: tonight for today,
+    upcoming for every later date, soonest first. One row per series, on its next occurrence."""
     today = now.date()
-    horizon = today + timedelta(days=WEEK_DAYS)
-    tonight, week = [], {today + timedelta(days=i): [] for i in range(1, WEEK_DAYS + 1)}
+    tonight, upcoming = [], []
     for s in series:
         nxt = next_occurrence(s, now)
         if not nxt:
@@ -179,13 +186,11 @@ def select(series: list[dict], now: datetime) -> tuple[list[dict], dict[date, li
         row = {"series": s, "start": start, "occ": o}
         if d == today:
             tonight.append(row)
-        elif today < d <= horizon:
-            week[d].append(row)
-    key = lambda r: (not r["occ"].get("all_day"), r["start"], r["series"]["title"])
-    tonight.sort(key=key)
-    for rows in week.values():
-        rows.sort(key=key)
-    return tonight, week
+        elif d > today:
+            upcoming.append(row)
+    tonight.sort(key=lambda r: (not r["occ"].get("all_day"), r["start"], r["series"]["title"]))
+    upcoming.sort(key=lambda r: (r["start"], not r["occ"].get("all_day"), r["series"]["title"]))
+    return tonight, upcoming
 
 def source_index() -> dict[str, dict]:
     return {s["id"]: s for s in config.load_sources()}
@@ -361,39 +366,37 @@ def card(row: dict, sources: dict, scenes: dict[str, list[str]], rel: str = "") 
             f'<div class="card-where">{esc(where)}</div>'
             f'<div class="card-prov" title="{esc(source_name(s, sources))}">{esc(provenance(s, sources))}</div></a>')
 
-def week_card(row: dict, sources: dict, today: date) -> str:
-    """DESIGN.md, The week ahead (option 5A, 25 October 2026): a three-part card. Yellow date
-    cell, body with title, place and one town chip, category band on the right edge reading
-    bottom to top. The month joins the day once the week crosses into the next month."""
+def week_card(row: dict, sources: dict) -> str:
+    """DESIGN.md, Upcoming events (the card is option 5A, 25 October 2026): three parts. Yellow
+    date cell, body with title, place, description and one town chip, category band on the right
+    edge reading bottom to top. The date cell always names the month: the list has no horizon."""
     s, start, o = row["series"], row["start"], row["occ"]
     cat = primary_of(s)
-    day = f'{start.strftime("%a").upper()} {start.day}' if start.month == today.month else \
-          f'{start.strftime("%a").upper()} {start.strftime("%b").upper()} {start.day}'
+    # Two spans: one line on the desktop, weekday over date in the phone's narrow cell (site.css).
+    day = f'<span>{start.strftime("%a").upper()}</span> <span>{start.strftime("%b").upper()} {start.day}</span>'
     when = "All day" if o.get("all_day") else fmt_time(start)
-    place = f'<span class="wk-place">{esc(s["venue"])}</span>' if s.get("venue") else ""
+    place =f'<span class="wk-place">{esc(s["venue"])}</span>' if s.get("venue") else ""
     chip = f'<span class="wk-chips"><span class="wk-chip">{esc(s["town"])}</span></span>' if s.get("town") else ""
+    text = blurb(s)
+    desc = f'<span class="wk-desc">{esc(text)}</span>' if text else ""
     return (f'<a class="week-card" href="{esc(s["url"] or "#")}" data-town="{esc(s["town"])}" {cat_attrs(s)} '
             f'data-source="{esc(s["source_id"])}" data-series="{esc(s["id"])}" style="--cat: {stock_var(cat)}" '
             f'title="{esc(provenance(s, sources))} · {esc(source_name(s, sources))}">'
-            f'<span class="wk-date"><span class="wk-day">{esc(day)}</span><span class="wk-time">{esc(when)}</span></span>'
-            f'<span class="wk-body"><span class="wk-title">{esc(s["title"])}</span>{place}{chip}</span>'
+            f'<span class="wk-date"><span class="wk-day">{day}</span><span class="wk-time">{esc(when)}</span></span>'
+            f'<span class="wk-body"><span class="wk-title">{esc(s["title"])}</span>{place}{desc}{chip}</span>'
             f'<span class="wk-band" title="{esc(cat_title(s))}">{esc(cat_labels(s))}</span></a>')
 
 def events_page(events: dict, tide: dict | None, now: datetime) -> str:
     sources = source_index()
-    tonight, week = select(published(events["series"]), now)
-    towns = Counter(r["series"]["town"] for r in tonight)
-    for rows in week.values():
-        towns.update(r["series"]["town"] for r in rows)
+    tonight, upcoming = select(published(events["series"]), now)
+    upcoming = upcoming[:UPCOMING_LIMIT]
+    towns = Counter(r["series"]["town"] for r in tonight + upcoming)
     n_towns = len([t for t in towns if t])
     dateline = f'{now.strftime("%a")} {now.strftime("%b")} {now.day} · {REGION}'
     scenes = art_scenes()
     cards_html = "".join(card(r, sources, scenes) for r in tonight)
-    # One grid for the whole week, ordered by start time; no day grouping (DESIGN.md).
-    week_rows = sorted((r for rows in week.values() for r in rows),
-                       key=lambda r: (r["start"], not r["occ"].get("all_day"), r["series"]["title"]))
-    rows_html = "".join(week_card(r, sources, now.date()) for r in week_rows)
-    n_week = len(week_rows)
+    # One grid, ordered by start time; no day grouping and no date range (DESIGN.md).
+    rows_html = "".join(week_card(r, sources) for r in upcoming)
     description = (f"Gigs, markets, walks, talks and town meetings from {REGION}, gathered from the calendars "
                    "local organizations already keep. Every listing is read by a person.")
     body = (head("events", "") +
@@ -404,10 +407,11 @@ def events_page(events: dict, tide: dict | None, now: datetime) -> str:
             + filters(towns, "") +
             f'<div class="cards" aria-label="Today">{cards_html}</div>'
             f'<p class="empty" id="tonight-empty"{"" if not tonight else " hidden"}>Nothing listed for today in this view.</p>'
-            f'<section class="week" aria-labelledby="week-h"><h2 id="week-h"><span>The week ahead</span><span class="range">{esc(week_range_label(now.date()))}</span></h2>'
+            f'<section class="week" aria-labelledby="week-h"><h2 id="week-h">Upcoming events</h2>'
             f'<div class="week-grid">{rows_html}</div>'
-            f'<p class="empty" id="week-empty"{" hidden" if n_week else ""}>Nothing listed for the week ahead in this view.</p>'
-            '<a class="week-more" href="calendar/">See the whole month →</a></section>'
+            f'<p class="empty" id="week-empty"{" hidden" if upcoming else ""}>Nothing upcoming in this view.</p>'
+            '<button class="week-show" id="week-show" type="button" hidden>Show more</button>'
+            '<a class="week-more" href="calendar/">See the calendar →</a></section>'
             '<a class="cta" href="add/" data-dialog="add-dialog">Add your event</a>'
             '</main>' + footer("") + add_dialog("", sources))
     return page(f"{SITE_NAME} · Events, {REGION}", body, "", description, now)
@@ -1191,8 +1195,8 @@ def build(data_dir: Path, out: Path, now: datetime | None = None) -> dict:
     (out / "review").mkdir(parents=True, exist_ok=True)
     (out / "review" / "index.html").write_text(review_redirect(now), encoding="utf-8")
     live = published(events["series"])
-    tonight, week = select(live, now)
-    return {"out": out, "tonight": len(tonight), "week": sum(len(r) for r in week.values()),
+    tonight, upcoming = select(live, now)
+    return {"out": out, "tonight": len(tonight), "upcoming": len(upcoming),
             "published": len(live), "pending": pending.get("pending_count", 0),
             "tide": "ok" if tide else "unavailable", "tokens": used["tokens"], "icons": used["icons"],
             "art": used["art"]}
