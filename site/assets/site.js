@@ -189,6 +189,20 @@
       }
       return null;   /* the predictions on the page do not reach this moment */
     }
+    function clock(min) {
+      var d = new Date((t0 + min) * 60000), h = d.getUTCHours(), mm = d.getUTCMinutes();
+      return (h % 12 || 12) + ":" + (mm < 10 ? "0" : "") + mm + " " + (h >= 12 ? "PM" : "AM");
+    }
+    function reading(ft) {
+      var m = (Date.now() + T.utc_offset_minutes * 60000) / 60000 - t0, L = T.levels, trend = "slack";
+      for (var i = 0; i < L.length - 1; i++) {
+        if (m >= L[i][0] && m < L[i + 1][0]) { if (L[i + 1][1] !== L[i][1]) trend = L[i + 1][1] > L[i][1] ? "rising" : "falling"; break; }
+      }
+      var out = "Right now it is " + ft.toFixed(1) + " ft and " + trend;
+      var turn = (T.hilo || []).filter(function (h) { return h[0] > m; })[0];
+      if (turn) out += "; " + (turn[1] === "H" ? "high" : "low") + " water is at " + clock(turn[0]);
+      return out + ".";
+    }
     function draw() {
       var ft = levelNow(), known = ft !== null;
       if (!known) ft = T.rest;
@@ -205,6 +219,9 @@
       marks.setAttribute("d", d);
       if (known) link.setAttribute("title", "Tide at " + T.station + ": " + ft.toFixed(1) + " ft");
       else link.removeAttribute("title");
+      /* The About page says the same in words (build.tide_reading() writes the first one). */
+      var said = known ? reading(ft) : "";
+      Array.prototype.forEach.call(document.querySelectorAll(".tide-reading"), function (el) { el.textContent = said; });
     }
     draw();
     setInterval(draw, 60000);
