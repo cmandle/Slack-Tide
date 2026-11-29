@@ -507,15 +507,17 @@ svg { display: block; }
 .about-prose p { font: 400 15px/1.5 var(--st-font-sans); }
 .about-prose a { text-decoration: underline; }
 /* The note about the logo: beside the logo in the header from 1040 px, where there is room
-   between it and the tabs; below that, the last section of the page's text. */
+   between it and the tabs; below that, the first line of the page, directly under the logo,
+   in small type. */
 .head-note { display: none; }
+.about-tide-note { font: 400 10px/15px var(--st-font-mono); max-width: 46ch; margin-top: -6px; }
 @media (min-width: 1040px) {
   .head-note {
     display: block; align-self: center; flex: 0 1 auto;
     max-width: 44ch; margin: 0 0 0 18px;
     font: 400 11px/16px var(--st-font-mono);
   }
-  .about-tide { display: none !important; }
+  .about-tide-note { display: none; }
 }
 
 /* Calendar: a month at a time. Phone: a list of days, each a card in the week card's
@@ -670,6 +672,7 @@ a.rev-btn { display: inline-flex; align-items: center; text-decoration: none; }
   .add h1, .about h1, .admin h1, .cal h1 { font: var(--st-h1-desktop); letter-spacing: var(--st-letterspacing-display); }
   .adm-tab { padding: 10px 16px; font-size: 14px; }
   .add-intro { font: var(--st-meta-desktop); line-height: 1.6; }
+  .about-tide-note { font-size: 11px; line-height: 16px; margin-top: -14px; }
   .about-prose { gap: 22px; }
   .about-prose h2 { font-size: 12px; }
   .about-prose p { font-size: 17px; }

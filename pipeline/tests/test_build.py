@@ -137,6 +137,11 @@ def test_build_writes_pages_and_reads_config(data, tmp_path):
     assert '<a class="btn" href="../">' in cal_views and cal_views.count("aria-current") == 1
     for a in ("tokens.css", "site.css", "site.js", "admin.js"):
         assert (out / "assets" / a).exists()
+    # The favicon sits at the site's root and every page points at it with its own relative path.
+    assert (out / "favicon.ico").read_bytes()[:4] == b"\x00\x00\x01\x00" and (out / "apple-touch-icon.png").read_bytes()[:4] == b"\x89PNG"
+    assert "<svg" in (out / "favicon.svg").read_text(encoding="utf-8")
+    assert '<link rel="icon" href="favicon.svg" type="image/svg+xml">' in html and '<link rel="icon" href="../favicon.svg"' in cal
+    assert '<link rel="icon" href="../../favicon.ico" sizes="48x48">' in jan and '<link rel="apple-touch-icon" href="apple-touch-icon.png">' in html
     assert not (out / "assets" / "review.js").exists()
     assert "—" not in html   # no em dashes in public copy
     # Add an event is a tab (2026-11-29), not a button under the lists; the pop-up went with the button.
@@ -278,7 +283,7 @@ def test_tide_panel_renders_staff_and_readings(data, tmp_path, monkeypatch):
     assert 'id="logo-tide"' in about and '"utc_offset_minutes":-300' in about and '"station":"Fall River"' in about
     # The About page says what the logo is doing, beside the logo and again in its text; other pages do not.
     said = "By the way, our logo reports the live tide at Fall River. <span class=\"tide-reading\">Right now it is 2.6 ft and rising; high water is at 2:21 PM.</span>"
-    assert f'<p class="head-note">{said}</p><nav class="tabs"' in about and f'<p class="about-tide-note">{said}</p>' in about
+    assert f'<p class="head-note">{said}</p><nav class="tabs"' in about and f'<main class="content about" id="main"><p class="about-tide-note">{said}</p>' in about   # the page's first line on small screens
     assert "head-note" not in html and "By the way" not in html and '"hilo":[[' in about
     monkeypatch.setattr(build, "SHOW_TIDE", False)
     build.build(data, tmp_path / "site", now=NOW)

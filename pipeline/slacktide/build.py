@@ -54,6 +54,7 @@ SECTIONS = [  # tabs; Volunteer opportunities was removed on 8 November 2026
     # the four tabs share the header's one line with the logo.
     ("add", "Add an event", "Add", "add/"),
 ]
+FAVICONS = ("favicon.ico", "favicon.svg", "apple-touch-icon.png")
 LISTING_KINDS = ("events", "groups")   # the sections that hold listings: the form's "Listing type" choices
 RETIRED = ("volunteer",)  # pages an earlier build wrote; build() deletes them so the URL stops serving
 STICKER = ("M12 2a3 3 0 013 3l-1 4 4-1a3 3 0 010 6l-4-1 1 4a3 3 0 01-6 0l1-4-4 1a3 3 0 010-6l4 1-1-4a3 3 0 013-3z")
@@ -291,7 +292,10 @@ def page(title: str, body: str, rel: str, description: str, generated: datetime,
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
-{robots}<meta name="generator" content="slacktide build {esc(generated.isoformat(timespec='minutes'))}">
+{robots}<link rel="icon" href="{rel}favicon.ico" sizes="48x48">
+<link rel="icon" href="{rel}favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{rel}apple-touch-icon.png">
+<meta name="generator" content="slacktide build {esc(generated.isoformat(timespec='minutes'))}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONT_URL}">
@@ -414,9 +418,9 @@ def tide_reading() -> str:
     return out + "."
 
 def tide_note(cls: str) -> str:
-    """The About page's aside about the logo. It is written twice, beside the logo in the header
-    where the header has room and at the foot of the page's text where it has not; site.css shows
-    one of them."""
+    """The About page's aside about the logo. It is written twice: beside the logo in the header
+    where the header has room, and as the first line of the page, directly under the logo, where
+    it has not. site.css shows one of them."""
     station = esc((_HEADER["tide"] or {}).get("station_name") or config.TIDE_STATION_NAME)
     return (f'<p class="{cls}">By the way, our logo reports the live tide at {station}. '
             f'<span class="tide-reading">{esc(tide_reading())}</span></p>')
@@ -639,9 +643,8 @@ def about_page(now: datetime) -> str:
         ("The towns", f"{esc(towns)}."),
     ]
     prose = "".join(f'<section><h2>{esc(h)}</h2><p>{text}</p></section>' for h, text in parts)
-    prose += f'<section class="about-tide"><h2>The logo</h2>{tide_note("about-tide-note")}</section>'
     body = (head("about", rel) +
-            f'<main class="content about" id="main"><div class="hero-text"><div class="hero-title"><h1>About</h1>{stickers()}</div>'
+            f'<main class="content about" id="main">{tide_note("about-tide-note")}<div class="hero-text"><div class="hero-title"><h1>About</h1>{stickers()}</div>'
             f'<div class="dateline">{len(config.TOWNS)} towns · {esc(REGION)}</div></div>'
             f'<div class="about-prose">{prose}</div>'
             f'<a class="back" href="{rel}">Back to events →</a></main>' + footer(rel))
@@ -1296,6 +1299,9 @@ def write_assets(out: Path) -> dict:
     shutil.copyfile(ASSETS / "site.js", assets / "site.js")
     shutil.copyfile(ASSETS / "map.js", assets / "map.js")
     shutil.copyfile(ASSETS / "admin.js", assets / "admin.js")
+    # The favicon (design/tools/make_favicon.py draws it) lives at the site's root, where browsers look.
+    for f in FAVICONS:
+        shutil.copyfile(ASSETS / f, out / f)
     (assets / "review.js").unlink(missing_ok=True)
     vendor = assets / "vendor" / "leaflet"
     vendor.mkdir(parents=True, exist_ok=True)
