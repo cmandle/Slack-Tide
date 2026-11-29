@@ -1,255 +1,238 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 157,
-   "seconds": 3.82
+   "rows": 154,
+   "seconds": 4.99
   },
   "viva-fall-river": {
-   "rows": 227,
-   "seconds": 13.69
-  },
-  "dnrt": {
-   "rows": 9,
-   "seconds": 0.14
+   "rows": 225,
+   "seconds": 12.89
   },
   "zeiterion": {
    "rows": 22,
-   "seconds": 0.45
-  },
-  "buzzards-bay-coalition": {
-   "rows": 3,
-   "seconds": 4.71
-  },
-  "aha-next-aha": {
-   "rows": 16,
-   "seconds": 2.34
+   "seconds": 0.58
   },
   "cisco-live-music": {
-   "rows": 19,
+   "rows": 16,
    "seconds": 0.19
   },
   "south-coast-places-for-people": {
    "rows": 0,
-   "seconds": 0.26
+   "seconds": 0.34
   },
   "south-coast-girls-walk": {
-   "rows": 3,
-   "seconds": 0.25
+   "rows": 0,
+   "seconds": 0.9
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.17
+   "seconds": 0.43
   },
   "sakonnet-vineyard": {
-   "rows": 8,
-   "seconds": 0.18
+   "rows": 7,
+   "seconds": 0.75
   },
   "standing-new-bedford": {
    "rows": 61,
    "seconds": 0.0
   }
  },
- "errors": {},
- "primary_rows": 144,
+ "errors": {
+  "dnrt": "JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 11 (char 12)",
+  "buzzards-bay-coalition": "ReadTimeout: HTTPSConnectionPool(host='www.savebuzzardsbay.org', port=443): Read timed out. (read timeout=30)",
+  "aha-next-aha": "ValueError: no listings found at https://ahanewbedford.org/next-aha/; the selectors are probably stale"
+ },
+ "primary_rows": 109,
  "dropped": {},
- "series": 78,
+ "series": 45,
  "approval": {
-  "pending": 11,
-  "approved": 67
+  "approved": 45
  },
  "by_town": {
-  "New Bedford": 54,
-  "": 4,
-  "Dartmouth": 9,
-  "Little Compton": 8,
-  "Wareham": 1,
-  "Acushnet": 2
+  "Little Compton": 7,
+  "New Bedford": 38
  },
  "by_category": {
-  "Nightlife": 27,
-  "Active": 9,
-  "Arts": 17,
-  "Seasonal": 17,
-  "Learn": 4,
-  "Community": 4
+  "Nightlife": 21,
+  "Arts": 14,
+  "Seasonal": 7,
+  "Learn": 3
  },
  "by_cadence": {
-  "once": 66,
+  "once": 34,
   "weekly": 6,
-  "irregular": 2,
   "monthly": 3,
+  "irregular": 1,
   "weekends": 1
  },
  "weekend_gate": {
-  "saturday": "2026-11-28",
-  "series": 7,
+  "saturday": "2026-12-05",
+  "series": 10,
   "towns": {
-   "New Bedford": 1,
-   "Dartmouth": 2,
-   "": 3,
-   "Little Compton": 1
+   "New Bedford": 8,
+   "Little Compton": 2
   },
   "passes": false
  },
  "reconcile": {
-  "check_total": 384,
-  "check_matched": 16,
-  "check_missed_rows": 368,
+  "check_total": 379,
+  "check_matched": 15,
+  "check_missed_rows": 364,
   "check_missed_series": 83,
   "check_missed": [
    {
     "title": "Weekend Brunch",
     "venue": "The Tipsy Toboggan",
     "town": "Fall River",
-    "first_start": "2026-11-22T10:00:00-05:00",
+    "first_start": "2026-11-29T10:00:00-05:00",
     "rows": 26
    },
    {
     "title": "COME JOIN THE CHORUS! Greater New Bedford Choral Society Open Rehearsals Begin September 9th, 2026",
     "venue": "First Unitarian Church in New Bedford - Parish Hall",
     "town": "New Bedford",
-    "first_start": "2026-11-25T18:30:00-05:00",
+    "first_start": "2026-12-02T18:30:00-05:00",
     "rows": 13
    },
    {
     "title": "Figure Drawing Open Studio",
     "venue": "New Bedford Art Museum",
     "town": "New Bedford",
-    "first_start": "2026-11-27T17:30:00-05:00",
+    "first_start": "2026-12-04T17:30:00-05:00",
     "rows": 13
    },
    {
     "title": "Friday Night Volleyball (weekly)",
     "venue": "Greater Fall River Re-CREATION",
     "town": "Fall River",
-    "first_start": "2026-11-27T17:00:00-05:00",
+    "first_start": "2026-12-04T17:00:00-05:00",
     "rows": 13
    },
    {
     "title": "KidZone",
     "venue": "New Bedford Art Museum",
     "town": "New Bedford",
-    "first_start": "2026-11-22T14:00:00-05:00",
+    "first_start": "2026-11-29T14:00:00-05:00",
     "rows": 13
    },
    {
     "title": "Kids eat FREE on Wednesdays",
     "venue": "Primo on Water Street",
     "town": "Fall River",
-    "first_start": "2026-11-25T07:00:00-05:00",
+    "first_start": "2026-12-02T07:00:00-05:00",
     "rows": 13
    },
    {
     "title": "LIFELONG LEARNING: Short-course in the History of Photography, 1839-1900",
     "venue": "New Bedford Whaling Museum",
     "town": "New Bedford",
-    "first_start": "2026-11-23T14:00:00-05:00",
+    "first_start": "2026-11-30T14:00:00-05:00",
     "rows": 13
    },
    {
     "title": "Matt Silva Sunday Funday",
     "venue": "The Tipsy Toboggan",
     "town": "Fall River",
-    "first_start": "2026-11-22T16:00:00-05:00",
+    "first_start": "2026-11-29T16:00:00-05:00",
     "rows": 13
    },
    {
     "title": "Musical Bingo",
     "venue": "The Vault Performing Arts Center & Pub",
     "town": "New Bedford",
-    "first_start": "2026-11-26T18:30:00-05:00",
+    "first_start": "2026-12-03T18:30:00-05:00",
     "rows": 13
    },
    {
     "title": "Musical Bingo (weekly)",
     "venue": "The Liberal Club",
     "town": "Fall River",
-    "first_start": "2026-11-25T19:00:00-05:00",
+    "first_start": "2026-12-02T19:00:00-05:00",
     "rows": 13
    },
    {
     "title": "Open Mic",
     "venue": "The Vault Performing Arts Center & Pub",
     "town": "New Bedford",
-    "first_start": "2026-11-24T20:00:00-05:00",
+    "first_start": "2026-12-01T20:00:00-05:00",
     "rows": 13
    },
    {
     "title": "Poppin' Prosecco with Primo! Brunch",
     "venue": "Primo on Water Street",
     "town": "Fall River",
-    "first_start": "2026-11-22T10:00:00-05:00",
+    "first_start": "2026-11-29T10:00:00-05:00",
     "rows": 13
    },
    {
     "title": "Primo After Dark - Weekly DJ Sets",
     "venue": "Primo on Water Street",
     "town": "Fall River",
-    "first_start": "2026-11-27T20:00:00-05:00",
+    "first_start": "2026-12-04T20:00:00-05:00",
     "rows": 13
    },
    {
     "title": "Sketchbook Club",
     "venue": "New Bedford Art Museum",
     "town": "New Bedford",
-    "first_start": "2026-11-27T18:00:00-05:00",
+    "first_start": "2026-12-04T18:00:00-05:00",
     "rows": 13
    },
    {
     "title": "Tai Chi at Buttonwood Park",
     "venue": "Buttonwood Park 425 Hawthorn Street New Bedford, MA",
     "town": "New Bedford",
-    "first_start": "2026-11-22T09:30:00-05:00",
+    "first_start": "2026-11-29T09:30:00-05:00",
     "rows": 13
    },
    {
     "title": "The Waiting Room - Comedy Open Mic",
     "venue": "",
     "town": "Fall River",
-    "first_start": "2026-11-24T19:30:00-05:00",
+    "first_start": "2026-12-01T19:30:00-05:00",
     "rows": 13
    },
    {
     "title": "Thursday Night Trivia",
     "venue": "Saint James Irish Pub",
     "town": "Fall River",
-    "first_start": "2026-11-26T20:00:00-05:00",
+    "first_start": "2026-12-03T20:00:00-05:00",
     "rows": 13
    },
    {
     "title": "Wing Wednesday!!",
     "venue": "Saint James Irish Pub",
     "town": "Fall River",
-    "first_start": "2026-11-25T18:00:00-05:00",
+    "first_start": "2026-12-02T18:00:00-05:00",
     "rows": 13
    },
    {
     "title": "Zach Guillette Thursdays",
     "venue": "Canned Heat Craft Beer Co.",
     "town": "Fall River",
-    "first_start": "2026-11-26T18:00:00-05:00",
+    "first_start": "2026-12-03T18:00:00-05:00",
     "rows": 13
    },
    {
     "title": "Free All Levels Yoga (Tuesdays & Thursdays)",
     "venue": "First Congregational Church of Fall River",
     "town": "Fall River",
-    "first_start": "2026-11-24T18:00:00-05:00",
-    "rows": 6
+    "first_start": "2026-12-01T18:00:00-05:00",
+    "rows": 5
    },
    {
     "title": "Half Priced Food (weekly)",
     "venue": "Canned Heat Craft Beer Co.",
     "town": "Fall River",
-    "first_start": "2026-11-24T16:00:00-05:00",
-    "rows": 6
+    "first_start": "2026-12-01T16:00:00-05:00",
+    "rows": 5
    },
    {
     "title": "Nick Sanfilippo",
     "venue": "The Tipsy Toboggan",
     "town": "Fall River",
-    "first_start": "2026-11-23T18:30:00-05:00",
-    "rows": 6
+    "first_start": "2026-11-30T18:30:00-05:00",
+    "rows": 5
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
@@ -283,7 +266,7 @@
     "title": "Aging Well: Senior LGBTQ+ Breakfast Club",
     "venue": "Munchies",
     "town": "Fall River",
-    "first_start": "2026-11-27T08:00:00-05:00",
+    "first_start": "2026-12-25T08:00:00-05:00",
     "rows": 3
    },
    {
@@ -311,7 +294,7 @@
     "title": "Silent Book Club",
     "venue": "Once Upon a Bookstore",
     "town": "Fall River",
-    "first_start": "2026-11-26T18:30:00-05:00",
+    "first_start": "2026-12-31T18:30:00-05:00",
     "rows": 3
    },
    {
@@ -326,13 +309,6 @@
     "venue": "Bristol Community College Arts Center",
     "town": "Fall River",
     "first_start": "2026-11-29T01:00:00-05:00",
-    "rows": 2
-   },
-   {
-    "title": "FiA (Females In Action) SouthCoast Exercise MeetUp",
-    "venue": "Bristol Community College, New Bedford",
-    "town": "Fall River",
-    "first_start": "2026-11-25T17:30:00-05:00",
     "rows": 2
    },
    {
@@ -355,13 +331,6 @@
     "town": "Fall River",
     "first_start": "2026-11-29T17:00:00-05:00",
     "rows": 2
-   },
-   {
-    "title": "11th Annual Music of Michael Troy Concert",
-    "venue": "Narrows Center for the Arts",
-    "town": "Fall River",
-    "first_start": "2026-11-22T13:00:00-05:00",
-    "rows": 1
    },
    {
     "title": "Adam Ezra Group live at the Narrows",
@@ -406,17 +375,17 @@
     "rows": 1
    },
    {
+    "title": "Arts Illuminated talk show, sale: Give the gift of art!",
+    "venue": "The Steeple Playhouse",
+    "town": "New Bedford",
+    "first_start": "2026-12-10T18:00:00-05:00",
+    "rows": 1
+   },
+   {
     "title": "Author Book Talk: Steve Mentz",
     "venue": "New Bedford Whaling Museum",
     "town": "New Bedford",
     "first_start": "2026-12-17T12:00:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "Balance & Swing Contradance",
-    "venue": "Gallery X",
-    "town": "New Bedford",
-    "first_start": "2026-11-25T18:00:00-05:00",
     "rows": 1
    },
    {
@@ -441,6 +410,20 @@
     "rows": 1
    },
    {
+    "title": "Community Toy Drive Stuff-A-Truck - Burlington",
+    "venue": "Burlington",
+    "town": "Fall River",
+    "first_start": "2026-12-12T09:00:00-05:00",
+    "rows": 1
+   },
+   {
+    "title": "Community Toy Drive Stuff-A-Truck - Walmart",
+    "venue": "walmart",
+    "town": "Fall River",
+    "first_start": "2026-12-05T10:00:00-05:00",
+    "rows": 1
+   },
+   {
     "title": "Dinner with Santa",
     "venue": "Greater Fall River Re-CREATION",
     "town": "Fall River",
@@ -459,6 +442,13 @@
     "venue": "Kennedy Park",
     "town": "Fall River",
     "first_start": "2026-12-05T13:00:00-05:00",
+    "rows": 1
+   },
+   {
+    "title": "Fall River Tree Lighting Event",
+    "venue": "1 Government Ctr, Fall River, MA 02722",
+    "town": "Fall River",
+    "first_start": "2026-12-05T15:00:00-05:00",
     "rows": 1
    },
    {
@@ -490,10 +480,24 @@
     "rows": 1
    },
    {
+    "title": "Greg Abate - A Tribute to Ray Charles",
+    "venue": "Narrows Center for the Arts",
+    "town": "Fall River",
+    "first_start": "2027-02-20T20:00:00-05:00",
+    "rows": 1
+   },
+   {
     "title": "Holiday Horror Store & Holiday Market",
     "venue": "Factory of Terror",
     "town": "Fall River",
     "first_start": "2026-12-05T12:00:00-05:00",
+    "rows": 1
+   },
+   {
+    "title": "Holly Jolly Waterfront Trolley",
+    "venue": "",
+    "town": "Fall River",
+    "first_start": "2026-12-09T17:00:00-05:00",
     "rows": 1
    },
    {
@@ -543,27 +547,6 @@
     "venue": "New Bedford Art Museum",
     "town": "New Bedford",
     "first_start": "2026-12-02T18:30:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "Neal McCarthy Electric Band - Fall River",
-    "venue": "Narrows Center for the Arts",
-    "town": "Fall River",
-    "first_start": "2026-11-28T00:00:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "New Bedford Ballet Nutcracker Tea",
-    "venue": "Wamsutta Club",
-    "town": "New Bedford",
-    "first_start": "2026-11-22T13:00:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "New Beige Bash Music Festival",
-    "venue": "Gallery X",
-    "town": "New Bedford",
-    "first_start": "2026-11-28T16:00:00-05:00",
     "rows": 1
    },
    {
@@ -683,9 +666,9 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 120,
-  "primary_only_series": 54,
-  "coverage_ratio": 0.042
+  "primary_only_count": 102,
+  "primary_only_series": 38,
+  "coverage_ratio": 0.04
  },
  "tide_error": null
 }

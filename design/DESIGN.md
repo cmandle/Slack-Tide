@@ -21,7 +21,7 @@ Phase 1 scope on every page: listings, filters, the provenance line, the report 
 
 ## Header
 
-- The wordmark is the words "Slack Tide" alone, Archivo 900, on a yellow block with no outline. The block's left edge registers on the left margin line; its top edge sits against the frame border, below the rounded corner. No mark or icon beside the words.
+- The wordmark is the words "Slack Tide" alone, Bricolage Grotesque 800, on a yellow block with no outline. The block's left edge registers on the left margin line; its top edge sits against the frame border, below the rounded corner. No mark or icon beside the words.
 - The header's bottom edge is a 2 px rule in `--st-rule`, drawn in front of the header content, full frame width.
 - Phone header: wordmark block left, a 44 px square search button (1 px ink outline) at right, set 12 px inboard of the right margin line.
 - Desktop header is 81 px tall and holds the wordmark block and the three section tabs. Search and the organiser call to action are not in the desktop header (removed in review); see Open items.
@@ -29,7 +29,7 @@ Phase 1 scope on every page: listings, filters, the provenance line, the report 
 ## Section tabs
 
 - Rounded tops only (10 px phone, 12 px desktop), 1.5 px outline in `--st-rule`, square bottoms that sit on the blue rule. All three tabs have their bottoms on the rule.
-- Active tab: `--st-green` fill, no bottom border. Inactive: `--st-paper` fill. Ink text, Archivo 700.
+- Active tab: `--st-green` fill, no bottom border. Inactive: `--st-paper` fill. Ink text, Bricolage Grotesque 700.
 - On the phone the tabs sit in their own row under the header, on a second 2 px blue rule that spans margin line to margin line.
 
 ## Controls (Events section)
@@ -45,7 +45,7 @@ Seven tappable elements above the first listing on the phone; nothing else.
 
 **Today cards** (the canvas calls them Tonight; relabelled 2026-11-22 because the section holds every same-day event, a 10 AM brunch included). Two across on the phone, four across on desktop, 1 px ink outline, square. Cells top to bottom, divided by 1 px ink rules:
 
-1. Title cell, Archivo 700, minimum height 34 px (40 desktop).
+1. Title cell, Bricolage Grotesque 700, minimum height 34 px (40 desktop).
 2. Image cell with a vertical category label block at its right, 26 px wide (34 desktop), filled in the category colour, mono uppercase, `writing-mode: vertical-rl`. The image is 76 px tall (120 desktop).
 3. Date and price strip, yellow fill, mono: "SAT 7:00 PM" left, price or "Free" right.
 4. Place line, mono.
@@ -55,8 +55,8 @@ On desktop a "Today" badge sits top-left on the image for same-day events: paper
 
 **The week ahead.** A grid of cards, two across on desktop (`minmax(420px, 1fr)`) and one across on the phone, 16 px column gap and 14 px row gap on desktop, 10 px on the phone. The canvas sources are `design/canvas/Week-A-*.dc.html`; the flattened pages are `design/reference/week-desktop.html` and `week-phone.html`, with screenshots. Each card is a 1 px ink outline, square, minimum height 96 px (84 on the phone), three parts left to right:
 
-1. Date cell, 104 px wide (76 on the phone), yellow fill, no border on its right edge: day in Archivo 700 15 px (13) as "MON 26", time in mono 11 px (10) beneath, both centred.
-2. Body, 12 px by 14 px padding (9 by 10): title in Archivo 700 15 px (14) on one line with ellipsis, place in mono 11 px (10), then a single outlined town chip in mono 10 px (9) uppercase, 1 px ink border, no fill.
+1. Date cell, 104 px wide (76 on the phone), yellow fill, no border on its right edge: day in Bricolage Grotesque 700 15 px (13) as "MON 26", time in mono 11 px (10) beneath, both centred.
+2. Body, 12 px by 14 px padding (9 by 10): title in Bricolage Grotesque 700 15 px (14) on one line with ellipsis, place in mono 11 px (10), then a single outlined town chip in mono 10 px (9) uppercase, 1 px ink border, no fill.
 3. Category band, 28 px wide (24), filled in the category colour, no border on its left edge, mono 10 px (9) uppercase label running vertically and reading bottom to top (`writing-mode: vertical-rl` plus `transform: rotate(180deg)`). Same device as the Today card's category block; note the Today block reads top to bottom.
 
 Revised 29 November 2026, built without a canvas artboard: the list is "Upcoming events", every series after today on the day of its next occurrence, soonest first, with no seven-day horizon, so a quiet day or week never leaves the page blank. The heading carries no date range, and the date cell always names the month ("FRI DEC 4"). The body gains a description between the place and the town chip, mono 11 px (10) at 85% opacity, three lines at most on desktop and two on the phone, then an ellipsis; a card whose source gave no description leaves the line out. The first twelve cards that match the filters show, and an outlined "Show more" button (mono uppercase, yellow on hover) adds twelve at a time; the page carries sixty at most, and "See the calendar" follows. The paragraphs around this one describe the card and the list as first decided.
@@ -82,7 +82,7 @@ Desktop: footer inside the frame above a 2 px blue rule, with the provenance sen
 
 ## Type
 
-- Archivo 700 and 900 for the wordmark, headings, tab labels, card and row titles, buttons.
+- Bricolage Grotesque 700 and 800 for the wordmark, headings, tab labels, card and row titles, buttons (chosen 29 November 2026 from the seven pairings in `design/explorations/type/`; Archivo 700 and 900 until then). It is loaded with its optical size axis (`opsz` 12 to 96), so the page heading and the wordmark take the display cut with its thin horizontal curves and tapered joins, and titles at card size fall back to the text cut. The page heading, the wordmark and dialog headings are tracked at `--st-letterspacing-display` (-0.03em) with a line height of about 1.05. The canvas artboards still show Archivo until the next reissue.
 - IBM Plex Mono 400 and 500 for dates, times, places, prices, labels, controls, section headings, footer.
 - Both from Google Fonts. Load with `display=swap`. Uppercase is applied with CSS `text-transform` on mono labels; source copy stays sentence case per the repository convention.
 - Sizes are in `design/tokens.css`.
@@ -108,7 +108,7 @@ Public copy is American English (harbor, organizer, canceled). Sentence case in 
 - Event page: not yet designed in this direction. Carry the event page's provenance line and report link from `preview/event.html`.
 - Calendar view: built 25 October 2026 straight from the vocabulary above, without a canvas artboard. Desktop is a Sunday-first month grid with 1 px ink rules, mono day numbers (today on a yellow block, past days dimmed, neighbouring months hatched), three listings per cell then "+N more"; the phone is a list of day cards in the week card's shape (yellow date cell, listings beside it), empty days left out. One page per month the 60-day window touches, with month links as the outlined buttons. Build screenshots: `design/reference/calendar-build-1280.png` and `calendar-build-390.png`. If the canvas later draws a calendar, the build follows it.
 - Groups section: built 8 November 2026 as a directory from `groups.yaml`, in the Events vocabulary without a canvas artboard: one outlined card per group with the name, an area chip and cadence in mono, a short purpose, `.btn` links to the website and social accounts, and the group's next dates when its events come through the pipeline. Two across on desktop, one on the phone. Build screenshots: `design/reference/groups-build-1280.png` and `groups-build-390.png`. If the canvas later draws the directory, the build follows it.
-- Map view: built 8 November 2026 from the vocabulary above, without a canvas artboard. The control row with Map pressed, then the map in a 1 px ink frame (Leaflet, vendored; OpenStreetMap tiles quietened toward the paper by a CSS filter) and the places as outlined cards: a swatch in the place's category colour, the name in Archivo 700, a town chip, the address in mono, then up to three listings in the calendar's swatch-time-title form and a "+N more" button. Desktop: map and list side by side (3:2), the list scrolling within the map's height; phone: the map at 58vh, the list beneath. Pins are the view button's pin shape at 30 by 38, filled in the category colour with the count in mono and a 2 px ink offset behind, like the buttons; a town-centre stand-in pin has a dashed outline and a paper fill. The popup is a 1 px ink box with the 3 px offset, holding the same card. The town select and the category tiles filter pins and list together. Build screenshots: `design/reference/map-build-1280.png` and `map-build-390.png`. If the canvas later draws a map, the build follows it.
+- Map view: built 8 November 2026 from the vocabulary above, without a canvas artboard. The control row with Map pressed, then the map in a 1 px ink frame (Leaflet, vendored; OpenStreetMap tiles quietened toward the paper by a CSS filter) and the places as outlined cards: a swatch in the place's category colour, the name in Bricolage Grotesque 700, a town chip, the address in mono, then up to three listings in the calendar's swatch-time-title form and a "+N more" button. Desktop: map and list side by side (3:2), the list scrolling within the map's height; phone: the map at 58vh, the list beneath. Pins are the view button's pin shape at 30 by 38, filled in the category colour with the count in mono and a 2 px ink offset behind, like the buttons; a town-centre stand-in pin has a dashed outline and a paper fill. The popup is a 1 px ink box with the 3 px offset, holding the same card. The town select and the category tiles filter pins and list together. Build screenshots: `design/reference/map-build-1280.png` and `map-build-390.png`. If the canvas later draws a map, the build follows it.
 - Mascot: none. Illustration is the card scene set in `design/art/`; a character, if one ever comes, is a separate decision.
 - Splat stickers in the hero are decoration; keep at most three, and drop them on narrow phones if they collide with the tide panel.
 
@@ -123,4 +123,4 @@ Needs python3 and node. Screenshots in `design/reference/` were rendered from th
 
 ## Filters, revised 8 November 2026
 
-One control row: the town select on the left, the Calendar and Map buttons on the right, at every width. The category and section selects are gone; the tiles are the only category control and the tabs the only section navigation. The tiles form a grid spanning the full content width, one row of eight when the filters block is at least 540 px wide (a container query, since the frame margins change with the viewport) and four by two below that. Calendar and Map are view buttons: Archivo 700 13 px, a 2 px ink offset that presses in on click, the tile yellow on hover and focus, and yellow and pressed in when the button names the page you are on (`aria-current="page"`).
+One control row: the town select on the left, the Calendar and Map buttons on the right, at every width. The category and section selects are gone; the tiles are the only category control and the tabs the only section navigation. The tiles form a grid spanning the full content width, one row of eight when the filters block is at least 540 px wide (a container query, since the frame margins change with the viewport) and four by two below that. Calendar and Map are view buttons: Bricolage Grotesque 700 13 px, a 2 px ink offset that presses in on click, the tile yellow on hover and focus, and yellow and pressed in when the button names the page you are on (`aria-current="page"`).

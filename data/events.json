@@ -1,25 +1,57 @@
 {
- "generated_at": "2026-11-22T21:51:25.523047+00:00",
- "series_count": 78,
- "occurrence_count": 144,
+ "generated_at": "2026-11-29T17:39:10.089529+00:00",
+ "series_count": 45,
+ "occurrence_count": 109,
  "series": [
   {
-   "id": "bc7996249b9b",
-   "title": "Matt Martin",
+   "id": "0f566c0e4bb0",
+   "title": "Live Music: Dave Alves",
+   "venue": "Sakonnet Vineyard",
+   "town": "Little Compton",
+   "category": "Nightlife",
+   "source_id": "sakonnet-vineyard",
+   "url": "https://www.sakonnetwine.com/events/c5bsdjd6p8wwgxn3kywflc47z6n7wc",
+   "cost": "",
+   "first_start": "2026-11-28T13:00:00-05:00",
+   "last_start": "2026-11-28T13:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-11-28T13:00:00-05:00",
+     "end": "2026-11-28T16:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "approved",
+   "decided_by": "mail@l3l.us",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "cc95b9dda4c0",
+   "title": "Merrick Brannigan",
    "venue": "Cisco Brewers Kitchen & Bar",
    "town": "New Bedford",
    "category": "Nightlife",
    "source_id": "cisco-live-music",
    "url": "https://www.ciscokitchenbar.com/live-music/",
    "cost": "",
-   "first_start": "2026-11-21T19:00:00-05:00",
-   "last_start": "2026-11-21T19:00:00-05:00",
+   "first_start": "2026-11-28T19:00:00-05:00",
+   "last_start": "2026-11-28T19:00:00-05:00",
    "count": 1,
    "cadence": "once",
    "weekday": null,
    "occurrences": [
     {
-     "start": "2026-11-21T19:00:00-05:00",
+     "start": "2026-11-28T19:00:00-05:00",
      "end": null,
      "all_day": false
     }
@@ -28,8 +60,8 @@
    "categories": [
     "Nightlife"
    ],
-   "approval": "pending",
-   "decided_by": "",
+   "approval": "approved",
+   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -44,17 +76,12 @@
    "source_id": "cisco-live-music",
    "url": "https://www.ciscokitchenbar.com/live-music/",
    "cost": "",
-   "first_start": "2026-11-22T10:00:00-05:00",
+   "first_start": "2026-11-29T10:00:00-05:00",
    "last_start": "2026-12-27T10:00:00-05:00",
-   "count": 6,
+   "count": 5,
    "cadence": "weekly",
    "weekday": 6,
    "occurrences": [
-    {
-     "start": "2026-11-22T10:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
     {
      "start": "2026-11-29T10:00:00-05:00",
      "end": null,
@@ -85,40 +112,8 @@
    "categories": [
     "Nightlife"
    ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "b7301c4db9eb",
-   "title": "DayDreaming of Summer",
-   "venue": "",
-   "town": "",
-   "category": "Active",
-   "source_id": "south-coast-girls-walk",
-   "url": "https://www.southcoastgirlswalk.com/our-schedule/daydreaming-of-summer-1",
-   "cost": "",
-   "first_start": "2026-11-22T10:00:00-05:00",
-   "last_start": "2026-11-22T10:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-11-22T10:00:00-05:00",
-     "end": "2026-11-22T11:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "This week we've got another double walk day, this time back to the shore to two of our favorite places! Start the morning with us at one of our all-time favorite spots, horseneck beach!",
-   "categories": [
-    "Active"
-   ],
    "approval": "approved",
-   "decided_by": "mail@l3l.us",
+   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -133,17 +128,12 @@
    "source_id": "standing-new-bedford",
    "url": "https://www.ciscokitchenbar.com/happenings/",
    "cost": "",
-   "first_start": "2026-11-22T10:00:00-05:00",
-   "last_start": "2027-02-14T10:00:00-05:00",
+   "first_start": "2026-11-29T10:00:00-05:00",
+   "last_start": "2027-02-21T10:00:00-05:00",
    "count": 13,
    "cadence": "weekly",
    "weekday": 6,
    "occurrences": [
-    {
-     "start": "2026-11-22T10:00:00-05:00",
-     "end": "2026-11-22T14:00:00-05:00",
-     "all_day": false
-    },
     {
      "start": "2026-11-29T10:00:00-05:00",
      "end": "2026-11-29T14:00:00-05:00",
@@ -203,6 +193,11 @@
      "start": "2027-02-14T10:00:00-05:00",
      "end": "2027-02-14T14:00:00-05:00",
      "all_day": false
+    },
+    {
+     "start": "2027-02-21T10:00:00-05:00",
+     "end": "2027-02-21T14:00:00-05:00",
+     "all_day": false
     }
    ],
    "summary": "",
@@ -225,61 +220,39 @@
    "edited_on": "2026-11-22"
   },
   {
-   "id": "59c576de1986",
-   "title": "National Lampoon's Christmas Vacation (1989)",
-   "venue": "The Zeiterion",
+   "id": "23b0b58d6454",
+   "title": "Chef Hiroki tuna carving",
+   "venue": "Cisco Brewers Kitchen & Bar",
    "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "zeiterion",
-   "url": "https://zeiterion.org/events/national-lampoon",
+   "category": "Nightlife",
+   "source_id": "standing-new-bedford",
+   "url": "https://www.ciscokitchenbar.com/happenings/",
    "cost": "",
-   "first_start": "2026-11-22T14:00:00-05:00",
-   "last_start": "2026-11-22T14:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
+   "first_start": "2026-12-01T00:00:00-05:00",
+   "last_start": "2027-02-02T00:00:00-05:00",
+   "count": 3,
+   "cadence": "monthly",
+   "weekday": 1,
    "occurrences": [
     {
-     "start": "2026-11-22T14:00:00-05:00",
+     "start": "2026-12-01T00:00:00-05:00",
      "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "source trust",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "aa916f2461c6",
-   "title": "Women's Walk",
-   "venue": "Russells Mills Woods",
-   "town": "Dartmouth",
-   "category": "Active",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/womens-walk/",
-   "cost": "Free",
-   "first_start": "2026-11-23T09:00:00-05:00",
-   "last_start": "2026-11-23T09:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
+     "all_day": true
+    },
     {
-     "start": "2026-11-23T09:00:00-05:00",
-     "end": "2026-11-23T10:00:00-05:00",
-     "all_day": false
+     "start": "2027-01-05T00:00:00-05:00",
+     "end": null,
+     "all_day": true
+    },
+    {
+     "start": "2027-02-02T00:00:00-05:00",
+     "end": null,
+     "all_day": true
     }
    ],
-   "summary": "Join us for a fun pop-up walk at Russells Mills Woods. This walk is led by volunteer Kathryn Gollub. Women's walks are typically held rain or shine, but please check our website and social media before the walk for any weather related cancellations. We don't have an official address, but our closest",
+   "summary": "A whole sustainably caught tuna carved in front of the room, served as sashimi and poke. Reservations on the venue's page.",
    "categories": [
-    "Active"
+    "Nightlife"
    ],
    "approval": "approved",
    "decided_by": "mail@l3l.us",
@@ -297,17 +270,12 @@
    "source_id": "standing-new-bedford",
    "url": "https://www.playarcadenb.com/",
    "cost": "",
-   "first_start": "2026-11-25T19:00:00-05:00",
-   "last_start": "2027-02-17T19:00:00-05:00",
+   "first_start": "2026-12-02T19:00:00-05:00",
+   "last_start": "2027-02-24T19:00:00-05:00",
    "count": 13,
    "cadence": "weekly",
    "weekday": 2,
    "occurrences": [
-    {
-     "start": "2026-11-25T19:00:00-05:00",
-     "end": "2026-11-25T21:00:00-05:00",
-     "all_day": false
-    },
     {
      "start": "2026-12-02T19:00:00-05:00",
      "end": "2026-12-02T21:00:00-05:00",
@@ -367,6 +335,11 @@
      "start": "2027-02-17T19:00:00-05:00",
      "end": "2027-02-17T21:00:00-05:00",
      "all_day": false
+    },
+    {
+     "start": "2027-02-24T19:00:00-05:00",
+     "end": "2027-02-24T21:00:00-05:00",
+     "all_day": false
     }
    ],
    "summary": "",
@@ -389,17 +362,12 @@
    "source_id": "standing-new-bedford",
    "url": "https://newbeigema.squarespace.com/",
    "cost": "",
-   "first_start": "2026-11-25T19:00:00-05:00",
-   "last_start": "2027-02-17T19:00:00-05:00",
+   "first_start": "2026-12-02T19:00:00-05:00",
+   "last_start": "2027-02-24T19:00:00-05:00",
    "count": 13,
    "cadence": "weekly",
    "weekday": 2,
    "occurrences": [
-    {
-     "start": "2026-11-25T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
     {
      "start": "2026-12-02T19:00:00-05:00",
      "end": null,
@@ -459,6 +427,11 @@
      "start": "2027-02-17T19:00:00-05:00",
      "end": null,
      "all_day": false
+    },
+    {
+     "start": "2027-02-24T19:00:00-05:00",
+     "end": null,
+     "all_day": false
     }
    ],
    "summary": "Themed rounds mixed with general trivia; play alone or with a team. Reservations are not required.",
@@ -473,6 +446,48 @@
    "edited_on": ""
   },
   {
+   "id": "18527ed7c426",
+   "title": "Day Drinkers Music Thursdays",
+   "venue": "Cisco Brewers Kitchen & Bar",
+   "town": "New Bedford",
+   "category": "Nightlife",
+   "source_id": "cisco-live-music",
+   "url": "https://www.ciscokitchenbar.com/live-music/",
+   "cost": "",
+   "first_start": "2026-12-03T18:00:00-05:00",
+   "last_start": "2026-12-17T18:00:00-05:00",
+   "count": 3,
+   "cadence": "weekly",
+   "weekday": 3,
+   "occurrences": [
+    {
+     "start": "2026-12-03T18:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2026-12-10T18:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2026-12-17T18:00:00-05:00",
+     "end": null,
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "approved",
+   "decided_by": "cmandle015@gmail.com",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
    "id": "1fc8a5984799",
    "title": "Karaoke",
    "venue": "PLAY Arcade",
@@ -481,17 +496,12 @@
    "source_id": "standing-new-bedford",
    "url": "https://www.playarcadenb.com/",
    "cost": "",
-   "first_start": "2026-11-26T20:00:00-05:00",
-   "last_start": "2027-02-18T20:00:00-05:00",
+   "first_start": "2026-12-03T20:00:00-05:00",
+   "last_start": "2027-02-25T20:00:00-05:00",
    "count": 13,
    "cadence": "weekly",
    "weekday": 3,
    "occurrences": [
-    {
-     "start": "2026-11-26T20:00:00-05:00",
-     "end": "2026-11-27T00:00:00-05:00",
-     "all_day": false
-    },
     {
      "start": "2026-12-03T20:00:00-05:00",
      "end": "2026-12-04T00:00:00-05:00",
@@ -551,266 +561,10 @@
      "start": "2027-02-18T20:00:00-05:00",
      "end": "2027-02-19T00:00:00-05:00",
      "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "d89f8045f686",
-   "title": "Live Music: Tayla Davis",
-   "venue": "Sakonnet Vineyard",
-   "town": "Little Compton",
-   "category": "Nightlife",
-   "source_id": "sakonnet-vineyard",
-   "url": "https://www.sakonnetwine.com/events/live-music-tayla-davis",
-   "cost": "",
-   "first_start": "2026-11-27T15:00:00-05:00",
-   "last_start": "2026-11-27T15:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-11-27T15:00:00-05:00",
-     "end": "2026-11-27T18:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "db13d4947a44",
-   "title": "Declan Kelehan",
-   "venue": "Cisco Brewers Kitchen & Bar",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "cisco-live-music",
-   "url": "https://www.ciscokitchenbar.com/live-music/",
-   "cost": "",
-   "first_start": "2026-11-27T19:00:00-05:00",
-   "last_start": "2026-12-26T19:00:00-05:00",
-   "count": 2,
-   "cadence": "irregular",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-11-27T19:00:00-05:00",
-     "end": null,
-     "all_day": false
     },
     {
-     "start": "2026-12-26T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "452cf38f822a",
-   "title": "Wellness Series",
-   "venue": "",
-   "town": "Dartmouth",
-   "category": "Learn",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/wellness/",
-   "cost": "$10 – $20",
-   "first_start": "2026-11-28T09:00:00-05:00",
-   "last_start": "2026-11-28T09:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-11-28T09:00:00-05:00",
-     "end": "2026-11-28T10:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Join us for six weeks of wellness, spread over the course of the year! Together, we'll explore themes like mindful awareness, natural movement, the health benefits of eating locally, and embracing joy through fun, community-centered activities. Whether you're looking to reboot your health routine, r",
-   "categories": [
-    "Learn"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "e9e34f0bd299",
-   "title": "Exercise Walk",
-   "venue": "Russells Mills Woods",
-   "town": "Dartmouth",
-   "category": "Active",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/exercise-walk/",
-   "cost": "Free",
-   "first_start": "2026-11-28T09:00:00-05:00",
-   "last_start": "2026-11-28T09:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-11-28T09:00:00-05:00",
-     "end": "2026-11-28T10:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Join us for a fun walk through Russells Mills Woods. Throughout the hike, we will stop to perform other exercises, whether a standing yoga or strength pose, or something energetic. Explore nature, get your heartrate up, and feel strong! Led by Karen Rocha. About Karen: Karen is a DNRT Board Member a",
-   "categories": [
-    "Active"
-   ],
-   "approval": "approved",
-   "decided_by": "bootstrap",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "1bf2b59ba8ce",
-   "title": "Compass Kids at Four Ponds",
-   "venue": "Four Ponds Conservation Area - Bourne Town Forest",
-   "town": "",
-   "category": "Community",
-   "source_id": "buzzards-bay-coalition",
-   "url": "https://savebuzzardsbay.org/events/bay-adventures/compass-kids-at-four-ponds",
-   "cost": "",
-   "first_start": "2026-11-28T10:00:00-05:00",
-   "last_start": "2026-11-28T10:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-11-28T10:00:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "Turn your family trail walk into an outdoor navigation quest with Compass Kids!",
-   "categories": [
-    "Community"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "d02b7dceb0ab",
-   "title": "Small Business Saturday",
-   "venue": "",
-   "town": "",
-   "category": "Seasonal",
-   "source_id": "south-coast-girls-walk",
-   "url": "https://www.southcoastgirlswalk.com/our-schedule/small-business-saturday",
-   "cost": "",
-   "first_start": "2026-11-28T10:00:00-05:00",
-   "last_start": "2026-11-28T10:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-11-28T10:00:00-05:00",
-     "end": "2026-11-28T11:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Small Business Saturday at Kilburn Mill 🛍️☕️ We're kicking off the weekend in New Bedford with coffee, movement, and holiday shopping! Fuel up: Grab a coffee at Society Coffee Bar at 9:00am Get moving: Choose between an indoor stroll through the mill or an outdoor walk (weather permitting!) 10:00am ",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "ac250c42a90d",
-   "title": "Cape Cod Canal",
-   "venue": "",
-   "town": "",
-   "category": "Community",
-   "source_id": "south-coast-girls-walk",
-   "url": "https://www.southcoastgirlswalk.com/our-schedule/small-business-saturday-t73ex",
-   "cost": "",
-   "first_start": "2026-11-28T10:00:00-05:00",
-   "last_start": "2026-11-28T10:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-11-28T10:00:00-05:00",
-     "end": "2026-11-28T11:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "We're taking things to a new neighborhood! Our amazing Ambassador Cindy is leading you to one of our most-requested spots for a scenic Sunday morning stroll right along the water at the much awaited Cape Cod Canal!",
-   "categories": [
-    "Community"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "0f566c0e4bb0",
-   "title": "Live Music: Dave Alves",
-   "venue": "Sakonnet Vineyard",
-   "town": "Little Compton",
-   "category": "Nightlife",
-   "source_id": "sakonnet-vineyard",
-   "url": "https://www.sakonnetwine.com/events/c5bsdjd6p8wwgxn3kywflc47z6n7wc",
-   "cost": "",
-   "first_start": "2026-11-28T13:00:00-05:00",
-   "last_start": "2026-11-28T13:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-11-28T13:00:00-05:00",
-     "end": "2026-11-28T16:00:00-05:00",
+     "start": "2027-02-25T20:00:00-05:00",
+     "end": "2027-02-26T00:00:00-05:00",
      "all_day": false
     }
    ],
@@ -820,154 +574,6 @@
    ],
    "approval": "approved",
    "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "cc95b9dda4c0",
-   "title": "Merrick Brannigan",
-   "venue": "Cisco Brewers Kitchen & Bar",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "cisco-live-music",
-   "url": "https://www.ciscokitchenbar.com/live-music/",
-   "cost": "",
-   "first_start": "2026-11-28T19:00:00-05:00",
-   "last_start": "2026-11-28T19:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-11-28T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "23b0b58d6454",
-   "title": "Chef Hiroki tuna carving",
-   "venue": "Cisco Brewers Kitchen & Bar",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "standing-new-bedford",
-   "url": "https://www.ciscokitchenbar.com/happenings/",
-   "cost": "",
-   "first_start": "2026-12-01T00:00:00-05:00",
-   "last_start": "2027-02-02T00:00:00-05:00",
-   "count": 3,
-   "cadence": "monthly",
-   "weekday": 1,
-   "occurrences": [
-    {
-     "start": "2026-12-01T00:00:00-05:00",
-     "end": null,
-     "all_day": true
-    },
-    {
-     "start": "2027-01-05T00:00:00-05:00",
-     "end": null,
-     "all_day": true
-    },
-    {
-     "start": "2027-02-02T00:00:00-05:00",
-     "end": null,
-     "all_day": true
-    }
-   ],
-   "summary": "A whole sustainably caught tuna carved in front of the room, served as sashimi and poke. Reservations on the venue's page.",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "12ec6103cd39",
-   "title": "Holiday Gnome Roam - Self-Guided Hike",
-   "venue": "Paskamansett Woods",
-   "town": "Dartmouth",
-   "category": "Seasonal",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/holiday-gnome-roam-self-guided-hike/",
-   "cost": "Free",
-   "first_start": "2026-12-01T08:00:00-05:00",
-   "last_start": "2026-12-01T08:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-01T08:00:00-05:00",
-     "end": "2026-12-31T17:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Our Gnomes are roamin' again! Look for Wallace and Pebbles, our resident gnomes, and their tiny friends along the trail. Take a hike and see the gnomes anytime from dawn to dusk throughout December.",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "18527ed7c426",
-   "title": "Day Drinkers Music Thursdays",
-   "venue": "Cisco Brewers Kitchen & Bar",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "cisco-live-music",
-   "url": "https://www.ciscokitchenbar.com/live-music/",
-   "cost": "",
-   "first_start": "2026-12-03T18:00:00-05:00",
-   "last_start": "2026-12-17T18:00:00-05:00",
-   "count": 3,
-   "cadence": "weekly",
-   "weekday": 3,
-   "occurrences": [
-    {
-     "start": "2026-12-03T18:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2026-12-17T18:00:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "pending",
-   "decided_by": "",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -1030,8 +636,8 @@
    "categories": [
     "Nightlife"
    ],
-   "approval": "pending",
-   "decided_by": "",
+   "approval": "approved",
+   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -1200,8 +806,8 @@
    "categories": [
     "Nightlife"
    ],
-   "approval": "pending",
-   "decided_by": "",
+   "approval": "approved",
+   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -1304,70 +910,6 @@
    "edited_on": ""
   },
   {
-   "id": "443923d848e0",
-   "title": "Wickets Wonderland",
-   "venue": "Onset Bay Center",
-   "town": "Wareham",
-   "category": "Active",
-   "source_id": "buzzards-bay-coalition",
-   "url": "https://savebuzzardsbay.org/events/bay-adventures/wickets-wonderland",
-   "cost": "",
-   "first_start": "2026-12-07T00:00:00-05:00",
-   "last_start": "2026-12-07T00:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-07T00:00:00-05:00",
-     "end": null,
-     "all_day": true
-    }
-   ],
-   "summary": "Looking for your next wintry adventure? Join us for a quick boat ride over to Wickets Island, where you'll climb the stairs and experience the 360° view from the top of the island!",
-   "categories": [
-    "Active"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "d54834761833",
-   "title": "Smith Farm Trail Work Party",
-   "venue": "Smith Farm",
-   "town": "Dartmouth",
-   "category": "Active",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/smith-farm-trail-work-party/",
-   "cost": "Free",
-   "first_start": "2026-12-09T09:00:00-05:00",
-   "last_start": "2026-12-09T09:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-09T09:00:00-05:00",
-     "end": "2026-12-09T12:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Details to be announced soon. No registration required; just show up! Tools and snacks provided.",
-   "categories": [
-    "Active"
-   ],
-   "approval": "approved",
-   "decided_by": "bootstrap",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
    "id": "3ae2e4cfbec0",
    "title": "Pete the Cat",
    "venue": "The Zeiterion",
@@ -1394,262 +936,6 @@
    ],
    "approval": "approved",
    "decided_by": "source trust",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "f54e688a31cc",
-   "title": "Hikes for Tykes",
-   "venue": "",
-   "town": "Dartmouth",
-   "category": "Active",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/hikes-for-tykes/",
-   "cost": "$10",
-   "first_start": "2026-12-10T10:00:00-05:00",
-   "last_start": "2026-12-10T10:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T10:00:00-05:00",
-     "end": "2027-08-12T11:15:00-04:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Bring your little explorer as we journey through the woods! Each month we will visit a new property and have a new topic for your preschool aged explorer to learn about. All sessions include a take home activity (these take home packets cannot be guaranteed for those that sign up with less than 24 h",
-   "categories": [
-    "Active"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "c630e36e3e56",
-   "title": "Youth Services: Paint a Holiday Tree!",
-   "venue": "New Bedford Free Public Library",
-   "town": "New Bedford",
-   "category": "Community",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T15:00:00-05:00",
-   "last_start": "2026-12-10T15:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T15:00:00-05:00",
-     "end": "2026-12-10T17:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Youth Services: Paint a Holiday Tree! New Bedford Main Library's Youth Services 613 Pleasant Street Visit the New Bedford Main Library's Youth Services to Paint a Holiday Tree! Kids can paint their next masterpiece with washable paint supplies available. There is no registration for this free youth ",
-   "categories": [
-    "Community"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "e54575eb80cb",
-   "title": "Christmas on County",
-   "venue": "Rotch Duff Jones House, 396 County St",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:00:00-05:00",
-   "last_start": "2026-12-10T16:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:00:00-05:00",
-     "end": "2026-12-10T18:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Christmas on County Rotch Duff Jones House, 396 County St Celebrate the season at the RJD with beautifully decorated holiday rooms, festive fun, and the annual Cookie Challenge. Wear your ugliest holiday sweater, sample homemade cookies, and vote for your favorite. Donations are welcome. This event ",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "eb4ad85e22a1",
-   "title": "Meet and Greet with Santa!",
-   "venue": "United Way 128 Union St.",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:30:00-05:00",
-   "last_start": "2026-12-10T16:30:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:30:00-05:00",
-     "end": "2026-12-10T18:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Meet and Greet with Santa! United Way 128 Union St. Bring the whole family for a special Meet and Greet with Santa! Kids can share their wishes, snap festive photos, and experience the joy of the season. Enjoy cookies, crafts, and a visit from our festive face painter during AHA! New Bedford. Ends: ",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "d4237e80a7f7",
-   "title": "Open House on AHA!",
-   "venue": "3rd EyE Youth Empowerment",
-   "town": "New Bedford",
-   "category": "Community",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:30:00-05:00",
-   "last_start": "2026-12-10T16:30:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:30:00-05:00",
-     "end": "2026-12-10T21:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Open House on AHA! 3rd EyE Youth Empowerment, 230 Union Street Drop by 3rd EyE's community incubator at 230 Union Street for an evening of creativity, connections and community conversations. *Community Note - 230 Union Street is a radically inclusive safe space where the door is kept locked. There ",
-   "categories": [
-    "Community"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "854c84a5589a",
-   "title": "Open House At Pathways to Freedom and Caricatures with Deutra",
-   "venue": "Pathways 2 Freedom Hub, 669 Purchase Street",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:00:00-05:00",
-   "last_start": "2026-12-10T17:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:00:00-05:00",
-     "end": "2026-12-10T20:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Open House At Pathways to Freedom and Caricatures with Deutra Pathways 2 Freedom Hub, 669 Purchase Street Experience all that Pathways to Freedom has to offer the community at their Open House, and meet Deutra, a talented artist whose work celebrates creativity, storytelling, and self-expression. Wa",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "b66835cbbecd",
-   "title": "On Matter: A Northeast Regional Ceramics & Printmaking Exhibition",
-   "venue": "The Star Store",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:00:00-05:00",
-   "last_start": "2026-12-10T17:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:00:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "On Matter: A Northeast Regional Ceramics & Printmaking Exhibition The Star Store, 715 Purchase Street Join us at the Star Store for On Matter, a regional exhibition that brings together ceramics and printmaking, both practices rooted in materials and process. This exhibition explores why making matt",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "461b72a2bfae",
-   "title": "Holiday Fun at New Bedford Community Health!",
-   "venue": "New Bedford Community Health Courtyard: 384 Acushnet Ave",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:00:00-05:00",
-   "last_start": "2026-12-10T17:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Holiday Fun at New Bedford Community Health! New Bedford Community Health Courtyard: 384 Acushnet Ave Get into the holiday spirit with New Bedford Community Health during December AHA! Night! Join us for a festive evening featuring photos with Santa, make-your-own Christmas ornaments, a hot chocolat",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -1698,166 +984,6 @@
    "edited_on": ""
   },
   {
-   "id": "fc247bff53f4",
-   "title": "Follow the Carolers!- Traditional American Songs- AHA! Moment",
-   "venue": "Beauty Union 338 Acushnet Ave",
-   "town": "Acushnet",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Follow the Carolers!- Traditional American Songs- AHA! Moment Beauty Union 338 Acushnet Ave The Multi-Cultural Trio: Many Voices, One Community Stop by Beauty Union, a salon and collective of beauty artists in downtown New Bedford, and enjoy the sounds of the season and follow along with the Trio. F",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "72b770c8842d",
-   "title": "Follow the Carolers!- Songs of Africa- AHA! Moment",
-   "venue": "Bento's Bar and Grille",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Follow the Carolers!- Songs of Africa- AHA! Moment Bento's Bar and Grille, 555 Pleasant St. Follow the Carolers From Bento's! Gather with friends and neighbors for an inspiring holiday musical presentation featuring the renowned music ministry of Pastor Lauri Gomes and the congregation of Union Bapt",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "98fe2d7e3acb",
-   "title": "Follow The Carolers! - Puerto Rican Traditions- AHA! Moment",
-   "venue": "Unitarian Universalist Church, 71 8th St.",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Follow The Carolers! - Puerto Rican Traditions- AHA! Moment Unitarian Universalist Church, 71 8th St. Follow the Carolers from First Unitarian Church! Join the Puerto Rican Holiday Parranda at 6:00 pm led by Angie Vargas, The Puerto Rican Latin American Art and Culture Commitee and First Encounters ",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "856e99869fe4",
-   "title": "Arts Illuminated",
-   "venue": "Steeple Playhouse, 159 William St.",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T20:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Arts Illuminated Steeple Playhouse, 159 William St. Hosted by The New Bedford Light, this free event features short, one-on-one sessions with selected creators, framed by samples of their work. Stay for our signature Afterglow reception, where you can mingle with the artists, browse works up close, ",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "d9993e826e2c",
-   "title": "Jazz with the Buttonwood Brass Band",
-   "venue": "New Bedford Harbor Hotel",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Jazz with the Buttonwood Brass Band New Bedford Harbor Hotel, 222 Union St. Enjoy some speakeasy jazz from the Buttonwood Brass Band , on every AHA! Night at the New Bedford Harbor Hotel. Ends: 8:00pm",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
    "id": "8f4f66429cfe",
    "title": "The Preacher's Wife (1996)",
    "venue": "The Zeiterion",
@@ -1890,134 +1016,6 @@
    "edited_on": ""
   },
   {
-   "id": "8a57189c0cdc",
-   "title": "AHA! Moment- Seaport Sessions- Live Music and Zines!",
-   "venue": "Aviary Books 22 William St.",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T19:00:00-05:00",
-   "last_start": "2026-12-10T19:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T19:00:00-05:00",
-     "end": "2026-12-10T21:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "AHA! Moment- Seaport Sessions- Live Music and Zines! Aviary Books 22 William St. Join Cape Cod writer and musician Michael T. Fournier , whose zine Policymaker is celebrating its 55th issue, along with touring artists Amanda Huron and Mike Andre . Through zines, storytelling, and music, these indepe",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "8a044b453d85",
-   "title": "AHA! After Dark- Bento's Karaoke Night with DJ Big Chan",
-   "venue": "Bento's Bar and Grille",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T20:00:00-05:00",
-   "last_start": "2026-12-10T20:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T20:00:00-05:00",
-     "end": "2026-12-10T22:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "AHA! After Dark- Bento's Karaoke Night with DJ Big Chan Bento's Bar and Grille, 555 Pleasant St. Step into the spotlight and sing your heart out at Karaoke Night with DJ Chan! From today's biggest hits to favorite throwback tunes, there's a song for everyone. Whether you're taking the stage or cheer",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "c05ad05cf130",
-   "title": "Neal McCarthy Trio",
-   "venue": "The Pour Farm Tavern",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T20:00:00-05:00",
-   "last_start": "2026-12-10T20:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T20:00:00-05:00",
-     "end": "2026-12-10T23:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Neal McCarthy Trio The Pour Farm Tavern, 780 Purchase St. Grab a bite or a pint and listen to Electric Blues & Rock with the Neal McCarthy Trio as they play from 8-11:30pm. Ends: 11:30 pm",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "19708b8ba512",
-   "title": "Karaoke at PLAY",
-   "venue": "PLAY Arcade",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T20:00:00-05:00",
-   "last_start": "2026-12-10T20:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T20:00:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "Karaoke at PLAY PLAY Arcade, 34 Union St. Belt out some tunes at PLAY Arcade! There's karaoke, food, fun, and games! Ends: Midnight",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
    "id": "0afa3b86849a",
    "title": "Rob Davis",
    "venue": "Cisco Brewers Kitchen & Bar",
@@ -2042,8 +1040,8 @@
    "categories": [
     "Nightlife"
    ],
-   "approval": "pending",
-   "decided_by": "",
+   "approval": "approved",
+   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -2170,8 +1168,8 @@
    "categories": [
     "Nightlife"
    ],
-   "approval": "pending",
-   "decided_by": "",
+   "approval": "approved",
+   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -2252,38 +1250,6 @@
    "edited_on": ""
   },
   {
-   "id": "73059079afa2",
-   "title": "Helfand Farm Trail Work Party",
-   "venue": "DNRT Center @ Helfand Farm",
-   "town": "Dartmouth",
-   "category": "Active",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/helfand-farm-trail-work-party/",
-   "cost": "Free",
-   "first_start": "2026-12-17T09:00:00-05:00",
-   "last_start": "2026-12-17T09:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-17T09:00:00-05:00",
-     "end": "2026-12-17T12:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Details to come. Lunch following trail work. Tools and snacks provided. No registration required; just show up!",
-   "categories": [
-    "Active"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
    "id": "35689837979c",
    "title": "Pink Martini All-Stars present: A Season of Stars",
    "venue": "The Zeiterion",
@@ -2340,8 +1306,8 @@
    "categories": [
     "Nightlife"
    ],
-   "approval": "pending",
-   "decided_by": "",
+   "approval": "approved",
+   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -2404,8 +1370,8 @@
    "categories": [
     "Nightlife"
    ],
-   "approval": "pending",
-   "decided_by": "",
+   "approval": "approved",
+   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -2449,38 +1415,6 @@
    "edited_on": ""
   },
   {
-   "id": "c3aa825f1b94",
-   "title": "Solstice Stroll",
-   "venue": "Destruction Brook Woods",
-   "town": "Dartmouth",
-   "category": "Active",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/solstice-stroll/",
-   "cost": "Free",
-   "first_start": "2026-12-21T10:00:00-05:00",
-   "last_start": "2026-12-21T10:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-21T10:00:00-05:00",
-     "end": "2026-12-21T11:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Happy Solstice! It's officially winter. Join Linda Vanderveer on a chilly hike through DNRT's largest property. Register here!",
-   "categories": [
-    "Active"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
    "id": "d36010159f29",
    "title": "Live Music: Jake Davis",
    "venue": "Sakonnet Vineyard",
@@ -2513,64 +1447,32 @@
    "edited_on": ""
   },
   {
-   "id": "921b296fd4c6",
-   "title": "Stargazing Social at The Sawmill",
-   "venue": "The Sawmill",
-   "town": "Acushnet",
-   "category": "Active",
-   "source_id": "buzzards-bay-coalition",
-   "url": "https://savebuzzardsbay.org/events/bay-adventures/stargazing-social-at-the-sawmill",
+   "id": "db13d4947a44",
+   "title": "Declan Kelehan",
+   "venue": "Cisco Brewers Kitchen & Bar",
+   "town": "New Bedford",
+   "category": "Nightlife",
+   "source_id": "cisco-live-music",
+   "url": "https://www.ciscokitchenbar.com/live-music/",
    "cost": "",
-   "first_start": "2026-12-26T18:00:00-05:00",
-   "last_start": "2026-12-26T18:00:00-05:00",
+   "first_start": "2026-12-26T19:00:00-05:00",
+   "last_start": "2026-12-26T19:00:00-05:00",
    "count": 1,
    "cadence": "once",
    "weekday": null,
    "occurrences": [
     {
-     "start": "2026-12-26T18:00:00-05:00",
+     "start": "2026-12-26T19:00:00-05:00",
      "end": null,
      "all_day": false
     }
    ],
-   "summary": "Join us for a Stargazing Social at The Sawmill!",
+   "summary": "",
    "categories": [
-    "Active"
+    "Nightlife"
    ],
    "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "4edf208dd814",
-   "title": "New Year's Day Hike",
-   "venue": "Dike Creek Reserve",
-   "town": "Dartmouth",
-   "category": "Seasonal",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/new-years-day-hike/",
-   "cost": "Free",
-   "first_start": "2027-01-01T10:00:00-05:00",
-   "last_start": "2027-01-01T10:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2027-01-01T10:00:00-05:00",
-     "end": "2027-01-01T11:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Happy New Year! Start 2027 on the right foot, with a hike through the beautiful Dike Creek Reserve. Led by Kathryn & Brian Gollub. Registration opens December 1.",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
+   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -2822,6 +1724,38 @@
    "occurrences": [
     {
      "start": "2027-02-13T20:00:00-05:00",
+     "end": null,
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Arts"
+   ],
+   "approval": "approved",
+   "decided_by": "source trust",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "799e709ecd10",
+   "title": "Movie Pops: All John Williams",
+   "venue": "The Zeiterion",
+   "town": "New Bedford",
+   "category": "Arts",
+   "source_id": "zeiterion",
+   "url": "https://zeiterion.org/events/movie-pops-all-john-williams",
+   "cost": "",
+   "first_start": "2027-02-20T19:30:00-05:00",
+   "last_start": "2027-02-20T19:30:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-02-20T19:30:00-05:00",
      "end": null,
      "all_day": false
     }

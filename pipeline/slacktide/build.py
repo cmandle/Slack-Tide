@@ -33,7 +33,7 @@ ART = DESIGN / "art"
 SITE_NAME = "Slack Tide"
 REGION = "Swansea to Little Compton"
 UPCOMING_LIMIT = 60   # cards on the home page; the calendar carries the rest
-FONT_URL = "https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap"
+FONT_URL = "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap"
 CONTACT = "mailto:hello@slack-tide.org"
 SUMMARY_CUT = 290   # series.py keeps 300 characters; a summary this long was cut mid-sentence
 

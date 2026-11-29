@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Slack Tide type exploration, 29 November 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;900&family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;700;800;900&family=JetBrains+Mono:wght@400;500&family=Instrument+Sans:wght@400;600;700&family=Geist+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;700;800;900&family=Space+Mono:wght@400;700&family=Hanken+Grotesk:wght@400;700;800;900&family=DM+Mono:wght@400;500&family=Inter:opsz,wght@14..32,400..800&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap">
+<link rel="stylesheet" href="../../tokens.css">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--st-canvas); }
+body { margin: 0; padding: 24px; color: var(--st-ink); background: var(--st-canvas); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p { margin: 0; }
+.intro { max-width: 1200px; margin: 0 auto 20px; font: 400 12px/18px 'IBM Plex Mono', monospace; }
+.intro b { font-weight: 500; }
+.intro p + p { margin-top: 6px; }
+
+/* Each option is a frame in the site's vocabulary: paper, grid, margin lines. */
+.opt {
+  --sans: 'Archivo', sans-serif;
+  --mono: 'IBM Plex Mono', monospace;
+  --hw: 900;              /* headline weight */
+  --ht: -0.02em;          /* headline tracking */
+  --hl: 1.0;              /* headline line height */
+  --tw: 700;              /* title weight */
+  --bw: 400;              /* body weight */
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto 28px;
+  border: 2px solid var(--st-ink);
+  border-radius: 24px;
+  overflow: hidden;
+  background-color: var(--st-paper);
+  background-image:
+    linear-gradient(var(--st-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--st-grid) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+.opt::before, .opt::after {
+  content: ""; position: absolute; top: 0; bottom: 0; width: 2px; background: var(--st-margin); z-index: 5; pointer-events: none;
+}
+.opt::before { left: 46px; }
+.opt::after { right: 46px; }
+
+.label {
+  position: absolute; top: 0; right: 0; z-index: 6;
+  padding: 6px 12px; background: var(--st-ink); color: var(--st-paper);
+  font: 500 10px/1.4 'IBM Plex Mono', monospace; letter-spacing: 0.08em; text-transform: uppercase;
+  border-radius: 0 0 0 8px;
+}
+
+.head {
+  display: flex; align-items: stretch; justify-content: space-between;
+  padding: 0 64px 0 46px; border-bottom: 2px solid var(--st-rule); height: 81px;
+}
+.wordmark {
+  display: flex; align-items: center; padding: 14px 26px; background: var(--st-yellow);
+  font: 900 26px/1 var(--sans); letter-spacing: -0.02em; align-self: flex-start; margin-top: 10px;
+}
+.nav { display: flex; align-items: center; gap: 28px; font: 400 11px/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; }
+.nav .on { border-bottom: 2px solid var(--st-ink); padding-bottom: 3px; }
+.clock { display: flex; align-items: center; gap: 8px; font: 500 12px/1 var(--mono); }
+.clock .t { color: #E8532E; }
+
+.body { padding: 36px 64px 28px; }
+.hero { display: grid; grid-template-columns: 1fr 360px; gap: 40px; align-items: end; margin-bottom: 36px; }
+.hero h1 { font: var(--hw) 60px/var(--hl) var(--sans); letter-spacing: var(--ht); }
+.hero h1 em { font-style: normal; color: #E8532E; }
+.dateline { margin-top: 14px; font: 400 12px/14px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; }
+.lede { font: var(--bw) 15px/1.45 var(--sans); max-width: 42ch; }
+.lede .more { display: block; margin-top: 14px; font: 400 10px/1 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; }
+
+.sec { display: flex; justify-content: space-between; border-bottom: 2px solid var(--st-ink); padding-bottom: 4px; margin-bottom: 14px;
+  font: 500 11px/28px var(--mono); letter-spacing: 0.1em; text-transform: uppercase; }
+
+.week { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 16px; margin-bottom: 36px; }
+.week-card { display: flex; min-height: 96px; background: var(--st-paper); border: 1px solid var(--st-ink); }
+.wk-date { flex: 0 0 104px; background: var(--st-yellow); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 6px 4px; text-align: center; }
+.wk-day { font: var(--tw) 15px/1 var(--sans); }
+.wk-time { font: 400 11px/1.2 var(--mono); }
+.wk-body { flex: 1; min-width: 0; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; }
+.wk-title { font: var(--tw) 15px/1.2 var(--sans); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.wk-place { font: 400 11px/1.3 var(--mono); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.wk-chips { display: flex; gap: 5px; margin-top: 2px; }
+.wk-chip { font: 400 10px/1.2 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; padding: 3px 8px; border: 1px solid var(--st-ink); white-space: nowrap; }
+.wk-band { flex: 0 0 28px; background: var(--cat); display: flex; align-items: center; justify-content: center; writing-mode: vertical-rl; transform: rotate(180deg);
+  font: 400 10px/1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; }
+
+/* Reference-style cards: art, title, one line of body, mono tag */
+.cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin-bottom: 28px; }
+.card .art { aspect-ratio: 1 / 1.05; background: var(--cat); border: 1px solid var(--st-ink); overflow: hidden; }
+.card .art img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.card .row { display: flex; align-items: baseline; gap: 10px; margin-top: 12px; }
+.card .at { font: 500 10px/1 var(--mono); color: #E8532E; }
+.card h3 { font: var(--tw) 17px/1.15 var(--sans); letter-spacing: -0.01em; }
+.card p { margin: 6px 0 10px; font: var(--bw) 13px/1.4 var(--sans); opacity: 0.85; }
+.tag { display: inline-block; padding: 3px 9px; border-radius: 10px; background: var(--cat); font: 400 9px/1.2 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; }
+
+.foot { display: flex; justify-content: space-between; padding: 14px 64px 18px; border-top: 2px solid var(--st-rule); font: 400 10px/14px var(--mono); }
+.foot a { color: inherit; }
+
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 0 12px; height: 40px; border: 1px solid var(--st-ink); background: var(--st-paper); font: var(--tw) 13px/1 var(--sans); box-shadow: 2px 2px 0 var(--st-ink); margin-right: 10px; }
+.btn.on { background: var(--st-yellow); }
+.controls { display: flex; align-items: center; margin-bottom: 36px; }
+.controls .sel { height: 40px; border: 1px solid var(--st-ink); padding: 0 36px 0 12px; display: inline-flex; align-items: center; font: 400 12px/1 var(--mono); margin-right: auto; background: var(--st-paper); }
+
+/* The pairings */
+.opt-a { --sans: 'Archivo', sans-serif; --mono: 'IBM Plex Mono', monospace; --hw: 900; --ht: -0.045em; }
+.opt-b { --sans: 'Inter Tight', sans-serif; --mono: 'JetBrains Mono', monospace; --hw: 800; --ht: -0.035em; }
+.opt-c { --sans: 'Instrument Sans', sans-serif; --mono: 'Geist Mono', monospace; --hw: 700; --ht: -0.035em; }
+.opt-d { --sans: 'Schibsted Grotesk', sans-serif; --mono: 'Space Mono', monospace; --hw: 800; --ht: -0.03em; }
+.opt-e { --sans: 'Hanken Grotesk', sans-serif; --mono: 'DM Mono', monospace; --hw: 800; --ht: -0.035em; }
+.opt-f { --sans: 'Inter', sans-serif; --mono: 'IBM Plex Mono', monospace; --hw: 700; --ht: -0.03em; --hl: 1.08; }
+.opt-f .hero h1 { font-optical-sizing: auto; font-variation-settings: 'opsz' 32; }
+.opt-g { --sans: 'Bricolage Grotesque', sans-serif; --mono: 'IBM Plex Mono', monospace; --hw: 800; --ht: -0.03em; --hl: 1.05; }
+.opt-g .hero h1 { font-optical-sizing: auto; font-variation-settings: 'opsz' 96; }
+</style>
+</head>
+<body>
+<div class="intro">
+  <p><b>Slack Tide type exploration, 29 November 2026.</b> Five pairings read against the Tubik "Morning, mostly" reference: a heavy, tightly tracked grotesque for headlines and titles, a monospace for every label, and the plain weight of the same grotesque for body copy. Colours, grid, rules and cards are the current site vocabulary; only the fonts and the headline treatment change. All fonts are on Google Fonts.</p>
+  <p>Option A is the current pairing with the headline tightened and an accent word; it costs one CSS change. B to E swap both families.</p>
+</div>
+
+<!-- TEMPLATE: one frame per option, filled by the script below -->
+<template id="frame">
+  <section class="opt">
+    <div class="label"></div>
+    <div class="head">
+      <div class="wordmark">slack-tide</div>
+      <nav class="nav"><span class="on">Events</span><span>Groups &amp; meetups</span><span>Calendar</span><span>Map</span></nav>
+      <div class="clock"><span class="t">3.0 FT ↑</span><span>rising · high 5:55 pm</span></div>
+    </div>
+    <div class="body">
+      <div class="hero">
+        <div>
+          <h1>What's on <em>tonight,</em><br>Swansea to Little Compton.</h1>
+          <div class="dateline">Sun Nov 29 · Swansea to Little Compton · 15 towns</div>
+        </div>
+        <div class="lede">Gigs, markets, walks, talks and town meetings, gathered from the calendars local organizations already keep. Every listing is read by a person before it lands here.<span class="more">Scroll for the week ahead ⟶</span></div>
+      </div>
+      <div class="controls">
+        <span class="sel">All towns</span>
+        <span class="btn on">Events</span><span class="btn">Calendar</span><span class="btn">Map</span>
+      </div>
+      <div class="sec"><span>The week ahead</span><span>Nov 30 to Dec 6</span></div>
+      <div class="week">
+        <a class="week-card" style="--cat: var(--st-cat-nightlife)"><span class="wk-date"><span class="wk-day">FRI 4</span><span class="wk-time">7:00 PM</span></span><span class="wk-body"><span class="wk-title">Live music: Tayla Davis</span><span class="wk-place">Sakonnet Vineyard</span><span class="wk-chips"><span class="wk-chip">Little Compton</span></span></span><span class="wk-band">Nightlife</span></a>
+        <a class="week-card" style="--cat: var(--st-cat-active)"><span class="wk-date"><span class="wk-day">SAT 5</span><span class="wk-time">9:00 AM</span></span><span class="wk-body"><span class="wk-title">Women's walk</span><span class="wk-place">Russells Mills Woods</span><span class="wk-chips"><span class="wk-chip">Dartmouth</span></span></span><span class="wk-band">Active</span></a>
+        <a class="week-card" style="--cat: var(--st-cat-learn)"><span class="wk-date"><span class="wk-day">SUN 6</span><span class="wk-time">2:00 PM</span></span><span class="wk-body"><span class="wk-title">Writer's group intensive</span><span class="wk-place">Fall River Public Library</span><span class="wk-chips"><span class="wk-chip">Fall River</span></span></span><span class="wk-band">Learn</span></a>
+      </div>
+      <div class="sec"><span>Today</span><span>4 listings</span></div>
+      <div class="cards">
+        <div class="card" style="--cat: var(--st-cat-nightlife)"><div class="art"><img src="../../art/nightlife-1.svg" alt=""></div><div class="row"><span class="at">07:00</span><h3>Trivia night</h3></div><p>Six rounds, teams of up to five. The prize is a bar tab and the right to gloat.</p><span class="tag">PLAY Arcade</span></div>
+        <div class="card" style="--cat: var(--st-cat-active)"><div class="art"><img src="../../art/active-2.svg" alt=""></div><div class="row"><span class="at">09:00</span><h3>Exercise walk</h3></div><p>Two miles at a brisk pace through the woods. Dogs on leads are welcome.</p><span class="tag">Russells Mills</span></div>
+        <div class="card" style="--cat: var(--st-cat-arts)"><div class="art"><img src="../../art/arts-1.svg" alt=""></div><div class="row"><span class="at">10:00</span><h3>Beatles brunch</h3></div><p>Live covers with eggs. The third song is for whoever shows up late.</p><span class="tag">Cisco Kitchen</span></div>
+        <div class="card" style="--cat: var(--st-cat-seasonal)"><div class="art"><img src="../../art/seasonal-3.svg" alt=""></div><div class="row"><span class="at">10:00</span><h3>Small business Saturday</h3></div><p>A walk between the shops on Union Street. Same route as last year, so it counts as a tradition.</p><span class="tag">Downtown</span></div>
+      </div>
+    </div>
+    <div class="foot"><span>Every listing is read by a person before it lands here.</span><span>Spotted something wrong? <a href="#">Let us know</a></span></div>
+  </section>
+</template>
+
+<script>
+const OPTIONS = [
+  ['a', 'Option A · Archivo 900, tightened + IBM Plex Mono (current fonts)'],
+  ['b', 'Option B · Inter Tight 800 + JetBrains Mono'],
+  ['c', 'Option C · Instrument Sans 700 + Geist Mono'],
+  ['d', 'Option D · Schibsted Grotesk 800 + Space Mono'],
+  ['e', 'Option E · Hanken Grotesk 800 + DM Mono'],
+  ['f', 'Option F · Inter 700, display optical size, -0.03em, line height 1.08 + IBM Plex Mono'],
+  ['g', 'Option G · Bricolage Grotesque 800, display optical size, -0.03em, line height 1.05 + IBM Plex Mono'],
+];
+const only = new URLSearchParams(location.search).get('opt');
+const tpl = document.getElementById('frame');
+for (const [key, name] of OPTIONS) {
+  if (only && only !== key) continue;
+  const node = tpl.content.cloneNode(true);
+  node.querySelector('.opt').classList.add('opt-' + key);
+  node.querySelector('.label').textContent = name;
+  document.body.appendChild(node);
+}
+if (only) document.querySelector('.intro').hidden = true;
+</script>
+</body>
+</html>
