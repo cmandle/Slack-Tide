@@ -2,11 +2,11 @@
  "sources": {
   "explore-new-bedford": {
    "rows": 154,
-   "seconds": 4.23
+   "seconds": 4.89
   },
   "viva-fall-river": {
    "rows": 225,
-   "seconds": 13.77
+   "seconds": 15.93
   },
   "dnrt": {
    "rows": 7,
@@ -14,31 +14,31 @@
   },
   "zeiterion": {
    "rows": 22,
-   "seconds": 0.55
+   "seconds": 0.39
   },
   "aha-next-aha": {
    "rows": 22,
-   "seconds": 2.6
+   "seconds": 0.42
   },
   "cisco-live-music": {
    "rows": 16,
-   "seconds": 0.24
+   "seconds": 0.23
   },
   "south-coast-places-for-people": {
    "rows": 0,
-   "seconds": 0.39
+   "seconds": 0.41
   },
   "south-coast-girls-walk": {
    "rows": 0,
-   "seconds": 0.23
+   "seconds": 0.28
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.21
+   "seconds": 0.22
   },
   "sakonnet-vineyard": {
    "rows": 6,
-   "seconds": 0.13
+   "seconds": 0.21
   },
   "standing-new-bedford": {
    "rows": 61,
@@ -46,7 +46,7 @@
   }
  },
  "errors": {
-  "buzzards-bay-coalition": "ReadTimeout: HTTPSConnectionPool(host='www.savebuzzardsbay.org', port=443): Read timed out. (read timeout=30)"
+  "buzzards-bay-coalition": "HTTPError: 502 Server Error: Bad Gateway for url: https://www.savebuzzardsbay.org/events/bay-adventures/"
  },
  "primary_rows": 137,
  "dropped": {},
