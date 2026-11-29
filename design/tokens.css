@@ -31,18 +31,18 @@
   --st-cat-community: #B8C7D1;
 
   /* Type */
-  --st-font-sans: 'Archivo', system-ui, sans-serif;        /* titles, tabs, buttons: 700 and 900 */
+  --st-font-sans: 'Bricolage Grotesque', system-ui, sans-serif;  /* titles, tabs, buttons: 700 and 800; loaded with its opsz axis, so the headline gets the display cut (2026-11-29, was Archivo) */
   --st-font-mono: 'IBM Plex Mono', Menlo, monospace;        /* dates, places, labels, controls: 400 and 500 */
-  --st-h1-phone: 900 28px/28px var(--st-font-sans);
-  --st-h1-desktop: 900 46px/56px var(--st-font-sans);
+  --st-h1-phone: 800 28px/28px var(--st-font-sans);
+  --st-h1-desktop: 800 46px/48px var(--st-font-sans);
   --st-card-title-phone: 700 13px/1.2 var(--st-font-sans);
   --st-card-title-desktop: 700 16px/1.2 var(--st-font-sans);
   --st-row-title-phone: 700 14px/28px var(--st-font-sans);
   --st-row-title-desktop: 700 15px/28px var(--st-font-sans);
   --st-tab-phone: 700 13px/1 var(--st-font-sans);
   --st-tab-desktop: 700 15px/1 var(--st-font-sans);
-  --st-wordmark-phone: 900 20px/1 var(--st-font-sans);
-  --st-wordmark-desktop: 900 26px/1 var(--st-font-sans);
+  --st-wordmark-phone: 800 20px/1 var(--st-font-sans);
+  --st-wordmark-desktop: 800 26px/1 var(--st-font-sans);
   --st-meta-phone: 400 10px/1.3 var(--st-font-mono);
   --st-meta-desktop: 400 11px/1.4 var(--st-font-mono);
   --st-control: 400 12px/1 var(--st-font-mono);
@@ -50,6 +50,7 @@
   --st-section-heading: 500 11px/28px var(--st-font-mono);
   --st-letterspacing-caps: 0.04em;     /* uppercase mono labels */
   --st-letterspacing-heading: 0.1em;   /* uppercase section headings */
+  --st-letterspacing-display: -0.03em; /* the page heading, the wordmark, dialog headings */
 
   /* Line weights */
   --st-border-frame: 2px;      /* outer rounded frame, ink */
