@@ -181,15 +181,14 @@ svg { display: block; }
 .tide-source { opacity: 0.6; }
 .tide-unavailable { font-size: 11px; line-height: 14px; }
 
-/* Filters (revised 8 November 2026): one control row, the town select on the left and the
-   Calendar and Map buttons on the right, then the category tiles as a grid that spans the same
-   width, so both rows share their left and right edges at every size. The tiles are a 4 x 2
+/* Filters (revised 29 November 2026): the town select, then the category tiles as a grid, then
+   the view switch (List, Calendar, Map) under the tiles on the left. The tiles are a 4 x 2
    grid until the row holds eight at a readable width, then one row of eight. A container query
    decides, because the content width depends on the frame margins as well as the viewport. */
 .filters {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-areas: "select links" "tiles tiles";
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "select" "tiles" "links";
   gap: 8px;
   container-type: inline-size;
 }
@@ -208,7 +207,7 @@ svg { display: block; }
   -webkit-appearance: none;
 }
 .select svg { position: absolute; right: 12px; top: 18px; pointer-events: none; }
-.links { grid-area: links; display: flex; gap: 8px; align-items: center; font: var(--st-control); }
+.links { grid-area: links; justify-self: start; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font: var(--st-control); }
 .btn {
   display: inline-flex; align-items: center; gap: 6px;
   height: var(--st-tap-target); padding: 0 12px;
@@ -217,7 +216,7 @@ svg { display: block; }
   white-space: nowrap;
 }
 .btn:hover { color: var(--st-coral); }
-/* Calendar and Map: view buttons, not links. Bricolage bold like the tabs, a hard ink offset that
+/* List, Calendar and Map: view buttons, not links. Bricolage bold like the tabs, a hard ink offset that
    presses in on click, and the tiles' yellow on hover and focus. */
 .links .btn {
   font: 700 13px/1 var(--st-font-sans);
@@ -229,8 +228,6 @@ svg { display: block; }
 .links .btn:active { box-shadow: 0 0 0 var(--st-ink); transform: translate(2px, 2px); }
 /* The view you are on: yellow and pressed in, like a selected tile. */
 .links .btn[aria-current="page"] { background: var(--st-yellow); color: var(--st-ink); box-shadow: 0 0 0 var(--st-ink); transform: translate(2px, 2px); }
-/* DESIGN.md routes the phone to the calendar through "See the whole month"; the button is kept
-   at every width by request, so the select gives up the room on the phone. */
 .tiles { grid-area: tiles; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
 .tile {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
@@ -335,7 +332,7 @@ svg { display: block; }
 .week-show:hover { background: var(--st-yellow); }
 .week-more { align-self: flex-start; font: 400 11px/28px var(--st-font-mono); text-decoration: underline; }
 
-/* Organiser call to action and footer */
+/* Call to action (the Groups page's "Tell us about a group") and footer */
 .cta { display: flex; align-items: center; justify-content: center; height: 48px; background: var(--st-yellow); color: var(--st-ink); font: 700 14px/1 var(--st-font-sans); }
 .cta:hover { color: var(--st-ink); }
 .footer {
@@ -388,7 +385,7 @@ svg { display: block; }
   .select { width: 220px; }
   .select select { height: 40px; }
   .select svg { top: 16px; }
-  .links { justify-self: end; gap: 10px; }
+  .links { gap: 10px; }
   .btn { padding: 0 14px; }
   .links .btn { height: 40px; padding: 0 16px; }
   .tiles { gap: 8px; }
@@ -424,7 +421,6 @@ svg { display: block; }
   .wk-chip { font-size: 10px; padding: 3px 8px; }
   .wk-band { flex-basis: var(--st-week-band-w); font-size: 10px; }
   .week-more { font-size: 12px; margin-top: 4px; }
-  /* The desktop placement of the call to action is an open item in DESIGN.md; this is the artboard's. */
   .cta { align-self: flex-start; height: 39px; padding: 0 18px; border: 2px solid var(--st-ink); background: var(--st-coral); }
   .footer {
     flex-direction: row; flex-wrap: wrap; justify-content: space-between; gap: 8px 40px;
@@ -455,8 +451,8 @@ svg { display: block; }
   .tabs { flex: 1 1 auto; flex-wrap: nowrap; padding: 14px 20px 0 24px; }
 }
 
-/* Add your event: the page and the pop-up share one form. Same vocabulary as the controls:
-   1 px ink outlines, mono labels, yellow submit, nothing rounded. */
+/* Add an event: the form on its own tab. Same vocabulary as the controls: 1 px ink outlines,
+   mono labels, yellow submit, nothing rounded. */
 .add-intro { font: 400 11px/14px var(--st-font-mono); max-width: 60ch; }
 .add h1 { font: var(--st-h1-phone); letter-spacing: var(--st-letterspacing-display); }
 .add .back { font: 400 11px/28px var(--st-font-mono); text-decoration: underline; }
@@ -483,28 +479,35 @@ svg { display: block; }
 .submit:disabled { opacity: 0.4; cursor: default; }
 .form-status { font: 400 11px/14px var(--st-font-mono); }
 .form-status.is-bad { color: var(--st-coral); }
-.add-dialog {
-  width: min(600px, calc(100vw - 32px)); max-height: calc(100vh - 32px); overflow: auto;
-  padding: 20px; margin: auto;
-  border: 2px solid var(--st-ink); border-radius: 0; background: var(--st-paper); color: var(--st-ink);
-}
-.add-dialog::backdrop { background: rgba(26, 26, 26, 0.45); }
-.add-dialog-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 10px; }
-.add-dialog h2 { font: 800 22px/1 var(--st-font-sans); letter-spacing: var(--st-letterspacing-display); }
-.add-dialog .add-intro { margin-bottom: 14px; }
-.dialog-close {
-  width: 36px; height: 36px; border: 1px solid var(--st-ink); border-radius: 0; background: var(--st-paper);
-  font: 400 20px/1 var(--st-font-mono);
-}
-.dialog-close:hover { background: var(--st-yellow); }
+
+/* About: a column of short sections, a mono label over each paragraph. */
+.about h1 { font: var(--st-h1-phone); letter-spacing: var(--st-letterspacing-display); }
+.about .back { font: 400 11px/28px var(--st-font-mono); text-decoration: underline; }
+.about-prose { display: flex; flex-direction: column; gap: 18px; max-width: 62ch; }
+.about-prose section { display: flex; flex-direction: column; gap: 6px; }
+.about-prose h2 { font: 400 11px/14px var(--st-font-mono); letter-spacing: var(--st-letterspacing-caps); text-transform: uppercase; }
+.about-prose p { font: 400 15px/1.5 var(--st-font-sans); }
+.about-prose a { text-decoration: underline; }
 
 /* Calendar: a month at a time. Phone: a list of days, each a card in the week card's
    vocabulary (yellow date cell, list beside it), empty days left out. Desktop: the Sunday-first
    grid, 1 px ink rules, three events per cell before "+N more". */
 .cal h1 { font: var(--st-h1-phone); letter-spacing: var(--st-letterspacing-display); }
 .cal .back { font: 400 11px/28px var(--st-font-mono); text-decoration: underline; }
-.cal-nav { display: flex; justify-content: space-between; gap: 8px; font: var(--st-control); }
-.cal-nav .btn.is-off { opacity: 0.35; }
+/* Month stepper: two square arrow buttons sharing one ink edge, beside the month heading. */
+.cal .hero-title { align-items: center; }
+@media (max-width: 699px) { .cal .stickers { display: none; } }   /* the stepper has the room after the heading on the phone */
+.cal-nav { display: inline-flex; flex: 0 0 auto; }
+.cal-step {
+  display: flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px;
+  border: var(--st-border-control) solid var(--st-ink); background: var(--st-paper); color: var(--st-ink);
+  font: 700 16px/1 var(--st-font-sans);
+}
+.cal-step + .cal-step { margin-left: calc(-1 * var(--st-border-control)); }
+a.cal-step:hover, a.cal-step:focus-visible { background: var(--st-yellow); color: var(--st-ink); position: relative; }
+a.cal-step:focus-visible { outline: 2px solid var(--st-ink); outline-offset: 2px; }
+.cal-step.is-off { color: rgba(26, 26, 26, 0.3); }
 .cal-head { display: none; }
 .cal-grid { display: flex; flex-direction: column; gap: 10px; }
 .cal-day { display: flex; border: var(--st-border-card) solid var(--st-ink); background: var(--st-paper); min-height: 56px; }
@@ -635,10 +638,12 @@ a.rev-btn { display: inline-flex; align-items: center; text-decoration: none; }
 .rev-count { font: 500 11px/1 var(--st-font-mono); letter-spacing: var(--st-letterspacing-caps); text-transform: uppercase; }
 
 @media (min-width: 700px) {
-  .add h1, .admin h1, .cal h1 { font: var(--st-h1-desktop); letter-spacing: var(--st-letterspacing-display); }
+  .add h1, .about h1, .admin h1, .cal h1 { font: var(--st-h1-desktop); letter-spacing: var(--st-letterspacing-display); }
   .adm-tab { padding: 10px 16px; font-size: 14px; }
   .add-intro { font: var(--st-meta-desktop); line-height: 1.6; }
-  .add-dialog { padding: 28px; }
+  .about-prose { gap: 22px; }
+  .about-prose h2 { font-size: 12px; }
+  .about-prose p { font-size: 17px; }
   /* Calendar grid */
   .cal-head {
     display: grid; grid-template-columns: repeat(7, minmax(0, 1fr));

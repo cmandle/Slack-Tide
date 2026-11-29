@@ -15,6 +15,26 @@
   var showMore = document.getElementById("week-show");
   var state = { town: "", cat: "" };
 
+  /* The town and the category follow the visitor between the List, Calendar and Map views for as
+     long as the browser tab is open (sessionStorage), so switching views keeps the selection. */
+  var STORE = "st-filter";
+  var isView = !!townSelect || tiles.length > 0;
+  function restore() {
+    try {
+      var saved = JSON.parse(window.sessionStorage.getItem(STORE) || "{}");
+      if (typeof saved.town === "string") state.town = saved.town;
+      if (typeof saved.cat === "string") state.cat = saved.cat;
+    } catch (e) {}
+    if (townSelect) {
+      townSelect.value = state.town;
+      if (townSelect.value !== state.town) { state.town = ""; townSelect.value = ""; }   /* a town this page does not list */
+    }
+    if (state.cat && !tiles.some(function (t) { return t.getAttribute("data-cat") === state.cat; })) state.cat = "";
+  }
+  function remember() {
+    try { window.sessionStorage.setItem(STORE, JSON.stringify(state)); } catch (e) {}
+  }
+
   /* A listing carries every category it is in as data-cats (slugs, space-separated; the
      primary alone is data-cat), so a tile matches it under any of them. */
   function hasCat(el, cat) {
@@ -28,6 +48,7 @@
   }
 
   function applyFilters() {
+    remember();
     var shown = 0, weekShown = 0;
     cards.forEach(function (c) { var on = matches(c); c.hidden = !on; if (on) shown++; });
     rows.forEach(function (r) { var on = matches(r); r.hidden = !on || weekShown >= upLimit; if (on) weekShown++; });
@@ -72,7 +93,6 @@
   }
   if (showMore) {
     showMore.addEventListener("click", function () { upLimit += UP_STEP; applyFilters(); });
-    applyFilters();
   }
   calDays.forEach(function (day) {
     var more = day.querySelector(".cal-more");
@@ -81,7 +101,6 @@
   if (calDays.length) {
     var resized;
     window.addEventListener("resize", function () { clearTimeout(resized); resized = setTimeout(applyFilters, 150); });
-    applyFilters();
   }
   tiles.forEach(function (t) {
     t.addEventListener("click", function () {
@@ -92,6 +111,18 @@
     });
   });
 
+  /* First pass, with the selection carried over from the last view. It waits for the other
+     deferred scripts so that map.js is listening when the filter is announced. */
+  if (isView) {
+    restore();
+    if (document.readyState !== "complete") document.addEventListener("DOMContentLoaded", applyFilters);
+    else applyFilters();
+    /* Again once the page is shown: Back and Forward bring a page back with the town it had when
+       it was left (the browser refills the select, or revives the whole page from its cache);
+       the selection made since wins. */
+    window.addEventListener("pageshow", function (e) { restore(); if (e.persisted) upLimit = UP_STEP; applyFilters(); });
+  }
+
   /* Stickers drift aside while a section tab is hovered or focused. */
   var stickers = document.querySelector(".stickers");
   if (stickers) {
@@ -99,16 +130,6 @@
       ["mouseenter", "focus"].forEach(function (ev) { tab.addEventListener(ev, function () { stickers.classList.add("is-nudged"); }); });
       ["mouseleave", "blur"].forEach(function (ev) { tab.addEventListener(ev, function () { stickers.classList.remove("is-nudged"); }); });
     });
-  }
-
-  /* Add your event: the call to action opens the pop-up where <dialog> exists, else follows the link. */
-  var dialog = document.getElementById("add-dialog");
-  if (dialog && typeof dialog.showModal === "function") {
-    Array.prototype.forEach.call(document.querySelectorAll("[data-dialog='add-dialog']"), function (cta) {
-      cta.addEventListener("click", function (e) { e.preventDefault(); dialog.showModal(); });
-    });
-    Array.prototype.forEach.call(dialog.querySelectorAll("[data-close]"), function (b) { b.addEventListener("click", function () { dialog.close(); }); });
-    dialog.addEventListener("click", function (e) { if (e.target === dialog) dialog.close(); });
   }
 
   /* The form posts to a Google Form when one is configured (data-action), else it opens the

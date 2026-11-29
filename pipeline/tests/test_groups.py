@@ -50,7 +50,7 @@ def test_groups_page_is_a_directory_with_next_dates(tmp_path, monkeypatch):
     build.build(events_json(tmp_path), out, now=NOW)
     html = (out / "groups" / "index.html").read_text(encoding="utf-8")
     assert "is coming" not in html and "<h1>Groups &amp; meetups</h1>" in html and "Community groups" not in html
-    assert '<span class="long">Groups &amp; meetups</span>' in html and "<title>Slack Tide · Groups &amp; meetups</title>" in html
+    assert '<span class="long">Groups</span>' in html and "<title>Slack Tide · Groups &amp; meetups</title>" in html
     assert "2 groups · Swansea to Little Compton" in html
     assert html.count('class="group-card"') == 2 and 'id="test-walkers"' in html
     assert '<h2 class="gc-name">Test Walkers</h2>' in html and "Walks on the shore &amp; talks about it." in html

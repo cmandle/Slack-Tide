@@ -109,23 +109,40 @@ def test_build_writes_pages_and_reads_config(data, tmp_path):
     cal = (out / "calendar" / "index.html").read_text(encoding="utf-8")
     assert "<h1>December 2098</h1>" in cal and 'data-date="2098-12-31" data-today' in cal
     assert cal.count('class="cal-day"') == 35 and 'data-date="2098-11-30" data-outside' in cal   # Dec 1 2098 is a Monday; Sunday-first, padded to whole weeks
-    assert '<a class="btn" href="../calendar/2099-01/">January →</a>' in cal and '<span class="btn is-off">← </span>' in cal
+    # The month stepper sits in the heading row: a greyed arrow at the start of the window, the next month by name on the other.
+    assert '<a class="cal-step" href="../calendar/2099-01/" rel="next" aria-label="January 2099"' in cal and '<span class="cal-step is-off" aria-hidden="true">←</span>' in cal
+    assert cal.index('class="filters"') < cal.index("<h1>") < cal.index('class="cal-nav"') < cal.index('class="cal-head"')   # controls first, then the heading
+    assert html.index('class="filters"') < html.index("<h1>Today</h1>")
     assert (out / "calendar" / "2099-01" / "index.html").exists() and (out / "calendar" / "2099-02" / "index.html").exists()
     jan = (out / "calendar" / "2099-01" / "index.html").read_text(encoding="utf-8")
-    assert '<a class="btn" href="../../calendar/">December →'.replace("December →", "") in jan and "← December" in jan
+    assert '<a class="cal-step" href="../../calendar/" rel="prev" aria-label="December 2098"' in jan
     today_cell = cal.split('data-date="2098-12-31"')[1].split('class="cal-day"')[0]
     assert "Tonight gig" in today_cell and "Already over" in today_cell and "Rejected gig" not in today_cell   # the day shows its whole day; rejected never
     assert 'data-cat="arts" data-category="Arts" data-cats="arts nightlife"' in today_cell   # the calendar entry matches on either category too
     assert 'data-date="2099-01-02"' in jan and "Weekly bingo" in jan and "Too far out" in jan   # every date of a series, 8 days out included
-    assert "Waiting for review" not in jan and 'class="tile"' in cal and 'href="../calendar/" aria-current="page"' in cal and 'aria-current="page">' + '' not in html.split('class="links"')[1].split('</nav>')[0] and 'id="category"' not in cal
+    assert "Waiting for review" not in jan and 'class="tile"' in cal and 'href="../calendar/" aria-current="page"' in cal and 'id="category"' not in cal
+    # The view switch: List, Calendar, Map, after the tiles, the view you are on pressed in.
+    views = html.split('class="links"')[1].split('</nav>')[0]
+    assert html.index('class="tiles"') < html.index('class="links"')
+    assert [views.index(v) for v in ("List</a>", "Calendar</a>", "Map</a>")] == sorted(views.index(v) for v in ("List</a>", "Calendar</a>", "Map</a>"))
+    assert 'href="./" aria-current="page"' in views and views.count("aria-current") == 1
+    cal_views = cal.split('class="links"')[1].split('</nav>')[0]
+    assert '<a class="btn" href="../">' in cal_views and cal_views.count("aria-current") == 1
     for a in ("tokens.css", "site.css", "site.js", "admin.js"):
         assert (out / "assets" / a).exists()
     assert not (out / "assets" / "review.js").exists()
     assert "—" not in html   # no em dashes in public copy
-    # The call to action opens the pop-up form, which is the same form as /add/.
-    assert 'data-dialog="add-dialog"' in html and '<dialog class="add-dialog" id="add-dialog"' in html
+    # Add an event is a tab (2026-11-29), not a button under the lists; the pop-up went with the button.
+    tabs = html.split('class="tabs"')[1].split("</nav>")[0]
+    assert tabs.count('class="tab"') == 4 and '<a class="tab" href="about/">' in tabs and '<a class="tab" href="add/">' in tabs
+    assert "Add an event" in tabs and "Add your event" not in html and "<dialog" not in html and 'class="cta"' not in html
     add = (out / "add" / "index.html").read_text(encoding="utf-8")
     assert 'class="add-form"' in add and 'name="website"' in add and "robots" not in add
+    assert '<a class="tab" href="../add/" aria-current="page">' in add and "<h1>Add an event</h1>" in add
+    assert '<option value="Groups">' in add and '<option value="About">' not in add   # listing types are the two sections with listings
+    about = (out / "about" / "index.html").read_text(encoding="utf-8")
+    assert '<a class="tab" href="../about/" aria-current="page">' in about and "<h1>About</h1>" in about
+    assert "read by a person" in about.lower() and "—" not in about and "robots" not in about
     for t in config.TOWNS:
         assert f'<option value="{t}">{t}</option>' in add
     assert 'data-action=""' in add and 'action="mailto:hello@slack-tide.org"' in add   # no Google Form configured yet
