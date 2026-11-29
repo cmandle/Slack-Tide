@@ -82,7 +82,7 @@ svg { display: block; }
   background: var(--st-yellow);
   color: var(--st-ink);
   font: var(--st-wordmark-phone);
-  letter-spacing: -0.02em;
+  letter-spacing: var(--st-letterspacing-display);
 }
 .wordmark:hover { color: var(--st-ink); }
 .tabs {
@@ -153,7 +153,7 @@ svg { display: block; }
 /* Phone: no room after the heading beside the tide panel, so the cluster takes the artboard's
    spot at the panel's lower right corner instead of wrapping under the title. */
 .hero .stickers { position: absolute; right: 0; bottom: -10px; }
-.hero h1 { font: var(--st-h1-phone); letter-spacing: -0.02em; }
+.hero h1 { font: var(--st-h1-phone); letter-spacing: var(--st-letterspacing-display); }
 .dateline { font: 400 11px/14px var(--st-font-mono); letter-spacing: var(--st-letterspacing-caps); text-transform: uppercase; }
 
 /* Tide panel */
@@ -217,7 +217,7 @@ svg { display: block; }
   white-space: nowrap;
 }
 .btn:hover { color: var(--st-coral); }
-/* Calendar and Map: view buttons, not links. Archivo bold like the tabs, a hard ink offset that
+/* Calendar and Map: view buttons, not links. Bricolage bold like the tabs, a hard ink offset that
    presses in on click, and the tiles' yellow on hover and focus. */
 .links .btn {
   font: 700 13px/1 var(--st-font-sans);
@@ -350,7 +350,7 @@ svg { display: block; }
   .short { display: none; }
   /* Between the phone and 960 px the header keeps the phone's two rows (wordmark, then the tabs
      on their own rule) at desktop sizes, because the three tabs do not fit beside the wordmark. */
-  .wordmark { padding: 14px 26px; font: var(--st-wordmark-desktop); letter-spacing: -0.02em; }
+  .wordmark { padding: 14px 26px; font: var(--st-wordmark-desktop); letter-spacing: var(--st-letterspacing-display); }
   .tabs { gap: 6px; flex-wrap: wrap; overflow: visible; }
   .tab { height: 40px; padding: 0 18px; font: 700 14px/1 var(--st-font-sans); }
   .tab[aria-current="page"] { height: 46px; padding: 0 24px; font: var(--st-tab-desktop); }
@@ -364,7 +364,7 @@ svg { display: block; }
   .sticker-3 { display: block; left: 110px; top: 8px; width: 26px; height: 26px; }
   .hero { flex-wrap: wrap; gap: 16px 32px; }
   .hero-text { gap: 6px; }
-  .hero h1 { font: var(--st-h1-desktop); letter-spacing: -0.02em; }
+  .hero h1 { font: var(--st-h1-desktop); letter-spacing: var(--st-letterspacing-display); }
   .dateline { font-size: 12px; letter-spacing: 0.06em; }
   .tide { gap: 14px; padding: 10px 14px; }
   .tide-staff { width: 30px; height: 124px; }
@@ -443,7 +443,7 @@ svg { display: block; }
 /* Add your event: the page and the pop-up share one form. Same vocabulary as the controls:
    1 px ink outlines, mono labels, yellow submit, nothing rounded. */
 .add-intro { font: 400 11px/14px var(--st-font-mono); max-width: 60ch; }
-.add h1 { font: var(--st-h1-phone); letter-spacing: -0.02em; }
+.add h1 { font: var(--st-h1-phone); letter-spacing: var(--st-letterspacing-display); }
 .add .back { font: 400 11px/28px var(--st-font-mono); text-decoration: underline; }
 .add-form { display: flex; flex-direction: column; gap: 12px; max-width: 560px; }
 .field { display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1 1 140px; }
@@ -475,7 +475,7 @@ svg { display: block; }
 }
 .add-dialog::backdrop { background: rgba(26, 26, 26, 0.45); }
 .add-dialog-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 10px; }
-.add-dialog h2 { font: 900 22px/1 var(--st-font-sans); letter-spacing: -0.02em; }
+.add-dialog h2 { font: 800 22px/1 var(--st-font-sans); letter-spacing: var(--st-letterspacing-display); }
 .add-dialog .add-intro { margin-bottom: 14px; }
 .dialog-close {
   width: 36px; height: 36px; border: 1px solid var(--st-ink); border-radius: 0; background: var(--st-paper);
@@ -486,7 +486,7 @@ svg { display: block; }
 /* Calendar: a month at a time. Phone: a list of days, each a card in the week card's
    vocabulary (yellow date cell, list beside it), empty days left out. Desktop: the Sunday-first
    grid, 1 px ink rules, three events per cell before "+N more". */
-.cal h1 { font: var(--st-h1-phone); letter-spacing: -0.02em; }
+.cal h1 { font: var(--st-h1-phone); letter-spacing: var(--st-letterspacing-display); }
 .cal .back { font: 400 11px/28px var(--st-font-mono); text-decoration: underline; }
 .cal-nav { display: flex; justify-content: space-between; gap: 8px; font: var(--st-control); }
 .cal-nav .btn.is-off { opacity: 0.35; }
@@ -521,7 +521,7 @@ svg { display: block; }
 
 /* Admin page: the sign-in strip, four tabs, the review queue, the source tables, the run
    tiles and the approvers list. Same vocabulary as the controls: 1 px ink, mono labels. */
-.admin h1 { font: var(--st-h1-phone); letter-spacing: -0.02em; }
+.admin h1 { font: var(--st-h1-phone); letter-spacing: var(--st-letterspacing-display); }
 .admin .back { font: 400 11px/28px var(--st-font-mono); text-decoration: underline; }
 .gate { border: 2px solid var(--st-ink); background: var(--st-paper); padding: 10px 12px; display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; justify-content: space-between; }
 .gate .who { font: 400 11px/16px var(--st-font-mono); }
@@ -620,7 +620,7 @@ a.rev-btn { display: inline-flex; align-items: center; text-decoration: none; }
 .rev-count { font: 500 11px/1 var(--st-font-mono); letter-spacing: var(--st-letterspacing-caps); text-transform: uppercase; }
 
 @media (min-width: 700px) {
-  .add h1, .admin h1, .cal h1 { font: var(--st-h1-desktop); letter-spacing: -0.02em; }
+  .add h1, .admin h1, .cal h1 { font: var(--st-h1-desktop); letter-spacing: var(--st-letterspacing-display); }
   .adm-tab { padding: 10px 16px; font-size: 14px; }
   .add-intro { font: var(--st-meta-desktop); line-height: 1.6; }
   .add-dialog { padding: 28px; }
@@ -659,7 +659,7 @@ a.rev-btn { display: inline-flex; align-items: center; text-decoration: none; }
    quietened toward the paper by a filter; the pins are drawn by map.js in the category colours
    with the buttons' hard ink offset. Phone: map, then the list. Desktop: side by side, the
    list scrolling within the map's height. */
-.map-page h1 { font: var(--st-h1-phone); letter-spacing: -0.02em; }
+.map-page h1 { font: var(--st-h1-phone); letter-spacing: var(--st-letterspacing-display); }
 .map-page .back { font: 400 11px/28px var(--st-font-mono); text-decoration: underline; }
 .map-layout { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
 .map-stage { position: relative; isolation: isolate; border: var(--st-border-card) solid var(--st-ink); background: var(--st-paper); }
@@ -740,7 +740,7 @@ a.rev-btn { display: inline-flex; align-items: center; text-decoration: none; }
 .place-more:hover { background: var(--st-yellow); }
 .map-note { font: 400 10px/14px var(--st-font-mono); opacity: 0.8; max-width: 72ch; }
 @media (min-width: 700px) {
-  .map-page h1 { font: var(--st-h1-desktop); letter-spacing: -0.02em; }
+  .map-page h1 { font: var(--st-h1-desktop); letter-spacing: var(--st-letterspacing-display); }
   .map-layout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(300px, 2fr); gap: 16px; align-items: start; }
   .map { height: 640px; max-height: none; }
   .places { max-height: 642px; }
@@ -754,7 +754,7 @@ a.rev-btn { display: inline-flex; align-items: center; text-decoration: none; }
 /* Community groups & meetups: a directory. DESIGN.md leaves the layout to follow; until the canvas
    draws one, the page uses the Events vocabulary: outlined cards, mono labels, .btn links. */
 .groups { gap: 14px; }
-.groups h1 { font: var(--st-h1-phone); letter-spacing: -0.02em; }
+.groups h1 { font: var(--st-h1-phone); letter-spacing: var(--st-letterspacing-display); }
 .groups .intro { font: 400 11px/14px var(--st-font-mono); max-width: 60ch; }
 .groups-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
 .group-card { border: 1px solid var(--st-ink); background: var(--st-paper); padding: 12px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }

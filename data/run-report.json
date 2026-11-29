@@ -2,35 +2,43 @@
  "sources": {
   "explore-new-bedford": {
    "rows": 154,
-   "seconds": 4.99
+   "seconds": 5.33
   },
   "viva-fall-river": {
    "rows": 225,
-   "seconds": 12.89
+   "seconds": 15.29
+  },
+  "dnrt": {
+   "rows": 7,
+   "seconds": 0.26
   },
   "zeiterion": {
    "rows": 22,
-   "seconds": 0.58
+   "seconds": 0.43
+  },
+  "aha-next-aha": {
+   "rows": 22,
+   "seconds": 2.54
   },
   "cisco-live-music": {
    "rows": 16,
-   "seconds": 0.19
+   "seconds": 0.2
   },
   "south-coast-places-for-people": {
    "rows": 0,
-   "seconds": 0.34
+   "seconds": 0.2
   },
   "south-coast-girls-walk": {
    "rows": 0,
-   "seconds": 0.9
+   "seconds": 0.33
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.43
+   "seconds": 0.38
   },
   "sakonnet-vineyard": {
-   "rows": 7,
-   "seconds": 0.75
+   "rows": 6,
+   "seconds": 0.26
   },
   "standing-new-bedford": {
    "rows": 61,
@@ -38,28 +46,30 @@
   }
  },
  "errors": {
-  "dnrt": "JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 11 (char 12)",
-  "buzzards-bay-coalition": "ReadTimeout: HTTPSConnectionPool(host='www.savebuzzardsbay.org', port=443): Read timed out. (read timeout=30)",
-  "aha-next-aha": "ValueError: no listings found at https://ahanewbedford.org/next-aha/; the selectors are probably stale"
+  "buzzards-bay-coalition": "ReadTimeout: HTTPSConnectionPool(host='www.savebuzzardsbay.org', port=443): Read timed out. (read timeout=30)"
  },
- "primary_rows": 109,
+ "primary_rows": 137,
  "dropped": {},
- "series": 45,
+ "series": 73,
  "approval": {
-  "approved": 45
+  "approved": 73
  },
  "by_town": {
-  "Little Compton": 7,
-  "New Bedford": 38
+  "New Bedford": 59,
+  "Dartmouth": 7,
+  "Little Compton": 6,
+  "Acushnet": 1
  },
  "by_category": {
-  "Nightlife": 21,
-  "Arts": 14,
-  "Seasonal": 7,
-  "Learn": 3
+  "Nightlife": 24,
+  "Arts": 20,
+  "Seasonal": 18,
+  "Learn": 3,
+  "Active": 5,
+  "Community": 3
  },
  "by_cadence": {
-  "once": 34,
+  "once": 62,
   "weekly": 6,
   "monthly": 3,
   "irregular": 1,
@@ -76,9 +86,9 @@
  },
  "reconcile": {
   "check_total": 379,
-  "check_matched": 15,
-  "check_missed_rows": 364,
-  "check_missed_series": 83,
+  "check_matched": 16,
+  "check_missed_rows": 363,
+  "check_missed_series": 82,
   "check_missed": [
    {
     "title": "Weekend Brunch",
@@ -375,13 +385,6 @@
     "rows": 1
    },
    {
-    "title": "Arts Illuminated talk show, sale: Give the gift of art!",
-    "venue": "The Steeple Playhouse",
-    "town": "New Bedford",
-    "first_start": "2026-12-10T18:00:00-05:00",
-    "rows": 1
-   },
-   {
     "title": "Author Book Talk: Steve Mentz",
     "venue": "New Bedford Whaling Museum",
     "town": "New Bedford",
@@ -666,9 +669,9 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 102,
-  "primary_only_series": 38,
-  "coverage_ratio": 0.04
+  "primary_only_count": 123,
+  "primary_only_series": 59,
+  "coverage_ratio": 0.042
  },
  "tide_error": null
 }
