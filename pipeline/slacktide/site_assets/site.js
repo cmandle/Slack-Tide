@@ -169,6 +169,47 @@
     });
   });
 
+  /* The logo's staff is a tide gauge. The build draws it at the level of the moment it ran and
+     embeds the predictions; this keeps it on the clock. The water has the whole staff. The coral
+     crossbar rides the water at the lowest tides and stops at the height where a t wears it.
+     (build.logo_place() is the same arithmetic.) */
+  (function () {
+    var svg = document.querySelector(".wordmark .logo"), src = document.getElementById("logo-tide");
+    if (!svg || !src) return;
+    var T;
+    try { T = JSON.parse(src.textContent); } catch (e) { return; }
+    var g = T.geom, t0 = Date.parse(T.t0 + ":00Z") / 60000;
+    var water = svg.querySelector(".logo-water"), bar = svg.querySelector(".logo-bar"), marks = svg.querySelector(".logo-marks");
+    var link = svg.parentNode;
+    if (!water || !bar || !marks) return;
+    function levelNow() {
+      var m = (Date.now() + T.utc_offset_minutes * 60000) / 60000 - t0, L = T.levels;
+      for (var i = 0; i < L.length - 1; i++) {
+        if (m >= L[i][0] && m <= L[i + 1][0]) return L[i][1] + (L[i + 1][1] - L[i][1]) * (m - L[i][0]) / (L[i + 1][0] - L[i][0]);
+      }
+      return null;   /* the predictions on the page do not reach this moment */
+    }
+    function draw() {
+      var ft = levelNow(), known = ft !== null;
+      if (!known) ft = T.rest;
+      var k = Math.max(0, Math.min(1, (ft - T.lo) / (T.hi - T.lo)));
+      var low = g.base2 - g.bar / 2, w = low + (g.top + 14 - low) * k;
+      var b = Math.max(g.bar_rest, Math.min(g.base2 - g.bar, w - g.bar / 2));
+      water.setAttribute("y", w.toFixed(2)); water.setAttribute("height", (g.bottom - w).toFixed(2));
+      bar.setAttribute("y", b.toFixed(2));
+      var d = "";
+      for (var i = 1; i < g.marks; i++) {
+        var y = g.top + (g.bottom - g.top) * i / g.marks;
+        if (y < Math.min(b, w) - 3) d += "M0 " + y.toFixed(2) + "h" + (g.stem * (i % 2 === 0 ? 0.6 : 0.38)).toFixed(2);
+      }
+      marks.setAttribute("d", d);
+      if (known) link.setAttribute("title", "Tide at " + T.station + ": " + ft.toFixed(1) + " ft");
+      else link.removeAttribute("title");
+    }
+    draw();
+    setInterval(draw, 60000);
+  })();
+
   /* Tide panel */
   var panel = document.getElementById("tide");
   var dataEl = document.getElementById("tide-data");
