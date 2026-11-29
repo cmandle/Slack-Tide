@@ -39,7 +39,7 @@ SUMMARY_CUT = 290   # series.py keeps 300 characters; a summary this long was cu
 
 SECTIONS = [  # tabs; Volunteer opportunities was removed on 8 November 2026
     ("events", "Events", "Events", ""),
-    # The tab was "Community groups & meetups" until 2026-11-22 and "Groups & meetups" until 2026-11-29; the page keeps the long name.
+    # The tab was "Community groups & meetups" until 2026-11-22 and "Groups & meetups" until 2026-11-29, when the tab and the page heading both became "Groups".
     ("groups", "Groups", "Groups", "groups/"),
     ("about", "About", "About", "about/"),                  # added 2026-11-29
     ("add", "Add an event", "Add an event", "add/"),          # was the "Add your event" button under the lists until 2026-11-29
@@ -1150,13 +1150,13 @@ def groups_page(groups: list[dict], events: dict, now: datetime) -> str:
     cards = "".join(group_card(g, events["series"], now) for g in groups)
     empty = '' if n else '<p class="empty">No groups listed yet.</p>'
     body = (head("groups", rel) +
-            f'<main class="content groups" id="main"><div class="hero-text"><div class="hero-title"><h1>Groups &amp; meetups</h1>{stickers()}</div>'
+            f'<main class="content groups" id="main"><div class="hero-text"><div class="hero-title"><h1>Groups</h1>{stickers()}</div>'
             f'<div class="dateline">{n} group{"" if n == 1 else "s"} · {esc(REGION)}</div></div>'
             f'<p class="intro">{esc(GROUPS_INTRO)}</p>'
             f'<div class="groups-grid">{cards}</div>{empty}'
             f'<a class="cta" href="{rel}add/">Tell us about a group</a>'
             f'<a class="back" href="{rel}">Back to events →</a></main>' + footer(rel))
-    return page(f"{SITE_NAME} · Groups & meetups", body, rel,
+    return page(f"{SITE_NAME} · Groups", body, rel,
                 f"Standing groups, clubs and meetups from {REGION}: what they are for and where to find them.", now)
 
 # ---------------------------------------------------------------- build
