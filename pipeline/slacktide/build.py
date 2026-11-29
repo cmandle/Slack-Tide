@@ -39,10 +39,13 @@ SUMMARY_CUT = 290   # series.py keeps 300 characters; a summary this long was cu
 
 SECTIONS = [  # tabs; Volunteer opportunities was removed on 8 November 2026
     ("events", "Events", "Events", ""),
-    ("groups", "Groups & meetups", "Groups & meetups", "groups/"),   # was "Community groups & meetups" until 2026-11-22
+    # The tab was "Community groups & meetups" until 2026-11-22 and "Groups & meetups" until 2026-11-29; the page keeps the long name.
+    ("groups", "Groups", "Groups", "groups/"),
+    ("about", "About", "About", "about/"),                  # added 2026-11-29
+    ("add", "Add an event", "Add an event", "add/"),          # was the "Add your event" button under the lists until 2026-11-29
 ]
+LISTING_KINDS = ("events", "groups")   # the sections that hold listings: the form's "Listing type" choices
 RETIRED = ("volunteer",)  # pages an earlier build wrote; build() deletes them so the URL stops serving
-LINKS = [("calendar", "Calendar", "calendar/"), ("map", "Map", "map/"), ("add", "Add your event", "add/")]
 STICKER = ("M12 2a3 3 0 013 3l-1 4 4-1a3 3 0 010 6l-4-1 1 4a3 3 0 01-6 0l1-4-4 1a3 3 0 010-6l4 1-1-4a3 3 0 013-3z")
 
 def esc(s) -> str:
@@ -320,7 +323,10 @@ def footer(rel: str) -> str:
 def chevron() -> str:
     return '<svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="#1A1A1A" stroke-width="2"/></svg>'
 
-def filters(towns_with: Counter, rel: str, active: str = "events", view: str = "") -> str:
+def filters(towns_with: Counter, rel: str, view: str = "list") -> str:
+    """The control block of the three Events views: the town select, the category tiles, then the
+    view switch (List, Calendar, Map) under them on the left, the current view pressed in. site.js
+    carries the town and the category from one view to the next."""
     opts = ['<option value="">All towns</option>']
     for t in config.TOWNS:
         dis = "" if towns_with.get(t) else " disabled"
@@ -336,12 +342,14 @@ def filters(towns_with: Counter, rel: str, active: str = "events", view: str = "
            '<path d="M2 8h16M6 2v4M14 2v4" stroke="currentColor" stroke-width="2"/></svg>')
     pin = ('<svg width="14" height="14" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 18s-6-5.5-6-10a6 6 0 0112 0c0 4.5-6 10-6 10z" fill="none" stroke="currentColor" stroke-width="2"/>'
            '<circle cx="10" cy="8" r="2" fill="currentColor"/></svg>')
-    cur = {k: ' aria-current="page"' if k == view else "" for k in ("calendar", "map")}
+    lst = ('<svg width="14" height="14" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16" fill="none" stroke="currentColor" stroke-width="2"/></svg>')
+    cur = {k: ' aria-current="page"' if k == view else "" for k in ("list", "calendar", "map")}
     return (f'<div class="filters"><div class="select"><label class="visually-hidden" for="town">Town</label>'
-            f'<select id="town" name="town">{"".join(opts)}</select>{chevron()}</div>'
-            f'<nav class="links" aria-label="Views"><a class="btn btn-calendar" href="{rel}calendar/"{cur["calendar"]}>{cal}Calendar</a>'
-            f'<a class="btn" href="{rel}map/"{cur["map"]}>{pin}Map</a></nav>'
-            f'<div class="tiles" role="group" aria-label="Categories">{"".join(tiles)}</div></div>')
+            f'<select id="town" name="town" autocomplete="off">{"".join(opts)}</select>{chevron()}</div>'
+            f'<div class="tiles" role="group" aria-label="Categories">{"".join(tiles)}</div>'
+            f'<nav class="links" aria-label="Views"><a class="btn" href="{rel or "./"}"{cur["list"]}>{lst}List</a>'
+            f'<a class="btn btn-calendar" href="{rel}calendar/"{cur["calendar"]}>{cal}Calendar</a>'
+            f'<a class="btn" href="{rel}map/"{cur["map"]}>{pin}Map</a></nav></div>')
 
 def card(row: dict, sources: dict, scenes: dict[str, list[str]], rel: str = "") -> str:
     s, start, o = row["series"], row["start"], row["occ"]
@@ -401,10 +409,11 @@ def events_page(events: dict, tide: dict | None, now: datetime) -> str:
                    "local organizations already keep. Every listing is read by a person.")
     body = (head("events", "") +
             '<main class="content" id="main">'
+            # The controls lead every Events view (2026-11-29); the heading names what they produced.
+            + filters(towns, "") +
             f'<div class="hero"><div class="hero-text"><div class="hero-title"><h1>Today</h1>{stickers()}</div>'
             f'<div class="dateline">{esc(dateline)}<span class="long"> · {n_towns} town{"" if n_towns == 1 else "s"}</span></div></div>'
-            + tide_box(tide, now) + '</div>'
-            + filters(towns, "") +
+            + tide_box(tide, now) + '</div>' +
             f'<div class="cards" aria-label="Today">{cards_html}</div>'
             f'<p class="empty" id="tonight-empty"{"" if not tonight else " hidden"}>Nothing listed for today in this view.</p>'
             f'<section class="week" aria-labelledby="week-h"><h2 id="week-h">Upcoming events</h2>'
@@ -412,8 +421,7 @@ def events_page(events: dict, tide: dict | None, now: datetime) -> str:
             f'<p class="empty" id="week-empty"{" hidden" if upcoming else ""}>Nothing upcoming in this view.</p>'
             '<button class="week-show" id="week-show" type="button" hidden>Show more</button>'
             '<a class="week-more" href="calendar/">See the calendar →</a></section>'
-            '<a class="cta" href="add/" data-dialog="add-dialog">Add your event</a>'
-            '</main>' + footer("") + add_dialog("", sources))
+            '</main>' + footer(""))
     return page(f"{SITE_NAME} · Events, {REGION}", body, "", description, now)
 
 # ---------------------------------------------------------------- add your event
@@ -433,7 +441,7 @@ def submission_form(rel: str, sources: dict[str, dict], form_id: str) -> str:
     towns = "".join(f'<option value="{esc(t)}">{esc(t)}</option>' for t in config.TOWNS)
     # The three sections as listing types, and our taxonomy as the category; both are the
     # organiser's suggestion and still pass through the approver.
-    kinds = "".join(f'<option value="{esc(long)}">{esc(long)}</option>' for _, long, _, _ in SECTIONS)
+    kinds = "".join(f'<option value="{esc(long)}">{esc(long)}</option>' for key, long, _, _ in SECTIONS if key in LISTING_KINDS)
     cats = "".join(f'<option value="{esc(c)}">{esc(c)}</option>' for c in config.CATEGORIES)
     fields = json.dumps(cfg["fields"]).replace('"', "&quot;")
     def field(name, label, control):
@@ -470,25 +478,51 @@ def submission_form(rel: str, sources: dict[str, dict], form_id: str) -> str:
               '<span class="form-status" role="status" aria-live="polite"></span></div>'
             '</form>')
 
-def add_dialog(rel: str, sources: dict[str, dict]) -> str:
-    """The pop-up version of the form, opened by the Events page call to action when the browser
-    supports it; the link still goes to /add/ otherwise."""
-    return ('<dialog class="add-dialog" id="add-dialog" aria-labelledby="add-dialog-h">'
-            '<div class="add-dialog-head"><h2 id="add-dialog-h">Add your event</h2>'
-            '<button class="dialog-close" type="button" data-close aria-label="Close">×</button></div>'
-            f'<p class="add-intro">{esc(ADD_INTRO)}</p>'
-            + submission_form(rel, sources, "add-form-dialog") + '</dialog>')
-
 def add_page(now: datetime, sources: dict[str, dict]) -> str:
     rel = "../"
-    body = (head("events", rel) +
-            f'<main class="content add" id="main"><div class="hero-text"><div class="hero-title"><h1>Add your event</h1>{stickers()}</div>'
+    body = (head("add", rel) +
+            f'<main class="content add" id="main"><div class="hero-text"><div class="hero-title"><h1>Add an event</h1>{stickers()}</div>'
             f'<div class="dateline">Free listing · {esc(REGION)}</div></div>'
             f'<p class="add-intro">{esc(ADD_INTRO)}</p>'
             + submission_form(rel, sources, "add-form") +
             f'<a class="back" href="{rel}">Back to events →</a></main>' + footer(rel))
-    return page(f"{SITE_NAME} · Add your event", body, rel,
+    return page(f"{SITE_NAME} · Add an event", body, rel,
                 f"List a community event from {REGION} on Slack Tide. Free, read by a person.", now)
+
+# ---------------------------------------------------------------- about
+
+def about_page(now: datetime) -> str:
+    """A short description of the site, for now: what it is, where the listings come from, who
+    decides what goes up and how to take part. The copy is the editors' to rewrite."""
+    rel = "../"
+    towns = ", ".join(config.TOWNS[:-1]) + " and " + config.TOWNS[-1]
+    mail = CONTACT.replace("mailto:", "")
+    parts = [
+        ("What this is",
+         "Slack Tide is a community events calendar for the South Coast of Massachusetts and the Sakonnet "
+         f"shore of Rhode Island, {esc(REGION)}. Gigs, markets, walks, talks and fundraisers in one place, "
+         "run as a nonprofit."),
+        ("Where the listings come from",
+         "Towns, libraries, land trusts, venues and local groups already keep their own calendars. We read "
+         f"those every day, fold repeating dates into one listing and sort everything into {len(config.CATEGORIES)} "
+         "categories. Every listing links back to the people putting the event on."),
+        ("Who decides what goes up",
+         "A person reads every listing before it lands here. There are no accounts, no ratings and no comments."),
+        ("Take part",
+         f'Running something? <a href="{rel}add/">Add an event</a>, or tell us about a calendar we should be '
+         f'reading. Standing clubs and meetups are listed under <a href="{rel}groups/">Groups</a>. '
+         f'Spotted something wrong, or want to help? Write to <a href="{CONTACT}">{esc(mail)}</a>.'),
+        ("The towns", f"{esc(towns)}."),
+    ]
+    prose = "".join(f'<section><h2>{esc(h)}</h2><p>{text}</p></section>' for h, text in parts)
+    body = (head("about", rel) +
+            f'<main class="content about" id="main"><div class="hero-text"><div class="hero-title"><h1>About</h1>{stickers()}</div>'
+            f'<div class="dateline">{len(config.TOWNS)} towns · {esc(REGION)}</div></div>'
+            f'<div class="about-prose">{prose}</div>'
+            f'<a class="back" href="{rel}">Back to events →</a></main>' + footer(rel))
+    return page(f"{SITE_NAME} · About", body, rel,
+                f"Slack Tide is a community events calendar for {REGION}, gathered from the calendars local "
+                "organizations already keep and read by a person.", now)
 
 # ---------------------------------------------------------------- calendar
 
@@ -569,21 +603,24 @@ def calendar_page(events: dict, now: datetime, year: int, month: int, rel: str) 
     i = months.index((year, month)) if (year, month) in months else -1
     prev_m = months[i - 1] if i > 0 else None
     next_m = months[i + 1] if 0 <= i < len(months) - 1 else None
-    nav = '<nav class="cal-nav" aria-label="Months">'
-    nav += (f'<a class="btn" href="{month_href(*prev_m, now, rel)}">← {esc(date(*prev_m, 1).strftime("%B"))}</a>' if prev_m
-            else '<span class="btn is-off">← </span>')
-    nav += (f'<a class="btn" href="{month_href(*next_m, now, rel)}">{esc(date(*next_m, 1).strftime("%B"))} →</a>' if next_m
-            else '<span class="btn is-off"> →</span>')
-    nav += '</nav>'
+    # Month stepper: one joined pair of square arrow buttons beside the month heading. The arrows
+    # carry the month they lead to as their label; the end of the window shows the arrow greyed.
+    def step(m, arrow, word):
+        if not m:
+            return f'<span class="cal-step is-off" aria-hidden="true">{arrow}</span>'
+        label = esc(month_label(*m))
+        return (f'<a class="cal-step" href="{month_href(*m, now, rel)}" rel="{word}" aria-label="{label}" title="{label}">'
+                f'<span aria-hidden="true">{arrow}</span></a>')
+    nav = f'<nav class="cal-nav" aria-label="Months">{step(prev_m, "←", "prev")}{step(next_m, "→", "next")}</nav>'
     n_rows = sum(len(r) for r in days.values())
     towns = Counter(r["series"]["town"] for rows in days.values() for r in rows)
     n_towns = len([t for t in towns if t])
     head_row = "".join(f'<span>{d}</span>' for d in DOW)
     body = (head("events", rel) +
             f'<main class="content cal" id="main">'
-            f'<div class="hero-text"><div class="hero-title"><h1>{esc(month_label(year, month))}</h1>{stickers()}</div>'
+            + filters(towns, rel, view="calendar") +
+            f'<div class="hero-text"><div class="hero-title"><h1>{esc(month_label(year, month))}</h1>{nav}{stickers()}</div>'
             f'<div class="dateline">{n_rows} listing{"" if n_rows == 1 else "s"} · {n_towns} town{"" if n_towns == 1 else "s"} · {esc(REGION)}</div></div>'
-            + filters(towns, rel, view="calendar") + nav +
             f'<div class="cal-head" aria-hidden="true">{head_row}</div>'
             f'<div class="cal-grid">{"".join(cells)}</div>'
             f'<p class="empty" id="cal-empty"{" hidden" if n_rows else ""}>Nothing listed this month in this view.</p>'
@@ -1019,10 +1056,10 @@ def map_page(events: dict, venues: list[dict], now: datetime) -> str:
         note += f" {unplaced} listing{'' if unplaced == 1 else 's'} with no venue or town {'is' if unplaced == 1 else 'are'} not on the map."
     body = (head("events", rel) +
             '<main class="content map-page" id="main">'
+            + filters(towns, rel, view="map") +
             f'<div class="hero-text"><div class="hero-title"><h1>Map</h1>{stickers()}</div>'
             f'<div class="dateline">{n_pinned} place{"" if n_pinned == 1 else "s"} · {n_series} listing{"" if n_series == 1 else "s"} · '
-            f'{n_towns} town{"" if n_towns == 1 else "s"} · {esc(REGION)}</div></div>'
-            + filters(towns, rel, view="map") +
+            f'{n_towns} town{"" if n_towns == 1 else "s"} · {esc(REGION)}</div></div>' +
             '<div class="map-layout">'
             f'<div class="map-stage"><div class="map" id="map" role="region" aria-label="Map of places with listings" tabindex="0" '
             f'data-tiles="{esc(MAP_TILES)}" data-subdomains="{MAP_SUBDOMAINS}" data-attribution="{esc(MAP_ATTRIBUTION)}" '
@@ -1170,6 +1207,8 @@ def build(data_dir: Path, out: Path, now: datetime | None = None) -> dict:
     (out / "map" / "index.html").write_text(map_page(events, config.load_venues(), now), encoding="utf-8")
     (out / "add").mkdir(parents=True, exist_ok=True)
     (out / "add" / "index.html").write_text(add_page(now, sources), encoding="utf-8")
+    (out / "about").mkdir(parents=True, exist_ok=True)
+    (out / "about" / "index.html").write_text(about_page(now), encoding="utf-8")
     # The calendar: this month at calendar/, each further month the window touches at calendar/YYYY-MM/.
     cal_dir = out / "calendar"
     if cal_dir.is_dir():

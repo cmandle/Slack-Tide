@@ -76,7 +76,9 @@ Data: NOAA CO-OPS tide predictions for a station configured per town (default Ne
 
 ## Organiser call to action and footer
 
-Phone: "Add your event" as a full-width 48 px yellow block with ink text and no outline, below the week-ahead list. Footer: two mono lines, "Every listing is read by a person before it lands here." and "Spotted something wrong? Let us know" (link).
+Since 29 November 2026 the organiser call to action is the tab "Add an event", beside a tab "About" (a short description of the site); the tab row is Events, Groups (the page itself is still headed "Groups & meetups"), About, Add an event. The yellow block below the list and the pop-up form it opened are gone. The same day the controls moved to the top of the three Events views, above the heading: the town select, the category tiles, then the view switch under the tiles, left aligned, as three buttons: List (the Today page), Calendar and Map, the current one pressed in. The town and the category carry from one view to the next. On the calendar the month heading follows the controls, with the month stepper beside it: two joined 36 px square arrow buttons, the unavailable direction greyed; the stickers give up their place to it on the phone.
+
+Phone, as first drawn: "Add your event" as a full-width 48 px yellow block with ink text and no outline, below the week-ahead list. Footer: two mono lines, "Every listing is read by a person before it lands here." and "Spotted something wrong? Let us know" (link).
 
 Desktop: footer inside the frame above a 2 px blue rule, with the provenance sentence, the town list and the report link. The organiser call to action has no home on the desktop page yet (Open items).
 
@@ -104,7 +106,8 @@ Public copy is American English (harbor, organizer, canceled). Sentence case in 
 
 ## Open items
 
-- Organiser call to action on the desktop page: footer link, or a tab-row element. Decide before `site/` is generated.
+- Organiser call to action on the desktop page: settled 29 November 2026, a tab ("Add an event").
+- About page copy: a first summary is in `build.py` (`about_page`); the editors' text replaces it.
 - Event page: not yet designed in this direction. Carry the event page's provenance line and report link from `preview/event.html`.
 - Calendar view: built 25 October 2026 straight from the vocabulary above, without a canvas artboard. Desktop is a Sunday-first month grid with 1 px ink rules, mono day numbers (today on a yellow block, past days dimmed, neighbouring months hatched), three listings per cell then "+N more"; the phone is a list of day cards in the week card's shape (yellow date cell, listings beside it), empty days left out. One page per month the 60-day window touches, with month links as the outlined buttons. Build screenshots: `design/reference/calendar-build-1280.png` and `calendar-build-390.png`. If the canvas later draws a calendar, the build follows it.
 - Groups section: built 8 November 2026 as a directory from `groups.yaml`, in the Events vocabulary without a canvas artboard: one outlined card per group with the name, an area chip and cadence in mono, a short purpose, `.btn` links to the website and social accounts, and the group's next dates when its events come through the pipeline. Two across on desktop, one on the phone. Build screenshots: `design/reference/groups-build-1280.png` and `groups-build-390.png`. If the canvas later draws the directory, the build follows it.
