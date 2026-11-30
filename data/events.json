@@ -1,40 +1,8 @@
 {
- "generated_at": "2026-11-29T21:14:46.049969+00:00",
+ "generated_at": "2026-11-30T03:28:47.555382+00:00",
  "series_count": 73,
  "occurrence_count": 137,
  "series": [
-  {
-   "id": "cc95b9dda4c0",
-   "title": "Merrick Brannigan",
-   "venue": "Cisco Brewers Kitchen & Bar",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "cisco-live-music",
-   "url": "https://www.ciscokitchenbar.com/live-music/",
-   "cost": "",
-   "first_start": "2026-11-28T19:00:00-05:00",
-   "last_start": "2026-11-28T19:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-11-28T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
   {
    "id": "aced7a2d1b73",
    "title": "Bob Jennings from the legendary band Beatlejuice featuring Ed Grenga",
@@ -2660,6 +2628,38 @@
    "occurrences": [
     {
      "start": "2027-02-20T19:30:00-05:00",
+     "end": null,
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Arts"
+   ],
+   "approval": "approved",
+   "decided_by": "source trust",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "177976f2b3ff",
+   "title": "AC/DC - Highway to Hell",
+   "venue": "The Zeiterion",
+   "town": "New Bedford",
+   "category": "Arts",
+   "source_id": "zeiterion",
+   "url": "https://zeiterion.org/events/acdc-classic-albums-live",
+   "cost": "",
+   "first_start": "2027-02-27T20:00:00-05:00",
+   "last_start": "2027-02-27T20:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-02-27T20:00:00-05:00",
      "end": null,
      "all_day": false
     }

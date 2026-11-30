@@ -2,43 +2,43 @@
  "sources": {
   "explore-new-bedford": {
    "rows": 154,
-   "seconds": 5.62
+   "seconds": 4.27
   },
   "viva-fall-river": {
    "rows": 225,
-   "seconds": 15.04
+   "seconds": 13.55
   },
   "dnrt": {
    "rows": 7,
    "seconds": 0.25
   },
   "zeiterion": {
-   "rows": 22,
-   "seconds": 0.43
+   "rows": 23,
+   "seconds": 0.5
   },
   "aha-next-aha": {
    "rows": 22,
-   "seconds": 2.64
+   "seconds": 2.2
   },
   "cisco-live-music": {
-   "rows": 16,
-   "seconds": 0.42
+   "rows": 15,
+   "seconds": 0.18
   },
   "south-coast-places-for-people": {
    "rows": 0,
-   "seconds": 0.38
+   "seconds": 0.46
   },
   "south-coast-girls-walk": {
    "rows": 0,
-   "seconds": 0.43
+   "seconds": 0.94
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.86
+   "seconds": 0.72
   },
   "sakonnet-vineyard": {
    "rows": 6,
-   "seconds": 0.38
+   "seconds": 0.21
   },
   "standing-new-bedford": {
    "rows": 61,
@@ -61,17 +61,17 @@
   "Acushnet": 1
  },
  "by_category": {
-  "Nightlife": 24,
-  "Arts": 20,
+  "Nightlife": 23,
+  "Arts": 21,
   "Seasonal": 18,
   "Learn": 3,
   "Active": 5,
   "Community": 3
  },
  "by_cadence": {
-  "once": 62,
   "weekly": 6,
   "monthly": 3,
+  "once": 62,
   "irregular": 1,
   "weekends": 1
  },
