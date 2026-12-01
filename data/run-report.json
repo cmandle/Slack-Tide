@@ -1,64 +1,64 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 163,
-   "seconds": 5.61
+   "rows": 162,
+   "seconds": 6.61
   },
   "viva-fall-river": {
-   "rows": 222,
-   "seconds": 14.92
+   "rows": 221,
+   "seconds": 15.5
   },
   "dnrt": {
    "rows": 7,
-   "seconds": 2.84
+   "seconds": 4.14
   },
   "zeiterion": {
    "rows": 23,
-   "seconds": 0.35
+   "seconds": 0.39
   },
   "buzzards-bay-coalition": {
    "rows": 7,
-   "seconds": 5.93
+   "seconds": 6.84
   },
   "aha-next-aha": {
    "rows": 24,
-   "seconds": 2.75
+   "seconds": 0.5
   },
   "cisco-live-music": {
    "rows": 14,
-   "seconds": 0.14
+   "seconds": 0.21
   },
   "south-coast-places-for-people": {
-   "rows": 0,
-   "seconds": 0.43
+   "rows": 1,
+   "seconds": 0.35
   },
   "south-coast-girls-walk": {
    "rows": 0,
-   "seconds": 1.23
+   "seconds": 1.04
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.45
+   "seconds": 0.48
   },
   "sakonnet-vineyard": {
    "rows": 6,
-   "seconds": 0.26
+   "seconds": 1.68
   },
   "standing-new-bedford": {
-   "rows": 62,
+   "rows": 61,
    "seconds": 0.0
   }
  },
  "errors": {},
  "primary_rows": 146,
  "dropped": {},
- "series": 82,
+ "series": 83,
  "approval": {
-  "approved": 74,
-  "pending": 8
+  "approved": 73,
+  "pending": 10
  },
  "by_town": {
-  "New Bedford": 61,
+  "New Bedford": 62,
   "Dartmouth": 7,
   "Little Compton": 6,
   "Wareham": 2,
@@ -68,17 +68,17 @@
   "Fairhaven": 1
  },
  "by_category": {
-  "Arts": 21,
   "Nightlife": 23,
   "Seasonal": 21,
+  "Arts": 21,
   "Learn": 3,
   "Active": 11,
-  "Community": 3
+  "Community": 4
  },
  "by_cadence": {
-  "weekly": 6,
   "monthly": 3,
-  "once": 71,
+  "once": 72,
+  "weekly": 6,
   "irregular": 1,
   "weekends": 1
  },
@@ -92,9 +92,9 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 385,
+  "check_total": 383,
   "check_matched": 17,
-  "check_missed_rows": 368,
+  "check_missed_rows": 366,
   "check_missed_series": 87,
   "check_missed": [
    {
@@ -143,7 +143,7 @@
     "title": "LIFELONG LEARNING: Short-course in the History of Photography, 1839-1900",
     "venue": "New Bedford Whaling Museum",
     "town": "New Bedford",
-    "first_start": "2026-11-30T14:00:00-05:00",
+    "first_start": "2026-12-07T14:00:00-05:00",
     "rows": 13
    },
    {
@@ -245,13 +245,6 @@
     "rows": 5
    },
    {
-    "title": "Nick Sanfilippo",
-    "venue": "The Tipsy Toboggan",
-    "town": "Fall River",
-    "first_start": "2026-11-30T18:30:00-05:00",
-    "rows": 5
-   },
-   {
     "title": "Planetarium Show: Moons Worlds of Mystery",
     "venue": "BMC Durfee High School",
     "town": "Fall River",
@@ -259,17 +252,17 @@
     "rows": 5
    },
    {
-    "title": "Hand Building with Clay: Beyond the Wheel",
-    "venue": "New Bedford Art Museum",
-    "town": "New Bedford",
-    "first_start": "2026-11-30T17:30:00-05:00",
-    "rows": 4
-   },
-   {
     "title": "Monthly Artists Share!",
     "venue": "Gallery X",
     "town": "New Bedford",
     "first_start": "2026-12-08T18:30:00-05:00",
+    "rows": 4
+   },
+   {
+    "title": "Nick Sanfilippo",
+    "venue": "The Tipsy Toboggan",
+    "town": "Fall River",
+    "first_start": "2026-12-07T18:30:00-05:00",
     "rows": 4
    },
    {
@@ -291,6 +284,13 @@
     "venue": "The Gallery Bar",
     "town": "New Bedford",
     "first_start": "2026-12-18T22:00:00-05:00",
+    "rows": 3
+   },
+   {
+    "title": "Hand Building with Clay: Beyond the Wheel",
+    "venue": "New Bedford Art Museum",
+    "town": "New Bedford",
+    "first_start": "2026-12-07T17:30:00-05:00",
     "rows": 3
    },
    {
@@ -713,7 +713,7 @@
    "New Bedford"
   ],
   "primary_only_count": 127,
-  "primary_only_series": 63,
+  "primary_only_series": 64,
   "coverage_ratio": 0.044
  },
  "tide_error": null

@@ -1,113 +1,8 @@
 {
- "generated_at": "2026-11-30T23:26:53.415110+00:00",
- "series_count": 82,
+ "generated_at": "2026-12-01T19:22:27.560462+00:00",
+ "series_count": 83,
  "occurrence_count": 146,
  "series": [
-  {
-   "id": "e2ba4aa4ad25",
-   "title": "Live Music Beatles Brunch",
-   "venue": "Cisco Brewers Kitchen & Bar",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "standing-new-bedford",
-   "url": "https://www.ciscokitchenbar.com/happenings/",
-   "cost": "",
-   "first_start": "2026-11-29T10:00:00-05:00",
-   "last_start": "2027-02-28T10:00:00-05:00",
-   "count": 14,
-   "cadence": "weekly",
-   "weekday": 6,
-   "occurrences": [
-    {
-     "start": "2026-11-29T10:00:00-05:00",
-     "end": "2026-11-29T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2026-12-06T10:00:00-05:00",
-     "end": "2026-12-06T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2026-12-13T10:00:00-05:00",
-     "end": "2026-12-13T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2026-12-20T10:00:00-05:00",
-     "end": "2026-12-20T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2026-12-27T10:00:00-05:00",
-     "end": "2026-12-27T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-03T10:00:00-05:00",
-     "end": "2027-01-03T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-10T10:00:00-05:00",
-     "end": "2027-01-10T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-17T10:00:00-05:00",
-     "end": "2027-01-17T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-24T10:00:00-05:00",
-     "end": "2027-01-24T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-31T10:00:00-05:00",
-     "end": "2027-01-31T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-07T10:00:00-05:00",
-     "end": "2027-02-07T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-14T10:00:00-05:00",
-     "end": "2027-02-14T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-21T10:00:00-05:00",
-     "end": "2027-02-21T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-28T10:00:00-05:00",
-     "end": "2027-02-28T14:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {
-    "categories": [
-     "Arts"
-    ]
-   },
-   "original": {
-    "categories": [
-     "Nightlife"
-    ]
-   },
-   "edited_by": "mail@l3l.us",
-   "edited_on": "2026-11-22"
-  },
   {
    "id": "23b0b58d6454",
    "title": "Chef Hiroki tuna carving",
@@ -367,32 +262,32 @@
    "edited_on": ""
   },
   {
-   "id": "18527ed7c426",
-   "title": "Day Drinkers Music Thursdays",
+   "id": "545b1c905608",
+   "title": "Karaoke with Rob Peters",
    "venue": "Cisco Brewers Kitchen & Bar",
    "town": "New Bedford",
    "category": "Nightlife",
    "source_id": "cisco-live-music",
    "url": "https://www.ciscokitchenbar.com/live-music/",
    "cost": "",
-   "first_start": "2026-12-03T18:00:00-05:00",
-   "last_start": "2026-12-17T18:00:00-05:00",
+   "first_start": "2026-12-03T18:30:00-05:00",
+   "last_start": "2026-12-17T18:30:00-05:00",
    "count": 3,
    "cadence": "weekly",
    "weekday": 3,
    "occurrences": [
     {
-     "start": "2026-12-03T18:00:00-05:00",
+     "start": "2026-12-03T18:30:00-05:00",
      "end": null,
      "all_day": false
     },
     {
-     "start": "2026-12-10T18:00:00-05:00",
+     "start": "2026-12-10T18:30:00-05:00",
      "end": null,
      "all_day": false
     },
     {
-     "start": "2026-12-17T18:00:00-05:00",
+     "start": "2026-12-17T18:30:00-05:00",
      "end": null,
      "all_day": false
     }
@@ -401,8 +296,8 @@
    "categories": [
     "Nightlife"
    ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
+   "approval": "pending",
+   "decided_by": "",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -812,6 +707,106 @@
    "original": {},
    "edited_by": "",
    "edited_on": ""
+  },
+  {
+   "id": "e2ba4aa4ad25",
+   "title": "Live Music Beatles Brunch",
+   "venue": "Cisco Brewers Kitchen & Bar",
+   "town": "New Bedford",
+   "category": "Arts",
+   "source_id": "standing-new-bedford",
+   "url": "https://www.ciscokitchenbar.com/happenings/",
+   "cost": "",
+   "first_start": "2026-12-06T10:00:00-05:00",
+   "last_start": "2027-02-28T10:00:00-05:00",
+   "count": 13,
+   "cadence": "weekly",
+   "weekday": 6,
+   "occurrences": [
+    {
+     "start": "2026-12-06T10:00:00-05:00",
+     "end": "2026-12-06T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2026-12-13T10:00:00-05:00",
+     "end": "2026-12-13T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2026-12-20T10:00:00-05:00",
+     "end": "2026-12-20T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2026-12-27T10:00:00-05:00",
+     "end": "2026-12-27T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-03T10:00:00-05:00",
+     "end": "2027-01-03T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-10T10:00:00-05:00",
+     "end": "2027-01-10T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-17T10:00:00-05:00",
+     "end": "2027-01-17T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-24T10:00:00-05:00",
+     "end": "2027-01-24T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-31T10:00:00-05:00",
+     "end": "2027-01-31T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-07T10:00:00-05:00",
+     "end": "2027-02-07T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-14T10:00:00-05:00",
+     "end": "2027-02-14T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-21T10:00:00-05:00",
+     "end": "2027-02-21T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-28T10:00:00-05:00",
+     "end": "2027-02-28T14:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Arts"
+   ],
+   "approval": "approved",
+   "decided_by": "mail@l3l.us",
+   "edits": {
+    "categories": [
+     "Arts"
+    ]
+   },
+   "original": {
+    "categories": [
+     "Nightlife"
+    ]
+   },
+   "edited_by": "mail@l3l.us",
+   "edited_on": "2026-11-22"
   },
   {
    "id": "ee040d6e7e41",
@@ -2144,6 +2139,38 @@
    ],
    "approval": "approved",
    "decided_by": "mail@l3l.us",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "4b590850b626",
+   "title": "SCPFP December Meetup",
+   "venue": "Cork Wine and Tapas, 90 Front St, New Bedford, MA 02740, USA",
+   "town": "New Bedford",
+   "category": "Community",
+   "source_id": "south-coast-places-for-people",
+   "url": "",
+   "cost": "",
+   "first_start": "2026-12-16T18:00:00-05:00",
+   "last_start": "2026-12-16T18:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-16T18:00:00-05:00",
+     "end": "2026-12-16T19:30:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Get up-to-date information at: https://luma.com/m23vf8ob Address: Cork Wine and Tapas New Bedford, MA United States Hosted by Will Gardner",
+   "categories": [
+    "Community"
+   ],
+   "approval": "pending",
+   "decided_by": "",
    "edits": {},
    "original": {},
    "edited_by": "",
