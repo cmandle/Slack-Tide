@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-01T19:22:27.560462+00:00",
+ "generated_at": "2026-12-02T08:01:41.349219+00:00",
  "series_count": 83,
- "occurrence_count": 146,
+ "occurrence_count": 147,
  "series": [
   {
    "id": "23b0b58d6454",
@@ -13,8 +13,8 @@
    "url": "https://www.ciscokitchenbar.com/happenings/",
    "cost": "",
    "first_start": "2026-12-01T00:00:00-05:00",
-   "last_start": "2027-02-02T00:00:00-05:00",
-   "count": 3,
+   "last_start": "2027-03-02T00:00:00-05:00",
+   "count": 4,
    "cadence": "monthly",
    "weekday": 1,
    "occurrences": [
@@ -30,6 +30,11 @@
     },
     {
      "start": "2027-02-02T00:00:00-05:00",
+     "end": null,
+     "all_day": true
+    },
+    {
+     "start": "2027-03-02T00:00:00-05:00",
      "end": null,
      "all_day": true
     }
@@ -1217,8 +1222,8 @@
    "categories": [
     "Seasonal"
    ],
-   "approval": "pending",
-   "decided_by": "",
+   "approval": "approved",
+   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -1519,8 +1524,8 @@
    "categories": [
     "Seasonal"
    ],
-   "approval": "pending",
-   "decided_by": "",
+   "approval": "approved",
+   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -1743,8 +1748,8 @@
    "categories": [
     "Seasonal"
    ],
-   "approval": "pending",
-   "decided_by": "",
+   "approval": "approved",
+   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -2095,8 +2100,8 @@
    "categories": [
     "Active"
    ],
-   "approval": "pending",
-   "decided_by": "",
+   "approval": "approved",
+   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -2297,8 +2302,8 @@
    "categories": [
     "Active"
    ],
-   "approval": "pending",
-   "decided_by": "",
+   "approval": "approved",
+   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -2462,8 +2467,8 @@
    "categories": [
     "Active"
    ],
-   "approval": "pending",
-   "decided_by": "",
+   "approval": "approved",
+   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -2494,8 +2499,8 @@
    "categories": [
     "Active"
    ],
-   "approval": "pending",
-   "decided_by": "",
+   "approval": "approved",
+   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -2654,8 +2659,8 @@
    "categories": [
     "Seasonal"
    ],
-   "approval": "pending",
-   "decided_by": "",
+   "approval": "approved",
+   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
