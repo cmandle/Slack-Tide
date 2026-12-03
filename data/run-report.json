@@ -2,66 +2,67 @@
  "sources": {
   "explore-new-bedford": {
    "rows": 160,
-   "seconds": 10.15
+   "seconds": 6.08
   },
   "viva-fall-river": {
-   "rows": 218,
-   "seconds": 14.72
+   "rows": 220,
+   "seconds": 16.22
   },
   "dnrt": {
-   "rows": 7,
-   "seconds": 4.79
+   "rows": 6,
+   "seconds": 4.62
   },
   "zeiterion": {
    "rows": 23,
-   "seconds": 0.33
+   "seconds": 0.41
   },
   "buzzards-bay-coalition": {
    "rows": 7,
-   "seconds": 6.81
+   "seconds": 4.42
   },
   "aha-next-aha": {
-   "rows": 24,
-   "seconds": 2.49
+   "rows": 28,
+   "seconds": 3.63
   },
   "cisco-live-music": {
-   "rows": 14,
-   "seconds": 1.41
+   "rows": 11,
+   "seconds": 0.19
   },
   "south-coast-places-for-people": {
    "rows": 1,
-   "seconds": 0.75
+   "seconds": 0.44
   },
   "south-coast-girls-walk": {
-   "rows": 0,
-   "seconds": 1.16
+   "rows": 4,
+   "seconds": 1.1
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.46
+   "seconds": 0.74
   },
   "sakonnet-vineyard": {
    "rows": 6,
-   "seconds": 0.95
+   "seconds": 0.2
   },
   "standing-new-bedford": {
-   "rows": 62,
+   "rows": 63,
    "seconds": 0.0
   }
  },
  "errors": {},
- "primary_rows": 147,
+ "primary_rows": 152,
  "dropped": {},
- "series": 83,
+ "series": 90,
  "approval": {
-  "approved": 81,
-  "pending": 2
+  "approved": 79,
+  "pending": 11
  },
  "by_town": {
-  "New Bedford": 62,
-  "Dartmouth": 7,
+  "New Bedford": 66,
   "Little Compton": 6,
+  "": 4,
   "Wareham": 2,
+  "Dartmouth": 6,
   "Acushnet": 3,
   "Mattapoisett": 1,
   "Westport": 1,
@@ -69,33 +70,33 @@
  },
  "by_category": {
   "Nightlife": 23,
-  "Seasonal": 21,
-  "Arts": 21,
-  "Learn": 3,
-  "Active": 11,
+  "Active": 14,
+  "Arts": 23,
+  "Seasonal": 22,
+  "Learn": 4,
   "Community": 4
  },
  "by_cadence": {
-  "monthly": 3,
-  "once": 72,
-  "weekly": 6,
+  "weekly": 5,
+  "once": 80,
   "irregular": 1,
+  "monthly": 3,
   "weekends": 1
  },
  "weekend_gate": {
   "saturday": "2026-12-05",
-  "series": 10,
+  "series": 9,
   "towns": {
-   "New Bedford": 8,
+   "New Bedford": 7,
    "Little Compton": 2
   },
   "passes": false
  },
  "reconcile": {
-  "check_total": 378,
+  "check_total": 380,
   "check_matched": 17,
-  "check_missed_rows": 361,
-  "check_missed_series": 87,
+  "check_missed_rows": 363,
+  "check_missed_series": 90,
   "check_missed": [
    {
     "title": "Weekend Brunch",
@@ -103,13 +104,6 @@
     "town": "Fall River",
     "first_start": "2026-12-05T10:00:00-05:00",
     "rows": 26
-   },
-   {
-    "title": "COME JOIN THE CHORUS! Greater New Bedford Choral Society Open Rehearsals Begin September 9th, 2026",
-    "venue": "First Unitarian Church in New Bedford - Parish Hall",
-    "town": "New Bedford",
-    "first_start": "2026-12-02T18:30:00-05:00",
-    "rows": 13
    },
    {
     "title": "Figure Drawing Open Studio",
@@ -136,7 +130,7 @@
     "title": "Kids eat FREE on Wednesdays",
     "venue": "Primo on Water Street",
     "town": "Fall River",
-    "first_start": "2026-12-02T07:00:00-05:00",
+    "first_start": "2026-12-09T07:00:00-05:00",
     "rows": 13
    },
    {
@@ -161,10 +155,10 @@
     "rows": 13
    },
    {
-    "title": "Musical Bingo (weekly)",
-    "venue": "The Liberal Club",
-    "town": "Fall River",
-    "first_start": "2026-12-02T19:00:00-05:00",
+    "title": "Open Mic",
+    "venue": "The Vault Performing Arts Center & Pub",
+    "town": "New Bedford",
+    "first_start": "2026-12-08T20:00:00-05:00",
     "rows": 13
    },
    {
@@ -196,17 +190,17 @@
     "rows": 13
    },
    {
-    "title": "Thursday Night Trivia",
-    "venue": "Saint James Irish Pub",
+    "title": "The Waiting Room - Comedy Open Mic",
+    "venue": "",
     "town": "Fall River",
-    "first_start": "2026-12-03T20:00:00-05:00",
+    "first_start": "2026-12-08T19:30:00-05:00",
     "rows": 13
    },
    {
-    "title": "Wing Wednesday!!",
-    "venue": "Saint James Irish Pub",
+    "title": "Thursday Night Trivia",
+    "venue": "St James Irish Pub",
     "town": "Fall River",
-    "first_start": "2026-12-02T18:00:00-05:00",
+    "first_start": "2026-12-03T20:00:00-05:00",
     "rows": 13
    },
    {
@@ -217,17 +211,24 @@
     "rows": 13
    },
    {
-    "title": "Open Mic",
-    "venue": "The Vault Performing Arts Center & Pub",
+    "title": "COME JOIN THE CHORUS! Greater New Bedford Choral Society Open Rehearsals Begin September 9th, 2026",
+    "venue": "The First Unitarian Church in New Bedford",
     "town": "New Bedford",
-    "first_start": "2026-12-08T20:00:00-05:00",
+    "first_start": "2026-12-09T18:30:00-05:00",
     "rows": 12
    },
    {
-    "title": "The Waiting Room - Comedy Open Mic",
-    "venue": "",
+    "title": "Musical Bingo (weekly)",
+    "venue": "The Liberal Club",
     "town": "Fall River",
-    "first_start": "2026-12-08T19:30:00-05:00",
+    "first_start": "2026-12-09T19:00:00-05:00",
+    "rows": 12
+   },
+   {
+    "title": "Wing Wednesday!!",
+    "venue": "St James Irish Pub",
+    "town": "Fall River",
+    "first_start": "2026-12-09T18:00:00-05:00",
     "rows": 12
    },
    {
@@ -288,7 +289,7 @@
    },
    {
     "title": "Octave Avenue Open Mic",
-    "venue": "First Unitarian Church in New Bedford - Parish Hall",
+    "venue": "The First Unitarian Church in New Bedford",
     "town": "New Bedford",
     "first_start": "2026-12-06T15:30:00-05:00",
     "rows": 3
@@ -385,13 +386,6 @@
     "rows": 1
    },
    {
-    "title": "Art Talks! May Babcock",
-    "venue": "New Bedford Whaling Museum",
-    "town": "New Bedford",
-    "first_start": "2026-12-02T12:00:00-05:00",
-    "rows": 1
-   },
-   {
     "title": "Author Book Talk: Steve Mentz",
     "venue": "New Bedford Whaling Museum",
     "town": "New Bedford",
@@ -420,10 +414,31 @@
     "rows": 1
    },
    {
+    "title": "Christmas Candlelight Service",
+    "venue": "Seamen's Bethel",
+    "town": "New Bedford",
+    "first_start": "2026-12-20T16:00:00-05:00",
+    "rows": 1
+   },
+   {
+    "title": "Christmas In Fall River Concert",
+    "venue": "BMC Durfee High School Auditorium",
+    "town": "Fall River",
+    "first_start": "2026-12-18T19:30:00-05:00",
+    "rows": 1
+   },
+   {
     "title": "Cinema 169: Black Christmas",
     "venue": "Gallery X",
     "town": "New Bedford",
     "first_start": "2026-12-18T18:30:00-05:00",
+    "rows": 1
+   },
+   {
+    "title": "City of Fall River Energy Fair",
+    "venue": "Fall River Government Center",
+    "town": "Fall River",
+    "first_start": "2026-12-10T13:00:00-05:00",
     "rows": 1
    },
    {
@@ -525,6 +540,13 @@
     "rows": 1
    },
    {
+    "title": "Jimi Plays Berkeley (film)",
+    "venue": "Narrows Center for the Arts",
+    "town": "Fall River",
+    "first_start": "2027-01-01T20:00:00-05:00",
+    "rows": 1
+   },
+   {
     "title": "Jimmy Cash",
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
@@ -536,6 +558,13 @@
     "venue": "Factory of Terror",
     "town": "Fall River",
     "first_start": "2026-12-04T18:30:00-05:00",
+    "rows": 1
+   },
+   {
+    "title": "Let's Dance!!",
+    "venue": "The Star Store",
+    "town": "New Bedford",
+    "first_start": "2026-12-05T11:00:00-05:00",
     "rows": 1
    },
    {
@@ -571,13 +600,6 @@
     "venue": "New Bedford Whaling Museum",
     "town": "New Bedford",
     "first_start": "2027-01-08T00:00:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "Movement at the Museum: The Nutcracker",
-    "venue": "New Bedford Art Museum",
-    "town": "New Bedford",
-    "first_start": "2026-12-02T18:30:00-05:00",
     "rows": 1
    },
    {
@@ -701,7 +723,7 @@
    },
    {
     "title": "Yuletide Faire and Holiday Market",
-    "venue": "First Unitarian Church in New Bedford - Parish Hall",
+    "venue": "The First Unitarian Church in New Bedford",
     "town": "New Bedford",
     "first_start": "2026-12-05T10:00:00-05:00",
     "rows": 1
@@ -712,8 +734,8 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 128,
-  "primary_only_series": 64,
+  "primary_only_count": 130,
+  "primary_only_series": 68,
   "coverage_ratio": 0.045
  },
  "tide_error": null
