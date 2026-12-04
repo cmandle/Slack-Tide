@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T12:39:32.254597+00:00",
- "pending_count": 11,
- "soon_count": 3,
- "approved_count": 79,
+ "generated_at": "2026-12-04T11:04:42.484743+00:00",
+ "pending_count": 16,
+ "soon_count": 12,
+ "approved_count": 80,
  "rejected_count": 0,
  "series": [
   {
@@ -139,7 +139,41 @@
    "edited_by": "",
    "edited_on": "",
    "next_start": "2026-12-10T15:00:00-05:00",
-   "soon": false
+   "soon": true
+  },
+  {
+   "id": "af275d96de0f",
+   "title": "Tie-Dye Coaster Making",
+   "venue": "Bristol Community College, New Bedford",
+   "town": "New Bedford",
+   "category": "Arts",
+   "source_id": "aha-next-aha",
+   "url": "https://ahanewbedford.org/next-aha/",
+   "cost": "",
+   "first_start": "2026-12-10T16:00:00-05:00",
+   "last_start": "2026-12-10T16:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-10T16:00:00-05:00",
+     "end": "2026-12-10T19:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Tie-Dye Coaster Making Bristol Community College, 800 Purchase St. Join the New Bedford Team during AHA Night to make your own Tie-Dye Coaster. Bring your creativity and enjoy a night of hands-on crafting! All supplies will be provided. We hope to see you there! Ends: 7:00pm",
+   "categories": [
+    "Arts"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2026-12-10T16:00:00-05:00",
+   "soon": true
   },
   {
    "id": "33cfaaf7befd",
@@ -173,7 +207,143 @@
    "edited_by": "",
    "edited_on": "",
    "next_start": "2026-12-10T16:00:00-05:00",
-   "soon": false
+   "soon": true
+  },
+  {
+   "id": "73ecdb50df1c",
+   "title": "New Bedford Art Museum- Free Entry and Activity",
+   "venue": "New Bedford Art Museum",
+   "town": "New Bedford",
+   "category": "Arts",
+   "source_id": "aha-next-aha",
+   "url": "https://ahanewbedford.org/next-aha/",
+   "cost": "",
+   "first_start": "2026-12-10T17:00:00-05:00",
+   "last_start": "2026-12-10T17:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-10T17:00:00-05:00",
+     "end": "2026-12-10T20:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "New Bedford Art Museum- Free Entry and Activity New Bedford Art Museum, 608 Pleasant St. Celebrate the holiday season at the New Bedford Art Museum with free admission, the opening reception of our brand-new exhibition, Tech Tonic , and a festive, hands-on art activity! NEW Exhibition & Opening Rece",
+   "categories": [
+    "Arts"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2026-12-10T17:00:00-05:00",
+   "soon": true
+  },
+  {
+   "id": "b4e8e101e8a0",
+   "title": "Open House, Talk and Guided Meditation",
+   "venue": "Serlingpa Meditation Center",
+   "town": "New Bedford",
+   "category": "Learn",
+   "source_id": "aha-next-aha",
+   "url": "https://ahanewbedford.org/next-aha/",
+   "cost": "",
+   "first_start": "2026-12-10T17:30:00-05:00",
+   "last_start": "2026-12-10T17:30:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-10T17:30:00-05:00",
+     "end": "2026-12-10T19:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Open House, Talk and Guided Meditation Serlingpa Meditation Center 514 Pleasant St. Brief Talk & Guided Meditation on Giving at 6:00 PM Step away from the busyness of everyday life and experience the peace of Serlingpa Meditation Center. Explore our beautiful meditation room, surrounded by inspiring",
+   "categories": [
+    "Learn"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2026-12-10T17:30:00-05:00",
+   "soon": true
+  },
+  {
+   "id": "9322db7e5868",
+   "title": "Serlingpa Meditation Center",
+   "venue": "Serlingpa Meditation Center",
+   "town": "New Bedford",
+   "category": "Learn",
+   "source_id": "aha-next-aha",
+   "url": "https://ahanewbedford.org/next-aha/",
+   "cost": "",
+   "first_start": "2026-12-10T17:30:00-05:00",
+   "last_start": "2026-12-10T17:30:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-10T17:30:00-05:00",
+     "end": "2026-12-10T19:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Serlingpa Meditation Center Serlingpa Meditation Center 512 Pleasant St. AHA Thursday December 10th, Free, Theme: NB Festive Open House: 5:30-7pm Brief Talk and Guided Meditation on Giving at 6:00pm Enjoy the sound of silence in our beautiful meditation center. Come visit Serlingpa Meditation Center",
+   "categories": [
+    "Learn"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2026-12-10T17:30:00-05:00",
+   "soon": true
+  },
+  {
+   "id": "d1be880ee578",
+   "title": "Não Me Digas! Presents ~ Learn to play Marralhinha & Meet the Artists, Amandio & Sheila Sousa",
+   "venue": "Opp Shop Studio, 106 William St.",
+   "town": "New Bedford",
+   "category": "Arts",
+   "source_id": "aha-next-aha",
+   "url": "https://ahanewbedford.org/next-aha/",
+   "cost": "",
+   "first_start": "2026-12-10T18:00:00-05:00",
+   "last_start": "2026-12-10T18:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-10T18:00:00-05:00",
+     "end": "2026-12-10T20:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Não Me Digas! Presents ~ Learn to play Marralhinha & Meet the Artists, Amandio & Sheila Sousa Opp Shop Studio, 106 William St. Learn to play the Azorean game, Marralhinha with local crafts-person Sheila Sousa who collaborates with husband Amandio Sousa to create the Marralhinha boards carried at Bus",
+   "categories": [
+    "Arts"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2026-12-10T18:00:00-05:00",
+   "soon": true
   },
   {
    "id": "d6f87e2545c6",
@@ -207,7 +377,7 @@
    "edited_by": "",
    "edited_on": "",
    "next_start": "2026-12-10T18:00:00-05:00",
-   "soon": false
+   "soon": true
   },
   {
    "id": "a3b19e77a5e0",
@@ -241,7 +411,7 @@
    "edited_by": "",
    "edited_on": "",
    "next_start": "2026-12-10T19:00:00-05:00",
-   "soon": false
+   "soon": true
   },
   {
    "id": "74c627ad4d7a",

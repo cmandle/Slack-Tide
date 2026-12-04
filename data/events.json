@@ -1,202 +1,8 @@
 {
- "generated_at": "2026-12-03T12:39:32.254597+00:00",
- "series_count": 90,
- "occurrence_count": 152,
+ "generated_at": "2026-12-04T11:04:42.484743+00:00",
+ "series_count": 96,
+ "occurrence_count": 157,
  "series": [
-  {
-   "id": "59a471eb1d08",
-   "title": "Trivia night",
-   "venue": "PLAY Arcade",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "standing-new-bedford",
-   "url": "https://www.playarcadenb.com/",
-   "cost": "",
-   "first_start": "2026-12-02T19:00:00-05:00",
-   "last_start": "2027-03-03T19:00:00-05:00",
-   "count": 14,
-   "cadence": "weekly",
-   "weekday": 2,
-   "occurrences": [
-    {
-     "start": "2026-12-02T19:00:00-05:00",
-     "end": "2026-12-02T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2026-12-09T19:00:00-05:00",
-     "end": "2026-12-09T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2026-12-16T19:00:00-05:00",
-     "end": "2026-12-16T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2026-12-23T19:00:00-05:00",
-     "end": "2026-12-23T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2026-12-30T19:00:00-05:00",
-     "end": "2026-12-30T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-06T19:00:00-05:00",
-     "end": "2027-01-06T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-13T19:00:00-05:00",
-     "end": "2027-01-13T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-20T19:00:00-05:00",
-     "end": "2027-01-20T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-27T19:00:00-05:00",
-     "end": "2027-01-27T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-03T19:00:00-05:00",
-     "end": "2027-02-03T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-10T19:00:00-05:00",
-     "end": "2027-02-10T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-17T19:00:00-05:00",
-     "end": "2027-02-17T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-24T19:00:00-05:00",
-     "end": "2027-02-24T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-03-03T19:00:00-05:00",
-     "end": "2027-03-03T21:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "4c93cfea1082",
-   "title": "Trivia night",
-   "venue": "New Beige",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "standing-new-bedford",
-   "url": "https://newbeigema.squarespace.com/",
-   "cost": "",
-   "first_start": "2026-12-02T19:00:00-05:00",
-   "last_start": "2027-03-03T19:00:00-05:00",
-   "count": 14,
-   "cadence": "weekly",
-   "weekday": 2,
-   "occurrences": [
-    {
-     "start": "2026-12-02T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2026-12-09T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2026-12-16T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2026-12-23T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2026-12-30T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-01-06T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-01-13T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-01-20T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-01-27T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-02-03T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-02-10T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-02-17T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-02-24T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-03-03T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "Themed rounds mixed with general trivia; play alone or with a team. Reservations are not required.",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
   {
    "id": "1fc8a5984799",
    "title": "Karaoke",
@@ -207,8 +13,8 @@
    "url": "https://www.playarcadenb.com/",
    "cost": "",
    "first_start": "2026-12-03T20:00:00-05:00",
-   "last_start": "2027-02-25T20:00:00-05:00",
-   "count": 13,
+   "last_start": "2027-03-04T20:00:00-05:00",
+   "count": 14,
    "cadence": "weekly",
    "weekday": 3,
    "occurrences": [
@@ -275,6 +81,11 @@
     {
      "start": "2027-02-25T20:00:00-05:00",
      "end": "2027-02-26T00:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-03-04T20:00:00-05:00",
+     "end": "2027-03-05T00:00:00-05:00",
      "all_day": false
     }
    ],
@@ -944,6 +755,190 @@
    "edited_on": ""
   },
   {
+   "id": "59a471eb1d08",
+   "title": "Trivia night",
+   "venue": "PLAY Arcade",
+   "town": "New Bedford",
+   "category": "Nightlife",
+   "source_id": "standing-new-bedford",
+   "url": "https://www.playarcadenb.com/",
+   "cost": "",
+   "first_start": "2026-12-09T19:00:00-05:00",
+   "last_start": "2027-03-03T19:00:00-05:00",
+   "count": 13,
+   "cadence": "weekly",
+   "weekday": 2,
+   "occurrences": [
+    {
+     "start": "2026-12-09T19:00:00-05:00",
+     "end": "2026-12-09T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2026-12-16T19:00:00-05:00",
+     "end": "2026-12-16T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2026-12-23T19:00:00-05:00",
+     "end": "2026-12-23T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2026-12-30T19:00:00-05:00",
+     "end": "2026-12-30T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-06T19:00:00-05:00",
+     "end": "2027-01-06T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-13T19:00:00-05:00",
+     "end": "2027-01-13T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-20T19:00:00-05:00",
+     "end": "2027-01-20T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-27T19:00:00-05:00",
+     "end": "2027-01-27T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-03T19:00:00-05:00",
+     "end": "2027-02-03T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-10T19:00:00-05:00",
+     "end": "2027-02-10T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-17T19:00:00-05:00",
+     "end": "2027-02-17T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-24T19:00:00-05:00",
+     "end": "2027-02-24T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-03-03T19:00:00-05:00",
+     "end": "2027-03-03T21:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "approved",
+   "decided_by": "mail@l3l.us",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "4c93cfea1082",
+   "title": "Trivia night",
+   "venue": "New Beige",
+   "town": "New Bedford",
+   "category": "Nightlife",
+   "source_id": "standing-new-bedford",
+   "url": "https://newbeigema.squarespace.com/",
+   "cost": "",
+   "first_start": "2026-12-09T19:00:00-05:00",
+   "last_start": "2027-03-03T19:00:00-05:00",
+   "count": 13,
+   "cadence": "weekly",
+   "weekday": 2,
+   "occurrences": [
+    {
+     "start": "2026-12-09T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2026-12-16T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2026-12-23T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2026-12-30T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-01-06T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-01-13T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-01-20T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-01-27T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-02-03T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-02-10T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-02-17T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-02-24T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-03-03T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    }
+   ],
+   "summary": "Themed rounds mixed with general trivia; play alone or with a team. Reservations are not required.",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "approved",
+   "decided_by": "mail@l3l.us",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
    "id": "f54e688a31cc",
    "title": "Hikes for Tykes",
    "venue": "",
@@ -1034,6 +1029,38 @@
    ],
    "approval": "approved",
    "decided_by": "mail@l3l.us",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "af275d96de0f",
+   "title": "Tie-Dye Coaster Making",
+   "venue": "Bristol Community College, New Bedford",
+   "town": "New Bedford",
+   "category": "Arts",
+   "source_id": "aha-next-aha",
+   "url": "https://ahanewbedford.org/next-aha/",
+   "cost": "",
+   "first_start": "2026-12-10T16:00:00-05:00",
+   "last_start": "2026-12-10T16:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-10T16:00:00-05:00",
+     "end": "2026-12-10T19:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Tie-Dye Coaster Making Bristol Community College, 800 Purchase St. Join the New Bedford Team during AHA Night to make your own Tie-Dye Coaster. Bring your creativity and enjoy a night of hands-on crafting! All supplies will be provided. We hope to see you there! Ends: 7:00pm",
+   "categories": [
+    "Arts"
+   ],
+   "approval": "pending",
+   "decided_by": "",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -1194,6 +1221,38 @@
    ],
    "approval": "approved",
    "decided_by": "mail@l3l.us",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "73ecdb50df1c",
+   "title": "New Bedford Art Museum- Free Entry and Activity",
+   "venue": "New Bedford Art Museum",
+   "town": "New Bedford",
+   "category": "Arts",
+   "source_id": "aha-next-aha",
+   "url": "https://ahanewbedford.org/next-aha/",
+   "cost": "",
+   "first_start": "2026-12-10T17:00:00-05:00",
+   "last_start": "2026-12-10T17:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-10T17:00:00-05:00",
+     "end": "2026-12-10T20:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "New Bedford Art Museum- Free Entry and Activity New Bedford Art Museum, 608 Pleasant St. Celebrate the holiday season at the New Bedford Art Museum with free admission, the opening reception of our brand-new exhibition, Tech Tonic , and a festive, hands-on art activity! NEW Exhibition & Opening Rece",
+   "categories": [
+    "Arts"
+   ],
+   "approval": "pending",
+   "decided_by": "",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -1466,6 +1525,70 @@
    "edited_on": ""
   },
   {
+   "id": "b4e8e101e8a0",
+   "title": "Open House, Talk and Guided Meditation",
+   "venue": "Serlingpa Meditation Center",
+   "town": "New Bedford",
+   "category": "Learn",
+   "source_id": "aha-next-aha",
+   "url": "https://ahanewbedford.org/next-aha/",
+   "cost": "",
+   "first_start": "2026-12-10T17:30:00-05:00",
+   "last_start": "2026-12-10T17:30:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-10T17:30:00-05:00",
+     "end": "2026-12-10T19:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Open House, Talk and Guided Meditation Serlingpa Meditation Center 514 Pleasant St. Brief Talk & Guided Meditation on Giving at 6:00 PM Step away from the busyness of everyday life and experience the peace of Serlingpa Meditation Center. Explore our beautiful meditation room, surrounded by inspiring",
+   "categories": [
+    "Learn"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "9322db7e5868",
+   "title": "Serlingpa Meditation Center",
+   "venue": "Serlingpa Meditation Center",
+   "town": "New Bedford",
+   "category": "Learn",
+   "source_id": "aha-next-aha",
+   "url": "https://ahanewbedford.org/next-aha/",
+   "cost": "",
+   "first_start": "2026-12-10T17:30:00-05:00",
+   "last_start": "2026-12-10T17:30:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-10T17:30:00-05:00",
+     "end": "2026-12-10T19:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Serlingpa Meditation Center Serlingpa Meditation Center 512 Pleasant St. AHA Thursday December 10th, Free, Theme: NB Festive Open House: 5:30-7pm Brief Talk and Guided Meditation on Giving at 6:00pm Enjoy the sound of silence in our beautiful meditation center. Come visit Serlingpa Meditation Center",
+   "categories": [
+    "Learn"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
    "id": "44328bdf76cf",
    "title": "Cool Spaces and Healthy Places",
    "venue": "Co-Creative Center, 800 Purchase St.",
@@ -1500,6 +1623,38 @@
    },
    "edited_by": "cmandle015@gmail.com",
    "edited_on": "2026-11-29"
+  },
+  {
+   "id": "d1be880ee578",
+   "title": "Não Me Digas! Presents ~ Learn to play Marralhinha & Meet the Artists, Amandio & Sheila Sousa",
+   "venue": "Opp Shop Studio, 106 William St.",
+   "town": "New Bedford",
+   "category": "Arts",
+   "source_id": "aha-next-aha",
+   "url": "https://ahanewbedford.org/next-aha/",
+   "cost": "",
+   "first_start": "2026-12-10T18:00:00-05:00",
+   "last_start": "2026-12-10T18:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-10T18:00:00-05:00",
+     "end": "2026-12-10T20:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Não Me Digas! Presents ~ Learn to play Marralhinha & Meet the Artists, Amandio & Sheila Sousa Opp Shop Studio, 106 William St. Learn to play the Azorean game, Marralhinha with local crafts-person Sheila Sousa who collaborates with husband Amandio Sousa to create the Marralhinha boards carried at Bus",
+   "categories": [
+    "Arts"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
   },
   {
    "id": "d6f87e2545c6",
@@ -3101,6 +3256,38 @@
    "summary": "",
    "categories": [
     "Arts"
+   ],
+   "approval": "approved",
+   "decided_by": "source trust",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "bad28f902f46",
+   "title": "Jazz Jam",
+   "venue": "The Zeiterion",
+   "town": "New Bedford",
+   "category": "Nightlife",
+   "source_id": "zeiterion",
+   "url": "https://zeiterion.org/events/feb-jazz-jam-2027",
+   "cost": "",
+   "first_start": "2027-02-11T18:00:00-05:00",
+   "last_start": "2027-02-11T18:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-02-11T18:00:00-05:00",
+     "end": null,
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Nightlife"
    ],
    "approval": "approved",
    "decided_by": "source trust",

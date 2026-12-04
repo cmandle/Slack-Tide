@@ -1,32 +1,32 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 160,
-   "seconds": 6.08
+   "rows": 161,
+   "seconds": 5.2
   },
   "viva-fall-river": {
-   "rows": 220,
-   "seconds": 16.22
+   "rows": 219,
+   "seconds": 15.82
   },
   "dnrt": {
    "rows": 6,
-   "seconds": 4.62
+   "seconds": 4.83
   },
   "zeiterion": {
-   "rows": 23,
-   "seconds": 0.41
+   "rows": 24,
+   "seconds": 0.31
   },
   "buzzards-bay-coalition": {
    "rows": 7,
-   "seconds": 4.42
+   "seconds": 4.85
   },
   "aha-next-aha": {
-   "rows": 28,
-   "seconds": 3.63
+   "rows": 33,
+   "seconds": 0.25
   },
   "cisco-live-music": {
    "rows": 11,
-   "seconds": 0.19
+   "seconds": 0.08
   },
   "south-coast-places-for-people": {
    "rows": 1,
@@ -34,31 +34,31 @@
   },
   "south-coast-girls-walk": {
    "rows": 4,
-   "seconds": 1.1
+   "seconds": 0.79
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.74
+   "seconds": 0.17
   },
   "sakonnet-vineyard": {
    "rows": 6,
-   "seconds": 0.2
+   "seconds": 0.72
   },
   "standing-new-bedford": {
-   "rows": 63,
+   "rows": 62,
    "seconds": 0.0
   }
  },
  "errors": {},
- "primary_rows": 152,
+ "primary_rows": 157,
  "dropped": {},
- "series": 90,
+ "series": 96,
  "approval": {
-  "approved": 79,
-  "pending": 11
+  "approved": 80,
+  "pending": 16
  },
  "by_town": {
-  "New Bedford": 66,
+  "New Bedford": 72,
   "Little Compton": 6,
   "": 4,
   "Wareham": 2,
@@ -69,16 +69,16 @@
   "Fairhaven": 1
  },
  "by_category": {
-  "Nightlife": 23,
+  "Nightlife": 24,
   "Active": 14,
-  "Arts": 23,
+  "Arts": 26,
   "Seasonal": 22,
-  "Learn": 4,
+  "Learn": 6,
   "Community": 4
  },
  "by_cadence": {
   "weekly": 5,
-  "once": 80,
+  "once": 86,
   "irregular": 1,
   "monthly": 3,
   "weekends": 1
@@ -94,8 +94,8 @@
  },
  "reconcile": {
   "check_total": 380,
-  "check_matched": 17,
-  "check_missed_rows": 363,
+  "check_matched": 18,
+  "check_missed_rows": 362,
   "check_missed_series": 90,
   "check_missed": [
    {
@@ -104,6 +104,13 @@
     "town": "Fall River",
     "first_start": "2026-12-05T10:00:00-05:00",
     "rows": 26
+   },
+   {
+    "title": "COME JOIN THE CHORUS! Greater New Bedford Choral Society Open Rehearsals Begin September 9th, 2026",
+    "venue": "The First Unitarian Church in New Bedford",
+    "town": "New Bedford",
+    "first_start": "2026-12-09T18:30:00-05:00",
+    "rows": 13
    },
    {
     "title": "Figure Drawing Open Studio",
@@ -148,10 +155,10 @@
     "rows": 13
    },
    {
-    "title": "Musical Bingo",
-    "venue": "The Vault Performing Arts Center & Pub",
-    "town": "New Bedford",
-    "first_start": "2026-12-03T18:30:00-05:00",
+    "title": "Musical Bingo (weekly)",
+    "venue": "The Liberal Club",
+    "town": "Fall River",
+    "first_start": "2026-12-09T19:00:00-05:00",
     "rows": 13
    },
    {
@@ -197,38 +204,31 @@
     "rows": 13
    },
    {
-    "title": "Thursday Night Trivia",
-    "venue": "St James Irish Pub",
+    "title": "Wing Wednesday!!",
+    "venue": "Saint James Irish Pub",
     "town": "Fall River",
-    "first_start": "2026-12-03T20:00:00-05:00",
+    "first_start": "2026-12-09T18:00:00-05:00",
     "rows": 13
+   },
+   {
+    "title": "Musical Bingo",
+    "venue": "The Vault Performing Arts Center & Pub",
+    "town": "New Bedford",
+    "first_start": "2026-12-10T18:30:00-05:00",
+    "rows": 12
+   },
+   {
+    "title": "Thursday Night Trivia",
+    "venue": "Saint James Irish Pub",
+    "town": "Fall River",
+    "first_start": "2026-12-10T20:00:00-05:00",
+    "rows": 12
    },
    {
     "title": "Zach Guillette Thursdays",
     "venue": "Canned Heat Craft Beer Co.",
     "town": "Fall River",
-    "first_start": "2026-12-03T18:00:00-05:00",
-    "rows": 13
-   },
-   {
-    "title": "COME JOIN THE CHORUS! Greater New Bedford Choral Society Open Rehearsals Begin September 9th, 2026",
-    "venue": "The First Unitarian Church in New Bedford",
-    "town": "New Bedford",
-    "first_start": "2026-12-09T18:30:00-05:00",
-    "rows": 12
-   },
-   {
-    "title": "Musical Bingo (weekly)",
-    "venue": "The Liberal Club",
-    "town": "Fall River",
-    "first_start": "2026-12-09T19:00:00-05:00",
-    "rows": 12
-   },
-   {
-    "title": "Wing Wednesday!!",
-    "venue": "St James Irish Pub",
-    "town": "Fall River",
-    "first_start": "2026-12-09T18:00:00-05:00",
+    "first_start": "2026-12-10T18:00:00-05:00",
     "rows": 12
    },
    {
@@ -295,13 +295,6 @@
     "rows": 3
    },
    {
-    "title": "Open Mic Night",
-    "venue": "The Belmont Club",
-    "town": "Fall River",
-    "first_start": "2026-12-03T19:00:00-05:00",
-    "rows": 3
-   },
-   {
     "title": "Rhythm Is Going To Ge You",
     "venue": "Fort Taber Community Center",
     "town": "New Bedford",
@@ -334,6 +327,13 @@
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
     "first_start": "2026-12-05T00:00:00-05:00",
+    "rows": 2
+   },
+   {
+    "title": "Open Mic Night",
+    "venue": "The Belmont Club",
+    "town": "Fall River",
+    "first_start": "2027-01-07T19:00:00-05:00",
     "rows": 2
    },
    {
@@ -404,13 +404,6 @@
     "venue": "New Bedford Whaling National Historical Park",
     "town": "New Bedford",
     "first_start": "2026-12-05T13:00:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "Chris Smither",
-    "venue": "Narrows Center for the Arts",
-    "town": "Fall River",
-    "first_start": "2026-12-03T20:00:00-05:00",
     "rows": 1
    },
    {
@@ -491,13 +484,6 @@
     "rows": 1
    },
    {
-    "title": "Free Concert with Charming Disaster and Molly O'Leary",
-    "venue": "Gallery X",
-    "town": "New Bedford",
-    "first_start": "2026-12-03T19:00:00-05:00",
-    "rows": 1
-   },
-   {
     "title": "Funky White Honkies",
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
@@ -533,6 +519,13 @@
     "rows": 1
    },
    {
+    "title": "Holiday Stories & More",
+    "venue": "Lafayette-Durfee House",
+    "town": "Fall River",
+    "first_start": "2026-12-12T11:00:00-05:00",
+    "rows": 1
+   },
+   {
     "title": "Holly Jolly Waterfront Trolley",
     "venue": "",
     "town": "Fall River",
@@ -565,13 +558,6 @@
     "venue": "The Star Store",
     "town": "New Bedford",
     "first_start": "2026-12-05T11:00:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "Lighthouse Tavern Presents Escape the Box Comedy Night",
-    "venue": "Lighthouse Tavern",
-    "town": "New Bedford",
-    "first_start": "2026-12-03T20:00:00-05:00",
     "rows": 1
    },
    {
@@ -624,6 +610,13 @@
     "rows": 1
    },
    {
+    "title": "Robert'S Rules Round Two: Putting It Into Practice",
+    "venue": "Keith Middle School",
+    "town": "New Bedford",
+    "first_start": "2026-12-10T17:30:00-05:00",
+    "rows": 1
+   },
+   {
     "title": "Ronnie Earl & the Broadcasters",
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
@@ -635,6 +628,13 @@
     "venue": "New Bedford Art Museum",
     "town": "New Bedford",
     "first_start": "2026-12-28T09:00:00-05:00",
+    "rows": 1
+   },
+   {
+    "title": "South Coast singles ages 30-55 - speed dating in New Bedford on Jan. 7",
+    "venue": "David's Restaurant",
+    "town": "New Bedford",
+    "first_start": "2027-01-07T18:00:00-05:00",
     "rows": 1
    },
    {
@@ -734,9 +734,9 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 130,
-  "primary_only_series": 68,
-  "coverage_ratio": 0.045
+  "primary_only_count": 135,
+  "primary_only_series": 74,
+  "coverage_ratio": 0.047
  },
  "tide_error": null
 }
