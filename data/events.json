@@ -1,105 +1,8 @@
 {
- "generated_at": "2026-12-05T03:40:13.466743+00:00",
+ "generated_at": "2026-12-05T18:48:16.609033+00:00",
  "series_count": 98,
- "occurrence_count": 159,
+ "occurrence_count": 158,
  "series": [
-  {
-   "id": "1fc8a5984799",
-   "title": "Karaoke",
-   "venue": "PLAY Arcade",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "standing-new-bedford",
-   "url": "https://www.playarcadenb.com/",
-   "cost": "",
-   "first_start": "2026-12-03T20:00:00-05:00",
-   "last_start": "2027-03-04T20:00:00-05:00",
-   "count": 14,
-   "cadence": "weekly",
-   "weekday": 3,
-   "occurrences": [
-    {
-     "start": "2026-12-03T20:00:00-05:00",
-     "end": "2026-12-04T00:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2026-12-10T20:00:00-05:00",
-     "end": "2026-12-11T00:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2026-12-17T20:00:00-05:00",
-     "end": "2026-12-18T00:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2026-12-24T20:00:00-05:00",
-     "end": "2026-12-25T00:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2026-12-31T20:00:00-05:00",
-     "end": "2027-01-01T00:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-07T20:00:00-05:00",
-     "end": "2027-01-08T00:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-14T20:00:00-05:00",
-     "end": "2027-01-15T00:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-21T20:00:00-05:00",
-     "end": "2027-01-22T00:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-28T20:00:00-05:00",
-     "end": "2027-01-29T00:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-04T20:00:00-05:00",
-     "end": "2027-02-05T00:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-11T20:00:00-05:00",
-     "end": "2027-02-12T00:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-18T20:00:00-05:00",
-     "end": "2027-02-19T00:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-25T20:00:00-05:00",
-     "end": "2027-02-26T00:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-03-04T20:00:00-05:00",
-     "end": "2027-03-05T00:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
   {
    "id": "5092e8abea61",
    "title": "Trivia w/ Gary Farias",
@@ -2094,6 +1997,98 @@
     }
    ],
    "summary": "Karaoke at PLAY PLAY Arcade, 34 Union St. Belt out some tunes at PLAY Arcade! There's karaoke, food, fun, and games! Ends: Midnight",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "approved",
+   "decided_by": "mail@l3l.us",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "1fc8a5984799",
+   "title": "Karaoke",
+   "venue": "PLAY Arcade",
+   "town": "New Bedford",
+   "category": "Nightlife",
+   "source_id": "standing-new-bedford",
+   "url": "https://www.playarcadenb.com/",
+   "cost": "",
+   "first_start": "2026-12-10T20:00:00-05:00",
+   "last_start": "2027-03-04T20:00:00-05:00",
+   "count": 13,
+   "cadence": "weekly",
+   "weekday": 3,
+   "occurrences": [
+    {
+     "start": "2026-12-10T20:00:00-05:00",
+     "end": "2026-12-11T00:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2026-12-17T20:00:00-05:00",
+     "end": "2026-12-18T00:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2026-12-24T20:00:00-05:00",
+     "end": "2026-12-25T00:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2026-12-31T20:00:00-05:00",
+     "end": "2027-01-01T00:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-07T20:00:00-05:00",
+     "end": "2027-01-08T00:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-14T20:00:00-05:00",
+     "end": "2027-01-15T00:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-21T20:00:00-05:00",
+     "end": "2027-01-22T00:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-28T20:00:00-05:00",
+     "end": "2027-01-29T00:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-04T20:00:00-05:00",
+     "end": "2027-02-05T00:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-11T20:00:00-05:00",
+     "end": "2027-02-12T00:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-18T20:00:00-05:00",
+     "end": "2027-02-19T00:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-25T20:00:00-05:00",
+     "end": "2027-02-26T00:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-03-04T20:00:00-05:00",
+     "end": "2027-03-05T00:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "",
    "categories": [
     "Nightlife"
    ],
