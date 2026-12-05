@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T11:04:42.484743+00:00",
- "series_count": 96,
- "occurrence_count": 157,
+ "generated_at": "2026-12-05T03:40:13.466743+00:00",
+ "series_count": 98,
+ "occurrence_count": 159,
  "series": [
   {
    "id": "1fc8a5984799",
@@ -1227,6 +1227,38 @@
    "edited_on": ""
   },
   {
+   "id": "6923085b4f24",
+   "title": "Cocoa Bar and Live Music",
+   "venue": "Interwoven 634 Pleasant St.",
+   "town": "New Bedford",
+   "category": "Nightlife",
+   "source_id": "aha-next-aha",
+   "url": "https://ahanewbedford.org/next-aha/",
+   "cost": "",
+   "first_start": "2026-12-10T17:00:00-05:00",
+   "last_start": "2026-12-10T17:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-10T17:00:00-05:00",
+     "end": "2026-12-10T20:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Cocoa Bar and Live Music Interwoven 634 Pleasant St. Interwoven will feature a Cocoa Bar and all the sweet toppings, sponsored by the Coastal Food Shed and a local dairy of the South Coast. Jake Girard will be playing live music in the store front window. Ends: 8:00 pm",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
    "id": "73ecdb50df1c",
    "title": "New Bedford Art Museum- Free Entry and Activity",
    "venue": "New Bedford Art Museum",
@@ -1557,38 +1589,6 @@
    "edited_on": ""
   },
   {
-   "id": "9322db7e5868",
-   "title": "Serlingpa Meditation Center",
-   "venue": "Serlingpa Meditation Center",
-   "town": "New Bedford",
-   "category": "Learn",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:30:00-05:00",
-   "last_start": "2026-12-10T17:30:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:30:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Serlingpa Meditation Center Serlingpa Meditation Center 512 Pleasant St. AHA Thursday December 10th, Free, Theme: NB Festive Open House: 5:30-7pm Brief Talk and Guided Meditation on Giving at 6:00pm Enjoy the sound of silence in our beautiful meditation center. Come visit Serlingpa Meditation Center",
-   "categories": [
-    "Learn"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
    "id": "44328bdf76cf",
    "title": "Cool Spaces and Healthy Places",
    "venue": "Co-Creative Center, 800 Purchase St.",
@@ -1773,7 +1773,7 @@
      "all_day": false
     }
    ],
-   "summary": "Follow the Carolers!- Songs of Africa- AHA! Moment Bento's Bar and Grille, 555 Pleasant St. Follow the Carolers From Bento's! Gather with friends and neighbors for an inspiring holiday musical presentation featuring the renowned music ministry of Pastor Lauri Gomes and the congregation of Union Bapt",
+   "summary": "Follow the Carolers!- Songs of Africa- AHA! Moment Bento's Bar and Grille, 555 Pleasant St. Follow the Carolers From Bento's! Gather with friends and neighbors for an inspiring holiday musical presentation featuring the renowned music ministry of Pastor Lauri Smalls and the congregation of Union Bap",
    "categories": [
     "Seasonal"
    ],
@@ -2535,6 +2535,38 @@
    ],
    "approval": "approved",
    "decided_by": "source trust",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "5de209a79932",
+   "title": "West End Family Fun Ride!!",
+   "venue": "Coastal Provisions, 142 Arnold St, New Bedford, MA 02740, USA",
+   "town": "New Bedford",
+   "category": "Community",
+   "source_id": "south-coast-places-for-people",
+   "url": "",
+   "cost": "",
+   "first_start": "2026-12-18T15:00:00-05:00",
+   "last_start": "2026-12-18T15:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-18T15:00:00-05:00",
+     "end": "2026-12-18T16:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Get up-to-date information at: https://luma.com/southc-o7he Address: Coastal Provisions New Bedford, MA United States Hosted by Will Gardner",
+   "categories": [
+    "Community"
+   ],
+   "approval": "pending",
+   "decided_by": "",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -3377,6 +3409,38 @@
    "occurrences": [
     {
      "start": "2027-02-27T20:00:00-05:00",
+     "end": null,
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Arts"
+   ],
+   "approval": "approved",
+   "decided_by": "source trust",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "34a9b8fc714d",
+   "title": "The Moth Mainstage",
+   "venue": "The Zeiterion",
+   "town": "New Bedford",
+   "category": "Arts",
+   "source_id": "zeiterion",
+   "url": "https://zeiterion.org/events/the-moth-mainstage",
+   "cost": "",
+   "first_start": "2027-03-04T19:30:00-05:00",
+   "last_start": "2027-03-04T19:30:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-03-04T19:30:00-05:00",
      "end": null,
      "all_day": false
     }
