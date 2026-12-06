@@ -1,44 +1,10 @@
 {
- "generated_at": "2026-12-06T03:17:15.460877+00:00",
- "pending_count": 17,
- "soon_count": 12,
- "approved_count": 79,
+ "generated_at": "2026-12-06T18:45:27.692716+00:00",
+ "pending_count": 16,
+ "soon_count": 13,
+ "approved_count": 76,
  "rejected_count": 0,
  "series": [
-  {
-   "id": "91f4f7b7a9f2",
-   "title": "Walk for Warmth",
-   "venue": "",
-   "town": "",
-   "category": "Active",
-   "source_id": "south-coast-girls-walk",
-   "url": "https://www.southcoastgirlswalk.com/our-schedule/n1v9h5ppajzf5rzg1duf8qiyv74ukm",
-   "cost": "",
-   "first_start": "2026-12-05T10:00:00-05:00",
-   "last_start": "2026-12-05T10:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-05T10:00:00-05:00",
-     "end": "2026-12-05T11:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Active"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-05T10:00:00-05:00",
-   "soon": true
-  },
   {
    "id": "cb37d6d38138",
    "title": "Brunch: Jacob & Jackson",
@@ -455,7 +421,7 @@
    "edited_by": "",
    "edited_on": "",
    "next_start": "2026-12-13T10:00:00-05:00",
-   "soon": false
+   "soon": true
   },
   {
    "id": "f4174ffd457e",
@@ -489,7 +455,7 @@
    "edited_by": "",
    "edited_on": "",
    "next_start": "2026-12-13T10:00:00-05:00",
-   "soon": false
+   "soon": true
   },
   {
    "id": "4b590850b626",
