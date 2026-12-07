@@ -1,40 +1,8 @@
 {
- "generated_at": "2026-12-06T18:45:27.692716+00:00",
- "series_count": 92,
- "occurrence_count": 150,
+ "generated_at": "2026-12-07T03:32:41.965085+00:00",
+ "series_count": 91,
+ "occurrence_count": 149,
  "series": [
-  {
-   "id": "e5f990d8ab0e",
-   "title": "Ian Stackpole",
-   "venue": "Cisco Brewers Kitchen & Bar",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "cisco-live-music",
-   "url": "https://www.ciscokitchenbar.com/live-music/",
-   "cost": "",
-   "first_start": "2026-12-05T19:00:00-05:00",
-   "last_start": "2026-12-05T19:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-05T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
   {
    "id": "cb37d6d38138",
    "title": "Brunch: Jacob & Jackson",
