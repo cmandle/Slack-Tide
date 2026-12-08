@@ -1,101 +1,102 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 154,
-   "seconds": 5.62
+   "rows": 153,
+   "seconds": 8.81
   },
   "viva-fall-river": {
-   "rows": 216,
-   "seconds": 14.49
+   "rows": 215,
+   "seconds": 13.35
   },
   "dnrt": {
-   "rows": 6,
-   "seconds": 4.23
+   "rows": 5,
+   "seconds": 4.34
   },
   "zeiterion": {
-   "rows": 22,
-   "seconds": 0.35
+   "rows": 25,
+   "seconds": 0.4
   },
   "buzzards-bay-coalition": {
-   "rows": 7,
-   "seconds": 7.2
+   "rows": 6,
+   "seconds": 8.85
   },
   "aha-next-aha": {
    "rows": 34,
-   "seconds": 2.54
+   "seconds": 0.52
   },
   "cisco-live-music": {
    "rows": 8,
-   "seconds": 0.25
+   "seconds": 0.2
   },
   "south-coast-places-for-people": {
    "rows": 2,
-   "seconds": 0.85
+   "seconds": 0.25
   },
   "south-coast-girls-walk": {
    "rows": 3,
-   "seconds": 1.17
+   "seconds": 1.39
   },
   "hatch-street-studios": {
    "rows": 1,
-   "seconds": 0.35
+   "seconds": 1.01
   },
   "sakonnet-vineyard": {
-   "rows": 3,
-   "seconds": 0.29
+   "rows": 8,
+   "seconds": 1.09
   },
   "standing-new-bedford": {
-   "rows": 62,
+   "rows": 61,
    "seconds": 0.0
   }
  },
  "errors": {},
- "primary_rows": 148,
+ "primary_rows": 153,
  "dropped": {},
- "series": 89,
+ "series": 94,
  "approval": {
-  "approved": 72,
-  "pending": 17
+  "approved": 69,
+  "pending": 25
  },
  "by_town": {
-  "New Bedford": 69,
-  "Wareham": 2,
-  "Dartmouth": 6,
+  "Dartmouth": 5,
+  "New Bedford": 72,
   "": 3,
   "Acushnet": 3,
-  "Little Compton": 3,
+  "Little Compton": 7,
   "Mattapoisett": 1,
   "Westport": 1,
-  "Fairhaven": 1
+  "Fairhaven": 1,
+  "Wareham": 1
  },
  "by_category": {
-  "Arts": 27,
-  "Active": 13,
-  "Nightlife": 19,
+  "Active": 11,
+  "Arts": 30,
+  "Nightlife": 23,
   "Learn": 3,
   "Community": 6,
   "Seasonal": 21
  },
  "by_cadence": {
+  "once": 84,
   "weekly": 5,
-  "once": 80,
   "monthly": 3,
+  "irregular": 1,
   "weekends": 1
  },
  "weekend_gate": {
   "saturday": "2026-12-12",
   "series": 5,
   "towns": {
-   "New Bedford": 3,
    "Little Compton": 1,
+   "New Bedford": 3,
    "Mattapoisett": 1
   },
   "passes": false
  },
  "reconcile": {
-  "check_total": 370,
+  "check_total": 368,
   "check_matched": 17,
-  "check_missed_rows": 353,
+  "check_missed_rows": 351,
   "check_missed_series": 77,
   "check_missed": [
    {
@@ -144,7 +145,7 @@
     "title": "LIFELONG LEARNING: Short-course in the History of Photography, 1839-1900",
     "venue": "New Bedford Whaling Museum",
     "town": "New Bedford",
-    "first_start": "2026-12-07T14:00:00-05:00",
+    "first_start": "2026-12-14T14:00:00-05:00",
     "rows": 13
    },
    {
@@ -260,13 +261,6 @@
     "rows": 4
    },
    {
-    "title": "Nick Sanfilippo",
-    "venue": "The Tipsy Toboggan",
-    "town": "Fall River",
-    "first_start": "2026-12-07T18:30:00-05:00",
-    "rows": 4
-   },
-   {
     "title": "Aging Well: Senior LGBTQ+ Breakfast Club",
     "venue": "Munchies",
     "town": "Fall River",
@@ -281,10 +275,10 @@
     "rows": 3
    },
    {
-    "title": "Hand Building with Clay: Beyond the Wheel",
-    "venue": "New Bedford Art Museum",
-    "town": "New Bedford",
-    "first_start": "2026-12-07T17:30:00-05:00",
+    "title": "Nick Sanfilippo",
+    "venue": "The Tipsy Toboggan",
+    "town": "Fall River",
+    "first_start": "2026-12-14T18:30:00-05:00",
     "rows": 3
    },
    {
@@ -334,6 +328,13 @@
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
     "first_start": "2027-01-02T20:00:00-05:00",
+    "rows": 2
+   },
+   {
+    "title": "Hand Building with Clay: Beyond the Wheel",
+    "venue": "New Bedford Art Museum",
+    "town": "New Bedford",
+    "first_start": "2026-12-14T17:30:00-05:00",
     "rows": 2
    },
    {
@@ -526,10 +527,10 @@
     "rows": 1
    },
    {
-    "title": "North Pole Live!",
-    "venue": "777 Elsbree Street",
+    "title": "Navy Christmas Dinner",
+    "venue": "Battleship Cove",
     "town": "Fall River",
-    "first_start": "2026-12-07T17:30:00-05:00",
+    "first_start": "2026-12-18T17:00:00-05:00",
     "rows": 1
    },
    {
@@ -643,8 +644,8 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 130,
-  "primary_only_series": 71,
+  "primary_only_count": 132,
+  "primary_only_series": 74,
   "coverage_ratio": 0.046
  },
  "tide_error": null

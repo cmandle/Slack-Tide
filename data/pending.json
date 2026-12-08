@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T23:51:33.141747+00:00",
- "pending_count": 17,
- "soon_count": 14,
- "approved_count": 72,
+ "generated_at": "2026-12-08T21:58:02.984994+00:00",
+ "pending_count": 25,
+ "soon_count": 17,
+ "approved_count": 69,
  "rejected_count": 0,
  "series": [
   {
@@ -346,6 +346,108 @@
    "soon": true
   },
   {
+   "id": "3afdeeb776d0",
+   "title": "Follow the Carolers!- Traditional American Songs- Seaport Sessions",
+   "venue": "Beauty Union 338 Acushnet Ave",
+   "town": "Acushnet",
+   "category": "Seasonal",
+   "source_id": "aha-next-aha",
+   "url": "https://ahanewbedford.org/next-aha/",
+   "cost": "",
+   "first_start": "2026-12-10T18:00:00-05:00",
+   "last_start": "2026-12-10T18:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-10T18:00:00-05:00",
+     "end": "2026-12-10T19:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Follow the Carolers!- Traditional American Songs- Seaport Sessions Beauty Union 338 Acushnet Ave The Multi-Cultural Trio: Many Voices, One Community Stop by Beauty Union, a salon and collective of beauty artists in downtown New Bedford, and enjoy the sounds of the season and follow along with the Tr",
+   "categories": [
+    "Seasonal"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2026-12-10T18:00:00-05:00",
+   "soon": true
+  },
+  {
+   "id": "01f687dd97e9",
+   "title": "Follow the Carolers!- Songs of Africa- Seaport Sessions",
+   "venue": "Bento's Bar and Grille",
+   "town": "New Bedford",
+   "category": "Seasonal",
+   "source_id": "aha-next-aha",
+   "url": "https://ahanewbedford.org/next-aha/",
+   "cost": "",
+   "first_start": "2026-12-10T18:00:00-05:00",
+   "last_start": "2026-12-10T18:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-10T18:00:00-05:00",
+     "end": "2026-12-10T19:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Follow the Carolers!- Songs of Africa- Seaport Sessions Bento's Bar and Grille, 555 Pleasant St. Follow the Carolers From Bento's! Gather with friends and neighbors for an inspiring holiday musical presentation featuring the renowned music ministry of Pastor Lauri Smalls and the congregation of Unio",
+   "categories": [
+    "Seasonal"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2026-12-10T18:00:00-05:00",
+   "soon": true
+  },
+  {
+   "id": "c231a49d06dd",
+   "title": "Follow The Carolers! - Puerto Rican Traditions- Seaport Sessions",
+   "venue": "Unitarian Universalist Church, 71 8th St.",
+   "town": "New Bedford",
+   "category": "Seasonal",
+   "source_id": "aha-next-aha",
+   "url": "https://ahanewbedford.org/next-aha/",
+   "cost": "",
+   "first_start": "2026-12-10T18:00:00-05:00",
+   "last_start": "2026-12-10T18:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-10T18:00:00-05:00",
+     "end": "2026-12-10T19:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Follow The Carolers! - Puerto Rican Traditions- Seaport Sessions Unitarian Universalist Church, 71 8th St. Follow the Carolers from First Unitarian Church! Join the Puerto Rican Holiday Parranda at 6:00 pm led by Angie Vargas, The Puerto Rican Latin American Art and Culture Commitee and First Encoun",
+   "categories": [
+    "Seasonal"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2026-12-10T18:00:00-05:00",
+   "soon": true
+  },
+  {
    "id": "a3b19e77a5e0",
    "title": "Free Movie at the Z- The Preacher's Wife",
    "venue": "Zeiterion Theater-684 Purchase St.",
@@ -534,15 +636,15 @@
    "source_id": "south-coast-places-for-people",
    "url": "",
    "cost": "",
-   "first_start": "2026-12-18T15:00:00-05:00",
-   "last_start": "2026-12-18T15:00:00-05:00",
+   "first_start": "2026-12-19T09:30:00-05:00",
+   "last_start": "2026-12-19T09:30:00-05:00",
    "count": 1,
    "cadence": "once",
    "weekday": null,
    "occurrences": [
     {
-     "start": "2026-12-18T15:00:00-05:00",
-     "end": "2026-12-18T16:00:00-05:00",
+     "start": "2026-12-19T09:30:00-05:00",
+     "end": "2026-12-19T10:30:00-05:00",
      "all_day": false
     }
    ],
@@ -556,7 +658,7 @@
    "original": {},
    "edited_by": "",
    "edited_on": "",
-   "next_start": "2026-12-18T15:00:00-05:00",
+   "next_start": "2026-12-19T09:30:00-05:00",
    "soon": false
   },
   {
@@ -591,6 +693,176 @@
    "edited_by": "",
    "edited_on": "",
    "next_start": "2026-12-19T10:00:00-05:00",
+   "soon": false
+  },
+  {
+   "id": "2f0ae701d40c",
+   "title": "Live Music: Ric Allendorf",
+   "venue": "Sakonnet Vineyard",
+   "town": "Little Compton",
+   "category": "Nightlife",
+   "source_id": "sakonnet-vineyard",
+   "url": "https://www.sakonnetwine.com/events/live-music-ric-allendorf-1",
+   "cost": "",
+   "first_start": "2026-12-19T13:00:00-05:00",
+   "last_start": "2026-12-19T13:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-19T13:00:00-05:00",
+     "end": "2026-12-19T16:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2026-12-19T13:00:00-05:00",
+   "soon": false
+  },
+  {
+   "id": "9c46d2006027",
+   "title": "Live Music: Rub Mac",
+   "venue": "Sakonnet Vineyard",
+   "town": "Little Compton",
+   "category": "Nightlife",
+   "source_id": "sakonnet-vineyard",
+   "url": "https://www.sakonnetwine.com/events/live-music-rub-mac",
+   "cost": "",
+   "first_start": "2027-01-02T13:00:00-05:00",
+   "last_start": "2027-01-02T13:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-01-02T13:00:00-05:00",
+     "end": "2027-01-02T16:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-01-02T13:00:00-05:00",
+   "soon": false
+  },
+  {
+   "id": "cb70d4695d08",
+   "title": "Live Music: Travis Hyll",
+   "venue": "Sakonnet Vineyard",
+   "town": "Little Compton",
+   "category": "Nightlife",
+   "source_id": "sakonnet-vineyard",
+   "url": "https://www.sakonnetwine.com/events/live-music-travis-hyll",
+   "cost": "",
+   "first_start": "2027-01-09T13:00:00-05:00",
+   "last_start": "2027-01-09T13:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-01-09T13:00:00-05:00",
+     "end": "2027-01-09T16:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-01-09T13:00:00-05:00",
+   "soon": false
+  },
+  {
+   "id": "c21f47dc88dd",
+   "title": "Live Music: Beth Killian",
+   "venue": "Sakonnet Vineyard",
+   "town": "Little Compton",
+   "category": "Nightlife",
+   "source_id": "sakonnet-vineyard",
+   "url": "https://www.sakonnetwine.com/events/live-music-beth-killian-1",
+   "cost": "",
+   "first_start": "2027-01-16T13:00:00-05:00",
+   "last_start": "2027-01-16T13:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-01-16T13:00:00-05:00",
+     "end": "2027-01-16T16:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-01-16T13:00:00-05:00",
+   "soon": false
+  },
+  {
+   "id": "f463128a1b49",
+   "title": "Live Music: Mark Flynn",
+   "venue": "Sakonnet Vineyard",
+   "town": "Little Compton",
+   "category": "Nightlife",
+   "source_id": "sakonnet-vineyard",
+   "url": "https://www.sakonnetwine.com/events/live-music-mark-flynn-3",
+   "cost": "",
+   "first_start": "2027-01-23T13:00:00-05:00",
+   "last_start": "2027-01-23T13:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-01-23T13:00:00-05:00",
+     "end": "2027-01-23T16:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-01-23T13:00:00-05:00",
    "soon": false
   }
  ]
