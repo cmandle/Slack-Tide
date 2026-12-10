@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T06:47:32.870682+00:00",
- "pending_count": 25,
- "soon_count": 17,
- "approved_count": 69,
+ "generated_at": "2026-12-10T00:56:18.833388+00:00",
+ "pending_count": 17,
+ "soon_count": 6,
+ "approved_count": 43,
  "rejected_count": 0,
  "series": [
   {
@@ -40,163 +40,27 @@
    "soon": true
   },
   {
-   "id": "1787d9131506",
-   "title": "Fix It Forward- Clothing Mending Workshop",
-   "venue": "Main Library , 613 Pleasant St.",
-   "town": "New Bedford",
-   "category": "Learn",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T15:00:00-05:00",
-   "last_start": "2026-12-10T15:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T15:00:00-05:00",
-     "end": "2026-12-10T17:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Fix It Forward- Clothing Mending Workshop Main Library , 613 Pleasant St. Learn how to replace or tighten a button, repair zippers, and patch a hole! Repair your own clothes with mending techniques taught by Claudia De Sousa- Baptista of Bushwood Tailors Opportunity Shop. Be sure to bring a clothing",
-   "categories": [
-    "Learn"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T15:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "af275d96de0f",
-   "title": "Tie-Dye Coaster Making",
-   "venue": "Bristol Community College, New Bedford",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:00:00-05:00",
-   "last_start": "2026-12-10T16:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Tie-Dye Coaster Making Bristol Community College, 800 Purchase St. Join the New Bedford Team during AHA Night to make your own Tie-Dye Coaster. Bring your creativity and enjoy a night of hands-on crafting! All supplies will be provided. We hope to see you there! Ends: 7:00pm",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T16:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "33cfaaf7befd",
-   "title": "Whaling Museum Free Entry and Make and Take Snowflakes",
-   "venue": "Whaling Museum 18 Johnny Cake Hill",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:00:00-05:00",
-   "last_start": "2026-12-10T16:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Whaling Museum Free Entry and Make and Take Snowflakes Whaling Museum 18 Johnny Cake Hill Celebrate the season with a festive visit to the Whaling Museum! Create a paper snowflake to take home, sip complimentary cider, explore our galleries, and discover unique gifts for everyone on your list. Bring",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T16:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "a85f0defa5a1",
-   "title": "NBRR Open Lab With Special Guests from RISD Rover!",
-   "venue": "1265 Purchase Street",
-   "town": "New Bedford",
-   "category": "Community",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:30:00-05:00",
-   "last_start": "2026-12-10T16:30:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:30:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "NBRR Open Lab With Special Guests from RISD Rover! 1265 Purchase Street Come for a tour of the lab and a chance to see what the RISD Rover students are working on! We'll have Legos out and other activities for youth available this month. See future tech in the old Glaser Glass building! Ends: 6:30",
-   "categories": [
-    "Community"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T16:30:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "6923085b4f24",
-   "title": "Cocoa Bar and Live Music",
-   "venue": "Interwoven 634 Pleasant St.",
-   "town": "New Bedford",
+   "id": "4a560277b787",
+   "title": "Nouveau Dinner",
+   "venue": "Sakonnet Vineyard",
+   "town": "Little Compton",
    "category": "Nightlife",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
+   "source_id": "sakonnet-vineyard",
+   "url": "https://www.sakonnetwine.com/events/nouveau-dinner",
    "cost": "",
-   "first_start": "2026-12-10T17:00:00-05:00",
-   "last_start": "2026-12-10T17:00:00-05:00",
+   "first_start": "2026-12-11T18:00:00-05:00",
+   "last_start": "2026-12-11T18:00:00-05:00",
    "count": 1,
    "cadence": "once",
    "weekday": null,
    "occurrences": [
     {
-     "start": "2026-12-10T17:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
+     "start": "2026-12-11T18:00:00-05:00",
+     "end": "2026-12-11T20:00:00-05:00",
      "all_day": false
     }
    ],
-   "summary": "Cocoa Bar and Live Music Interwoven 634 Pleasant St. Interwoven will feature a Cocoa Bar and all the sweet toppings, sponsored by the Coastal Food Shed and a local dairy of the South Coast. Jake Girard will be playing live music in the store front window. Ends: 8:00 pm",
+   "summary": "Join us for an intimate evening at Sakonnet Vineyard featuring a thoughtfully crafted five-course dinner paired with our newest wine releases, including our 2026 Nouveau. Discover the stories behind each wine, enjoy exceptional seasonal cuisine, and celebrate the latest harvest with us. Reservations",
    "categories": [
     "Nightlife"
    ],
@@ -206,279 +70,7 @@
    "original": {},
    "edited_by": "",
    "edited_on": "",
-   "next_start": "2026-12-10T17:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "73ecdb50df1c",
-   "title": "New Bedford Art Museum- Free Entry and Activity",
-   "venue": "New Bedford Art Museum",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:00:00-05:00",
-   "last_start": "2026-12-10T17:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "New Bedford Art Museum- Free Entry and Activity New Bedford Art Museum, 608 Pleasant St. Celebrate the holiday season at the New Bedford Art Museum with free admission, the opening reception of our brand-new exhibition, Tech Tonic , and a festive, hands-on art activity! NEW Exhibition & Opening Rece",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T17:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "b4e8e101e8a0",
-   "title": "Open House, Talk and Guided Meditation",
-   "venue": "Serlingpa Meditation Center",
-   "town": "New Bedford",
-   "category": "Learn",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:30:00-05:00",
-   "last_start": "2026-12-10T17:30:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:30:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Open House, Talk and Guided Meditation Serlingpa Meditation Center 514 Pleasant St. Brief Talk & Guided Meditation on Giving at 6:00 PM Step away from the busyness of everyday life and experience the peace of Serlingpa Meditation Center. Explore our beautiful meditation room, surrounded by inspiring",
-   "categories": [
-    "Learn"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T17:30:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "d1be880ee578",
-   "title": "Não Me Digas! Presents ~ Learn to play Marralhinha & Meet the Artists, Amandio & Sheila Sousa",
-   "venue": "Opp Shop Studio, 106 William St.",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Não Me Digas! Presents ~ Learn to play Marralhinha & Meet the Artists, Amandio & Sheila Sousa Opp Shop Studio, 106 William St. Learn to play the Azorean game, Marralhinha with local crafts-person Sheila Sousa who collaborates with husband Amandio Sousa to create the Marralhinha boards carried at Bus",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T18:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "d6f87e2545c6",
-   "title": "Sip and Shop- Vendor's Market",
-   "venue": "Moby Dick Brewery- 16 S. Water St.",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Sip and Shop- Vendor's Market Moby Dick Brewery- 16 S. Water St. Celebrate the season and support local businesses at the Holiday Sip & Shop at Moby Dick Brewing in downtown New Bedford. This festive shopping event features local artists and makers offering unique, handcrafted gifts, along with craf",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T18:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "3afdeeb776d0",
-   "title": "Follow the Carolers!- Traditional American Songs- Seaport Sessions",
-   "venue": "Beauty Union 338 Acushnet Ave",
-   "town": "Acushnet",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Follow the Carolers!- Traditional American Songs- Seaport Sessions Beauty Union 338 Acushnet Ave The Multi-Cultural Trio: Many Voices, One Community Stop by Beauty Union, a salon and collective of beauty artists in downtown New Bedford, and enjoy the sounds of the season and follow along with the Tr",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T18:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "01f687dd97e9",
-   "title": "Follow the Carolers!- Songs of Africa- Seaport Sessions",
-   "venue": "Bento's Bar and Grille",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Follow the Carolers!- Songs of Africa- Seaport Sessions Bento's Bar and Grille, 555 Pleasant St. Follow the Carolers From Bento's! Gather with friends and neighbors for an inspiring holiday musical presentation featuring the renowned music ministry of Pastor Lauri Smalls and the congregation of Unio",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T18:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "c231a49d06dd",
-   "title": "Follow The Carolers! - Puerto Rican Traditions- Seaport Sessions",
-   "venue": "Unitarian Universalist Church, 71 8th St.",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Follow The Carolers! - Puerto Rican Traditions- Seaport Sessions Unitarian Universalist Church, 71 8th St. Follow the Carolers from First Unitarian Church! Join the Puerto Rican Holiday Parranda at 6:00 pm led by Angie Vargas, The Puerto Rican Latin American Art and Culture Commitee and First Encoun",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T18:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "a3b19e77a5e0",
-   "title": "Free Movie at the Z- The Preacher's Wife",
-   "venue": "Zeiterion Theater-684 Purchase St.",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T19:00:00-05:00",
-   "last_start": "2026-12-10T19:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T19:00:00-05:00",
-     "end": "2026-12-10T21:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Free Movie at the Z- The Preacher's Wife Zeiterion Theater-684 Purchase St. Gather at The Z this holiday season for a delightful Christmas rom-com that will send your spirits soaring! Starring Academy Award winner Denzel Washington and multi-talented Whitney Houston in the titular role of the preach",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T19:00:00-05:00",
+   "next_start": "2026-12-11T18:00:00-05:00",
    "soon": true
   },
   {
@@ -625,6 +217,40 @@
    "edited_by": "",
    "edited_on": "",
    "next_start": "2026-12-16T18:00:00-05:00",
+   "soon": true
+  },
+  {
+   "id": "efb90d30881d",
+   "title": "Wine and Cookie Pairing",
+   "venue": "Sakonnet Vineyard",
+   "town": "Little Compton",
+   "category": "Nightlife",
+   "source_id": "sakonnet-vineyard",
+   "url": "https://www.sakonnetwine.com/events/wine-and-cookie-pairing",
+   "cost": "",
+   "first_start": "2026-12-18T12:00:00-05:00",
+   "last_start": "2026-12-18T12:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-18T12:00:00-05:00",
+     "end": "2026-12-20T20:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Christmas cookies by Jamie from the Coast Guard House, paired with Sakonnet wines.",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2026-12-18T12:00:00-05:00",
    "soon": false
   },
   {
@@ -716,7 +342,7 @@
      "all_day": false
     }
    ],
-   "summary": "",
+   "summary": "Sip, savor, and unwind with live music at Sakonnet Vineyard. Enjoy performances by talented local musicians while sipping your favorite estate-grown wines and taking in the beauty of the vineyard. Gather your friends and spend the afternoon with us!",
    "categories": [
     "Nightlife"
    ],
@@ -750,7 +376,7 @@
      "all_day": false
     }
    ],
-   "summary": "",
+   "summary": "Sip, savor, and unwind with live music at Sakonnet Vineyard. Enjoy performances by talented local musicians while sipping your favorite estate-grown wines and taking in the beauty of the vineyard. Gather your friends and spend the afternoon with us!",
    "categories": [
     "Nightlife"
    ],
@@ -784,7 +410,7 @@
      "all_day": false
     }
    ],
-   "summary": "",
+   "summary": "Sip, savor, and unwind with live music at Sakonnet Vineyard. Enjoy performances by talented local musicians while sipping your favorite estate-grown wines and taking in the beauty of the vineyard. Gather your friends and spend the afternoon with us!",
    "categories": [
     "Nightlife"
    ],
@@ -818,7 +444,7 @@
      "all_day": false
     }
    ],
-   "summary": "",
+   "summary": "Sip, savor, and unwind with live music at Sakonnet Vineyard. Enjoy performances by talented local musicians while sipping your favorite estate-grown wines and taking in the beauty of the vineyard. Gather your friends and spend the afternoon with us!",
    "categories": [
     "Nightlife"
    ],
@@ -852,7 +478,7 @@
      "all_day": false
     }
    ],
-   "summary": "",
+   "summary": "Sip, savor, and unwind with live music at Sakonnet Vineyard. Enjoy performances by talented local musicians while sipping your favorite estate-grown wines and taking in the beauty of the vineyard. Gather your friends and spend the afternoon with us!",
    "categories": [
     "Nightlife"
    ],
@@ -863,6 +489,108 @@
    "edited_by": "",
    "edited_on": "",
    "next_start": "2027-01-23T13:00:00-05:00",
+   "soon": false
+  },
+  {
+   "id": "fd65ea68b694",
+   "title": "Live Music: Ruby Mac",
+   "venue": "Sakonnet Vineyard",
+   "town": "Little Compton",
+   "category": "Nightlife",
+   "source_id": "sakonnet-vineyard",
+   "url": "https://www.sakonnetwine.com/events/npncmr8f45zknnkkpj3nhkpbl398w3",
+   "cost": "",
+   "first_start": "2027-02-06T13:00:00-05:00",
+   "last_start": "2027-02-06T13:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-02-06T13:00:00-05:00",
+     "end": "2027-02-06T16:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Sip, savor, and unwind with live music at Sakonnet Vineyard. Enjoy performances by talented local musicians while sipping your favorite estate-grown wines and taking in the beauty of the vineyard. Gather your friends and spend the afternoon with us!",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-02-06T13:00:00-05:00",
+   "soon": false
+  },
+  {
+   "id": "30904d122f7d",
+   "title": "Live Music: Avi Jacob",
+   "venue": "Sakonnet Vineyard",
+   "town": "Little Compton",
+   "category": "Nightlife",
+   "source_id": "sakonnet-vineyard",
+   "url": "https://www.sakonnetwine.com/events/live-music-avi-jacob-1",
+   "cost": "",
+   "first_start": "2027-02-13T13:00:00-05:00",
+   "last_start": "2027-02-13T13:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-02-13T13:00:00-05:00",
+     "end": "2027-02-13T16:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Sip, savor, and unwind with live music at Sakonnet Vineyard. Enjoy performances by talented local musicians while sipping your favorite estate-grown wines and taking in the beauty of the vineyard. Gather your friends and spend the afternoon with us!",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-02-13T13:00:00-05:00",
+   "soon": false
+  },
+  {
+   "id": "edf76b54b7be",
+   "title": "Live Music: Dan Greaves",
+   "venue": "Sakonnet Vineyard",
+   "town": "Little Compton",
+   "category": "Nightlife",
+   "source_id": "sakonnet-vineyard",
+   "url": "https://www.sakonnetwine.com/events/live-music-dan-greaves-2",
+   "cost": "",
+   "first_start": "2027-02-20T13:00:00-05:00",
+   "last_start": "2027-02-20T13:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-02-20T13:00:00-05:00",
+     "end": "2027-02-20T16:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Sip, savor, and unwind with live music at Sakonnet Vineyard. Enjoy performances by talented local musicians while sipping your favorite estate-grown wines and taking in the beauty of the vineyard. Gather your friends and spend the afternoon with us!",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-02-20T13:00:00-05:00",
    "soon": false
   }
  ]
