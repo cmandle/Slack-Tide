@@ -1,78 +1,84 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 150,
-   "seconds": 5.63
+   "rows": 154,
+   "seconds": 4.64
   },
   "viva-fall-river": {
-   "rows": 213,
-   "seconds": 14.71
+   "rows": 212,
+   "seconds": 13.24
+  },
+  "dnrt": {
+   "rows": 4,
+   "seconds": 4.48
   },
   "zeiterion": {
-   "rows": 25,
-   "seconds": 0.34
+   "rows": 27,
+   "seconds": 0.45
   },
   "buzzards-bay-coalition": {
    "rows": 6,
-   "seconds": 8.65
+   "seconds": 5.18
+  },
+  "aha-next-aha": {
+   "rows": 36,
+   "seconds": 0.41
   },
   "cisco-live-music": {
    "rows": 8,
-   "seconds": 0.3
+   "seconds": 0.14
   },
   "south-coast-places-for-people": {
    "rows": 2,
-   "seconds": 0.6
+   "seconds": 0.58
   },
   "south-coast-girls-walk": {
-   "rows": 3,
-   "seconds": 1.11
+   "rows": 2,
+   "seconds": 0.87
   },
   "hatch-street-studios": {
    "rows": 1,
-   "seconds": 0.84
+   "seconds": 0.14
   },
   "sakonnet-vineyard": {
    "rows": 13,
-   "seconds": 0.42
+   "seconds": 0.09
   },
   "standing-new-bedford": {
-   "rows": 61,
+   "rows": 63,
    "seconds": 0.0
   }
  },
- "errors": {
-  "dnrt": "JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 11 (char 12)",
-  "aha-next-aha": "ValueError: no listings found at https://ahanewbedford.org/next-aha/; the selectors are probably stale"
- },
- "primary_rows": 119,
+ "errors": {},
+ "primary_rows": 162,
  "dropped": {},
- "series": 60,
+ "series": 101,
  "approval": {
-  "approved": 43,
-  "pending": 17
+  "approved": 70,
+  "pending": 31
  },
  "by_town": {
-  "New Bedford": 39,
-  "": 3,
+  "New Bedford": 76,
+  "Dartmouth": 4,
+  "Acushnet": 3,
   "Little Compton": 12,
+  "": 2,
   "Mattapoisett": 1,
-  "Acushnet": 2,
   "Westport": 1,
   "Fairhaven": 1,
   "Wareham": 1
  },
  "by_category": {
-  "Arts": 19,
-  "Active": 7,
-  "Nightlife": 23,
-  "Seasonal": 8,
-  "Community": 2,
-  "Learn": 1
+  "Nightlife": 28,
+  "Active": 9,
+  "Learn": 3,
+  "Community": 6,
+  "Arts": 34,
+  "Seasonal": 21
  },
  "by_cadence": {
-  "once": 50,
   "weekly": 5,
+  "once": 91,
   "monthly": 3,
   "irregular": 1,
   "weekends": 1
@@ -88,10 +94,10 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 363,
-  "check_matched": 14,
+  "check_total": 366,
+  "check_matched": 17,
   "check_missed_rows": 349,
-  "check_missed_series": 80,
+  "check_missed_series": 76,
   "check_missed": [
    {
     "title": "Weekend Brunch",
@@ -104,8 +110,8 @@
     "title": "COME JOIN THE CHORUS! Greater New Bedford Choral Society Open Rehearsals Begin September 9th, 2026",
     "venue": "First Unitarian Church in New Bedford - Parish Hall",
     "town": "New Bedford",
-    "first_start": "2026-12-09T18:30:00-05:00",
-    "rows": 13
+    "first_start": "2026-12-16T18:30:00-05:00",
+    "rows": 16
    },
    {
     "title": "Figure Drawing Open Studio",
@@ -132,7 +138,7 @@
     "title": "Kids eat FREE on Wednesdays",
     "venue": "Primo on Water Street",
     "town": "Fall River",
-    "first_start": "2026-12-09T07:00:00-05:00",
+    "first_start": "2026-12-16T07:00:00-05:00",
     "rows": 13
    },
    {
@@ -160,7 +166,14 @@
     "title": "Musical Bingo (weekly)",
     "venue": "The Liberal Club",
     "town": "Fall River",
-    "first_start": "2026-12-09T19:00:00-05:00",
+    "first_start": "2026-12-16T19:00:00-05:00",
+    "rows": 13
+   },
+   {
+    "title": "Open Mic",
+    "venue": "The Vault Performing Arts Center & Pub",
+    "town": "New Bedford",
+    "first_start": "2026-12-15T20:00:00-05:00",
     "rows": 13
    },
    {
@@ -200,16 +213,16 @@
    },
    {
     "title": "Thursday Night Trivia",
-    "venue": "Saint James Irish Pub",
+    "venue": "St James Irish Pub",
     "town": "Fall River",
     "first_start": "2026-12-10T20:00:00-05:00",
     "rows": 13
    },
    {
     "title": "Wing Wednesday!!",
-    "venue": "Saint James Irish Pub",
+    "venue": "St James Irish Pub",
     "town": "Fall River",
-    "first_start": "2026-12-09T18:00:00-05:00",
+    "first_start": "2026-12-16T18:00:00-05:00",
     "rows": 13
    },
    {
@@ -218,13 +231,6 @@
     "town": "Fall River",
     "first_start": "2026-12-10T18:00:00-05:00",
     "rows": 13
-   },
-   {
-    "title": "Open Mic",
-    "venue": "The Vault Performing Arts Center & Pub",
-    "town": "New Bedford",
-    "first_start": "2026-12-15T20:00:00-05:00",
-    "rows": 12
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
@@ -381,13 +387,6 @@
     "rows": 1
    },
    {
-    "title": "Arts Illuminated talk show, sale: Give the gift of art!",
-    "venue": "The Steeple Playhouse",
-    "town": "New Bedford",
-    "first_start": "2026-12-10T18:00:00-05:00",
-    "rows": 1
-   },
-   {
     "title": "Author Book Talk: Steve Mentz",
     "venue": "New Bedford Whaling Museum",
     "town": "New Bedford",
@@ -427,13 +426,6 @@
     "venue": "Fall River Government Center",
     "town": "Fall River",
     "first_start": "2026-12-10T13:00:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "Clothing Mending Workshop",
-    "venue": "Main Library",
-    "town": "New Bedford",
-    "first_start": "2026-12-10T15:00:00-05:00",
     "rows": 1
    },
    {
@@ -483,13 +475,6 @@
     "venue": "Lafayette-Durfee House",
     "town": "Fall River",
     "first_start": "2026-12-12T11:00:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "Holly Jolly Waterfront Trolley",
-    "venue": "",
-    "town": "Fall River",
-    "first_start": "2026-12-09T17:00:00-05:00",
     "rows": 1
    },
    {
@@ -567,13 +552,6 @@
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
     "first_start": "2027-01-09T20:00:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "Scallop Shell Decorating & Holiday Shopping",
-    "venue": "New Bedford Fishing Heritage Center",
-    "town": "New Bedford",
-    "first_start": "2026-12-10T17:00:00-05:00",
     "rows": 1
    },
    {
@@ -659,9 +637,9 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 99,
-  "primary_only_series": 41,
-  "coverage_ratio": 0.039
+  "primary_only_count": 138,
+  "primary_only_series": 78,
+  "coverage_ratio": 0.046
  },
  "tide_error": null
 }
