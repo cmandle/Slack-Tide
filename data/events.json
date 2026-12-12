@@ -1,40 +1,8 @@
 {
- "generated_at": "2026-12-12T17:15:33.058955+00:00",
- "series_count": 72,
- "occurrence_count": 132,
+ "generated_at": "2026-12-12T23:06:56.883330+00:00",
+ "series_count": 71,
+ "occurrence_count": 131,
  "series": [
-  {
-   "id": "4a560277b787",
-   "title": "Nouveau Dinner",
-   "venue": "Sakonnet Vineyard",
-   "town": "Little Compton",
-   "category": "Nightlife",
-   "source_id": "sakonnet-vineyard",
-   "url": "https://www.sakonnetwine.com/events/nouveau-dinner",
-   "cost": "",
-   "first_start": "2026-12-11T18:00:00-05:00",
-   "last_start": "2026-12-11T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-11T18:00:00-05:00",
-     "end": "2026-12-11T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Join us for an intimate evening at Sakonnet Vineyard featuring a thoughtfully crafted five-course dinner paired with our newest wine releases, including our 2026 Nouveau. Discover the stories behind each wine, enjoy exceptional seasonal cuisine, and celebrate the latest harvest with us. Reservations",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
   {
    "id": "e5f990d8ab0e",
    "title": "Ian Stackpole",
