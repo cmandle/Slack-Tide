@@ -1,104 +1,97 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 150,
-   "seconds": 4.74
+   "rows": 146,
+   "seconds": 3.36
   },
   "viva-fall-river": {
-   "rows": 212,
-   "seconds": 12.86
-  },
-  "dnrt": {
-   "rows": 13,
-   "seconds": 4.62
+   "rows": 208,
+   "seconds": 13.33
   },
   "zeiterion": {
-   "rows": 27,
-   "seconds": 0.37
+   "rows": 26,
+   "seconds": 0.48
   },
   "buzzards-bay-coalition": {
    "rows": 6,
-   "seconds": 5.91
-  },
-  "aha-next-aha": {
-   "rows": 0,
-   "seconds": 0.4
+   "seconds": 3.99
   },
   "cisco-live-music": {
    "rows": 8,
-   "seconds": 0.2
+   "seconds": 0.12
   },
   "south-coast-places-for-people": {
    "rows": 2,
-   "seconds": 0.67
+   "seconds": 0.51
   },
   "south-coast-girls-walk": {
    "rows": 2,
-   "seconds": 0.9
+   "seconds": 0.87
   },
   "hatch-street-studios": {
    "rows": 1,
-   "seconds": 0.75
+   "seconds": 0.68
   },
   "sakonnet-vineyard": {
    "rows": 13,
-   "seconds": 0.97
+   "seconds": 0.84
   },
   "standing-new-bedford": {
-   "rows": 63,
+   "rows": 61,
    "seconds": 0.0
   }
  },
- "errors": {},
- "primary_rows": 135,
+ "errors": {
+  "dnrt": "JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 11 (char 12)",
+  "aha-next-aha": "ValueError: no listings found at https://ahanewbedford.org/next-aha/; the selectors are probably stale"
+ },
+ "primary_rows": 119,
  "dropped": {},
- "series": 73,
+ "series": 59,
  "approval": {
-  "approved": 48,
-  "pending": 25
+  "approved": 59
  },
  "by_town": {
-  "New Bedford": 40,
   "Little Compton": 12,
+  "New Bedford": 39,
   "": 2,
   "Mattapoisett": 1,
-  "Dartmouth": 12,
   "Acushnet": 2,
   "Westport": 1,
   "Fairhaven": 1,
-  "Wareham": 1,
-  "Fall River": 1
+  "Wareham": 1
  },
  "by_category": {
+  "Nightlife": 23,
+  "Seasonal": 7,
+  "Active": 6,
   "Arts": 20,
-  "Nightlife": 24,
-  "Seasonal": 10,
-  "Active": 14,
-  "Community": 3,
-  "Learn": 2
+  "Community": 2,
+  "Learn": 1
  },
  "by_cadence": {
-  "monthly": 4,
-  "weekly": 5,
-  "once": 62,
+  "once": 48,
   "irregular": 1,
+  "weekly": 5,
+  "monthly": 4,
   "weekends": 1
  },
  "weekend_gate": {
   "saturday": "2026-12-12",
-  "series": 5,
+  "series": 8,
   "towns": {
    "Little Compton": 1,
-   "New Bedford": 3,
+   "New Bedford": 5,
+   "": 1,
    "Mattapoisett": 1
   },
   "passes": false
  },
  "reconcile": {
-  "check_total": 362,
-  "check_matched": 12,
-  "check_missed_rows": 350,
-  "check_missed_series": 76,
+  "check_total": 354,
+  "check_matched": 11,
+  "check_missed_rows": 343,
+  "check_missed_series": 73,
   "check_missed": [
    {
     "title": "Weekend Brunch",
@@ -113,20 +106,6 @@
     "town": "New Bedford",
     "first_start": "2026-12-16T18:30:00-05:00",
     "rows": 16
-   },
-   {
-    "title": "Figure Drawing Open Studio",
-    "venue": "New Bedford Art Museum",
-    "town": "New Bedford",
-    "first_start": "2026-12-11T17:30:00-05:00",
-    "rows": 13
-   },
-   {
-    "title": "Friday Night Volleyball (weekly)",
-    "venue": "Greater Fall River Re-CREATION",
-    "town": "Fall River",
-    "first_start": "2026-12-11T17:00:00-05:00",
-    "rows": 13
    },
    {
     "title": "KidZone",
@@ -185,20 +164,6 @@
     "rows": 13
    },
    {
-    "title": "Primo After Dark - Weekly DJ Sets",
-    "venue": "Primo on Water Street",
-    "town": "Fall River",
-    "first_start": "2026-12-11T20:00:00-05:00",
-    "rows": 13
-   },
-   {
-    "title": "Sketchbook Club",
-    "venue": "New Bedford Art Museum",
-    "town": "New Bedford",
-    "first_start": "2026-12-11T18:00:00-05:00",
-    "rows": 13
-   },
-   {
     "title": "Tai Chi at Buttonwood Park",
     "venue": "Buttonwood Park 425 Hawthorn Street New Bedford, MA",
     "town": "New Bedford",
@@ -232,6 +197,34 @@
     "town": "Fall River",
     "first_start": "2026-12-17T18:00:00-05:00",
     "rows": 13
+   },
+   {
+    "title": "Figure Drawing Open Studio",
+    "venue": "New Bedford Art Museum",
+    "town": "New Bedford",
+    "first_start": "2026-12-18T17:30:00-05:00",
+    "rows": 12
+   },
+   {
+    "title": "Friday Night Volleyball (weekly)",
+    "venue": "Greater Fall River Re-CREATION",
+    "town": "Fall River",
+    "first_start": "2026-12-18T17:00:00-05:00",
+    "rows": 12
+   },
+   {
+    "title": "Primo After Dark - Weekly DJ Sets",
+    "venue": "Primo on Water Street",
+    "town": "Fall River",
+    "first_start": "2026-12-18T20:00:00-05:00",
+    "rows": 12
+   },
+   {
+    "title": "Sketchbook Club",
+    "venue": "New Bedford Art Museum",
+    "town": "New Bedford",
+    "first_start": "2026-12-18T18:00:00-05:00",
+    "rows": 12
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
@@ -388,13 +381,6 @@
     "rows": 1
    },
    {
-    "title": "Art Brut Gala",
-    "venue": "New Bedford Art Museum",
-    "town": "New Bedford",
-    "first_start": "2026-12-11T18:00:00-05:00",
-    "rows": 1
-   },
-   {
     "title": "Atlanta Rhythm Section",
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
@@ -441,13 +427,6 @@
     "venue": "Burlington",
     "town": "Fall River",
     "first_start": "2026-12-12T09:00:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "Dinner with Santa",
-    "venue": "Greater Fall River Re-CREATION",
-    "town": "Fall River",
-    "first_start": "2026-12-11T17:00:00-05:00",
     "rows": 1
    },
    {
@@ -584,13 +563,6 @@
     "rows": 1
    },
    {
-    "title": "The Empty Pockets - Holiday Tour",
-    "venue": "Narrows Center for the Arts",
-    "town": "Fall River",
-    "first_start": "2026-12-11T20:00:00-05:00",
-    "rows": 1
-   },
-   {
     "title": "Tumbao Real",
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
@@ -638,9 +610,9 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 104,
-  "primary_only_series": 43,
-  "coverage_ratio": 0.033
+  "primary_only_count": 100,
+  "primary_only_series": 41,
+  "coverage_ratio": 0.031
  },
  "tide_error": null
 }
