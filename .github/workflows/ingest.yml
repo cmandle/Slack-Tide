@@ -25,7 +25,14 @@ jobs:
   ingest:
     runs-on: ubuntu-latest
     steps:
+      # Check out the tip of the branch, not the commit the run was started on, which is what
+      # the action does when no ref is named. A run that waited in the queue above for another
+      # would otherwise build on the tree from before that run's commit, and its own commit of
+      # data/ and site/ could not be rebased onto it. A save from the admin page starts two runs
+      # at once (the push of approvals.yaml and the page's own dispatch), so this is the usual case.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
 
       - uses: actions/setup-python@v5
         with:
