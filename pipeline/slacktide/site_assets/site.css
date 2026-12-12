@@ -1,11 +1,10 @@
 /* Slack Tide, Events section. Component layer over design/tokens.css (the --st-* variables),
    built to design/DESIGN.md, Revision B. One responsive template: the phone artboard below
-   700 px, the desktop artboard above it. Only the frame and the tab tops are rounded. */
+   700 px, the desktop artboard above it. Only the frame is rounded. */
 
 :root {
   /* Phone values of the tokens that switch at the breakpoint. */
   --radius-frame: var(--st-radius-frame-phone);
-  --radius-tab: var(--st-radius-tab-phone);
   --margin-inset: var(--st-margin-inset-phone);
   --margin-line: var(--st-margin-line);
   --content-pad: var(--st-content-pad-phone);
@@ -66,8 +65,8 @@ svg { display: block; }
 .frame::after { right: calc(var(--margin-inset) - var(--st-border-frame)); }
 
 /* Header (one line at every width since 29 November 2026): the yellow logo block registered on
-   the left margin line, the tabs to its right, and one 2 px blue rule under both. The tabs stand
-   on that rule, right justified to the content's edge. */
+   the left margin line, the navigation to its right, right justified to the content's edge, and
+   one 2 px blue rule under both. */
 .head {
   display: flex; flex-direction: row; align-items: stretch; position: relative;
   padding-left: calc(var(--margin-inset) - var(--st-border-frame));
@@ -106,15 +105,27 @@ svg { display: block; }
 .wordmark:hover .logo-de, .wordmark:focus-visible .logo-de { opacity: 0; }
 .wordmark:hover .logo-me, .wordmark:focus-visible .logo-me { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .logo-water, .logo-bar { transition: none; } }
+/* The navigation (12 December 2026; folder tabs until then, and the class names still say so).
+   Four lower-case mono words, right justified, centred on the header's height. The current page
+   stands between a pair of square brackets in ink; a second pair in coral leaves from under it
+   to follow the pointer or the keyboard focus, and goes back under when they leave. Ink is where
+   you are, coral is where you are pointing. The ink pair is drawn on the current link by CSS
+   alone, so it needs no script. site.js moves the coral pair: it sets --nav-x and --nav-w on the
+   row (the link's offset and width), .is-away while the pair is out, .is-set to place it without
+   travel, and .is-live once it has taken over. Chosen from design/explorations/nav/, option 11a
+   with 1.5 px brackets. */
 .tabs {
+  --bracket: var(--st-border-tab);
+  --bracket-arm: 8px;
+  --bracket-h: 32px;
   display: flex;
   flex: 1 1 auto;
   min-width: 0;
-  align-items: flex-end;
-  gap: 3px;
-  /* Right justified (29 November 2026): the first tab's auto margin pushes the row to the right
-     edge and gives way when the tabs do not fit, so a narrow phone can still scroll to all of them. */
-  padding: 0 var(--content-pad) 0 8px;
+  align-items: center;
+  gap: 0;
+  /* Right justified: the first link's auto margin pushes the row to the right edge and gives way
+     when the words do not fit, so a narrow phone can still scroll to all of them. */
+  padding: 0 calc(var(--margin-inset) + 8px) 0 4px;
   position: relative;
   z-index: 1;
   overflow-x: auto;
@@ -124,42 +135,69 @@ svg { display: block; }
 .tab:first-child { margin-left: auto; }
 .tab {
   flex: 0 0 auto;
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 32px;
-  padding: 0 7px;
-  border: var(--st-border-tab) solid var(--st-rule);
-  border-radius: var(--radius-tab);
-  background: var(--st-tab-idle);
+  height: var(--bracket-h);
+  padding: 0 8px;
   color: var(--st-ink);
-  font: 700 12px/1.1 var(--st-font-sans);
-  text-align: center;
+  font: var(--st-tab-phone);
+  text-transform: lowercase;
   white-space: nowrap;
 }
-.tab[aria-current="page"] {
-  height: 36px;
-  padding: 0 9px;
-  border-bottom: 0;
-  background: var(--st-green);
-  font: var(--st-tab-phone);
-}
+.tab[aria-current="page"] { font-weight: 500; }
 .tab:hover { color: var(--st-ink); }
-/* Phone: four tabs beside the logo is a tight fit, so they are set small and close; the smallest
-   phones also take a smaller logo. If they still do not fit, the row scrolls. */
-@media (max-width: 699px) {
-  .tabs { gap: 2px; padding: 0 calc(var(--margin-inset) + 2px) 0 4px; }
-  .tab { padding: 0 5px; font-size: 11px; }
-  .tab[aria-current="page"] { padding: 0 8px; font-size: 12px; }
+/* One element draws a pair: two stems and four arms, all gradients, so the travelling pair can
+   change width on its way from one word to the next. --c is the pair's colour. */
+.tab[aria-current="page"]::before,
+.tabs:not(.is-live) .tab:hover::before,
+.tabs::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  background:
+    linear-gradient(var(--c), var(--c)) left top / var(--bracket-arm) var(--bracket) no-repeat,
+    linear-gradient(var(--c), var(--c)) left bottom / var(--bracket-arm) var(--bracket) no-repeat,
+    linear-gradient(var(--c), var(--c)) right top / var(--bracket-arm) var(--bracket) no-repeat,
+    linear-gradient(var(--c), var(--c)) right bottom / var(--bracket-arm) var(--bracket) no-repeat,
+    linear-gradient(var(--c), var(--c)) left top / var(--bracket) 100% no-repeat,
+    linear-gradient(var(--c), var(--c)) right top / var(--bracket) 100% no-repeat;
 }
+.tab[aria-current="page"]::before { --c: var(--st-ink); inset: 0; }
+/* Without the script the coral pair cannot travel; it stands on the word under the pointer. */
+.tabs:not(.is-live) .tab:not([aria-current="page"]):hover::before { --c: var(--st-coral); inset: 0; }
+.tabs::after {
+  --c: var(--st-coral);
+  left: 0;
+  top: 50%;
+  width: var(--nav-w, 0px);
+  height: var(--bracket-h);
+  margin-top: calc(var(--bracket-h) / -2);
+  transform: translateX(var(--nav-x, 0px));
+  opacity: 0;
+  /* It fades only once it is home again, under the ink pair. */
+  transition: transform .38s cubic-bezier(.3, 1.25, .5, 1), width .38s cubic-bezier(.3, 1.25, .5, 1), opacity .2s .3s;
+}
+.tabs.is-away::after { opacity: 1; transition-delay: 0s; }
+.tabs.is-set::after { transition: none; }
+/* The coral pair marks keyboard focus too. An ink underline goes with it, because coral on paper
+   is too faint to be the only sign. */
+.tabs.is-live .tab:focus-visible { outline: none; text-decoration: underline; text-decoration-thickness: var(--bracket); text-underline-offset: 5px; }
+@media (prefers-reduced-motion: reduce) {
+  /* No travel: the pair appears on the word, and fades where it stands before going home unseen. */
+  .tabs::after { transition: opacity .2s, transform 0s .2s, width 0s .2s; }
+  .tabs.is-away::after { transition: opacity .2s; }
+}
+/* Phone: four words beside the logo, the last one reading "add". The smallest phones take a
+   smaller logo and closer words; if they still do not fit, the row scrolls. */
 @media (max-width: 374px) {
   .wordmark { padding: 6px 10px; }
   .logo { height: 40px; }
+  .tab { padding: 0 6px; }
 }
-/* Just past the phone the desktop tabs are a little narrower so the widest one still fits. */
-@media (min-width: 700px) and (max-width: 819px) {
-  .tabs .tab { padding: 0 12px; }
-  .tabs .tab[aria-current="page"] { padding: 0 16px; }
+@media (max-width: 339px) {
+  .tab { padding: 0 5px; font-size: 10px; }
 }
 
 /* Content */
@@ -253,7 +291,7 @@ svg { display: block; }
   white-space: nowrap;
 }
 .btn:hover { color: var(--st-coral); }
-/* List, Calendar and Map: view buttons, not links. Bricolage bold like the tabs, a hard ink offset that
+/* List, Calendar and Map: view buttons, not links. Bricolage bold, a hard ink offset that
    presses in on click, and the tiles' yellow on hover and focus. */
 .links .btn {
   font: 700 13px/1 var(--st-font-sans);
@@ -385,7 +423,6 @@ svg { display: block; }
 @media (min-width: 700px) {
   :root {
     --radius-frame: var(--st-radius-frame-desktop);
-    --radius-tab: var(--st-radius-tab-desktop);
     --margin-inset: var(--st-margin-inset-desktop);
     --margin-line: 2px;
     --content-pad: var(--st-content-pad-desktop);
@@ -397,9 +434,8 @@ svg { display: block; }
   .head { height: var(--st-header-height-desktop); }
   .wordmark { padding: 8px 22px; font: var(--st-wordmark-desktop); letter-spacing: var(--st-letterspacing-display); }
   .logo { height: 63px; }
-  .tabs { gap: 6px; padding-left: 16px; }
-  .tab { height: 40px; padding: 0 18px; font: 700 14px/1 var(--st-font-sans); }
-  .tab[aria-current="page"] { height: 46px; padding: 0 24px; font: var(--st-tab-desktop); }
+  .tabs { gap: 10px; padding: 0 var(--content-pad) 0 16px; }
+  .tab { padding: 0 14px; font: var(--st-tab-desktop); }
   .content { padding-top: 28px; padding-bottom: 28px; }
   /* The artboard's cluster: three splats spread over about 136 x 56, starting just past the headline. */
   .hero-title { gap: 24px; }
@@ -507,7 +543,7 @@ svg { display: block; }
 .about-prose p { font: 400 15px/1.5 var(--st-font-sans); }
 .about-prose a { text-decoration: underline; }
 /* The note about the logo: beside the logo in the header from 1040 px, where there is room
-   between it and the tabs; below that, the first line of the page, directly under the logo,
+   between it and the navigation; below that, the first line of the page, directly under the logo,
    in small type. */
 .head-note { display: none; }
 .about-tide-note { font: 400 10px/15px var(--st-font-mono); max-width: 46ch; margin-top: -6px; }

@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Slack Tide: navigation options</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@800&text=sackidem&display=swap">
+<link rel="stylesheet" href="../../tokens.css">
+<style>
+/* Navigation options, 12 December 2026. Nothing here is read by the site build.
+   Every option is the same header (logo block, four destinations) on the same paper frame;
+   only the .nN rules differ. Click an item to make it the current page. */
+:root { --inset: 48px; --pad: 64px; --ease: cubic-bezier(.3, 1.25, .5, 1); }
+body.phone { --inset: 20px; --pad: 26px; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--st-canvas); color: var(--st-ink); font: 500 14px/1.45 var(--st-font-sans); -webkit-font-smoothing: antialiased; }
+.page { max-width: 1232px; margin: 0 auto; padding: 28px 16px 96px; }
+.intro h1 { font: 800 34px/1.05 var(--st-font-sans); letter-spacing: -.03em; margin: 0 0 10px; }
+.intro p { max-width: 68ch; margin: 0 0 8px; }
+.mono { font: 500 11px/1.4 var(--st-font-mono); letter-spacing: .1em; text-transform: uppercase; }
+.bar { position: sticky; top: 0; z-index: 30; display: flex; gap: 12px; align-items: center; padding: 10px 0; background: var(--st-canvas); border-bottom: 1px solid var(--st-ink); margin-top: 16px; }
+.bar button { font: 400 12px/1 var(--st-font-mono); color: var(--st-ink); background: var(--st-paper); border: 1px solid var(--st-ink); padding: 9px 12px; cursor: pointer; margin-left: -13px; }
+.bar button:first-of-type { margin-left: 0; }
+.bar button[aria-pressed="true"] { background: var(--st-yellow); }
+.bar .jump { margin-left: auto; display: flex; flex-wrap: wrap; gap: 2px; }
+.bar .jump a { font: 400 11px/1 var(--st-font-mono); color: var(--st-ink); text-decoration: none; padding: 6px 5px; }
+.bar .jump a:hover { background: var(--st-yellow); }
+.opt { margin-top: 44px; scroll-margin-top: 64px; }
+.opt-meta { display: grid; grid-template-columns: auto 1fr; gap: 2px 14px; margin: 0 0 12px; max-width: 900px; }
+.opt-meta .num { grid-row: span 2; font: 800 34px/1 var(--st-font-sans); letter-spacing: -.03em; background: var(--st-yellow); padding: 6px 10px; align-self: start; }
+.opt-meta h2 { font: 800 20px/1.2 var(--st-font-sans); letter-spacing: -.02em; margin: 0; }
+.opt-meta p { margin: 0; max-width: 78ch; }
+.opt-meta p a { color: var(--st-ink); }
+
+/* The frame, as on the site */
+.frame { position: relative; max-width: 1200px; margin: 0 auto; border: 2px solid var(--st-ink); border-bottom: 0; border-radius: 24px 24px 0 0; overflow: hidden;
+  background-color: var(--st-paper);
+  background-image: linear-gradient(var(--st-grid) 1px, transparent 1px), linear-gradient(90deg, var(--st-grid) 1px, transparent 1px);
+  background-size: 28px 28px; }
+body.phone .frame { max-width: 390px; border-radius: 20px 20px 0 0; }
+.frame::before, .frame::after { content: ""; position: absolute; top: 0; bottom: 0; width: 2px; background: var(--st-margin); z-index: 5; pointer-events: none; }
+.frame::before { left: calc(var(--inset) - 2px); }
+.frame::after { right: calc(var(--inset) - 2px); }
+.head { display: flex; align-items: stretch; position: relative; padding-left: calc(var(--inset) - 2px); border-bottom: 2px solid var(--st-rule); }
+.wordmark { display: flex; align-items: center; flex: 0 0 auto; padding: 6px 14px; background: var(--st-yellow); }
+.logo { display: block; height: 64px; width: auto; aspect-ratio: 270 / 169; }
+body.phone .logo { height: 46px; }
+.logo-text, .logo-staff { fill: var(--st-ink); }
+.logo-water { fill: var(--st-blue); }
+.logo-bar { fill: var(--st-coral); }
+.logo-marks { stroke: var(--st-yellow); stroke-width: 2.1; }
+.stub { padding: 20px var(--pad) 0; height: 196px; overflow: hidden; -webkit-mask-image: linear-gradient(#000 55%, transparent); mask-image: linear-gradient(#000 55%, transparent); }
+.stub .mono { line-height: 28px; }
+.stub h3 { font: 800 46px/48px var(--st-font-sans); letter-spacing: -.03em; margin: 0 0 16px; }
+body.phone .stub h3 { font-size: 28px; line-height: 28px; }
+.tiles { display: flex; gap: 8px; }
+.tiles span { flex: 1 1 0; height: 66px; border: 1px solid var(--st-ink); background: var(--st-paper); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; font: 400 9px/1 var(--st-font-mono); letter-spacing: .04em; text-transform: uppercase; }
+.tiles b { width: 18px; height: 18px; border: 1.5px solid var(--st-ink); }
+.tiles span:first-child { background: var(--st-yellow); }
+body.phone .tiles span:nth-child(n+5) { display: none; }
+
+/* Shared nav scaffolding */
+.nav { flex: 1 1 auto; min-width: 0; display: flex; justify-content: flex-end; align-items: center; padding: 0 var(--pad) 0 8px; position: relative; }
+.nav a { position: relative; isolation: isolate; flex: 0 0 auto; display: flex; align-items: center; justify-content: center; color: var(--st-ink); text-decoration: none; white-space: nowrap; cursor: pointer; font: 700 15px/1 var(--st-font-sans); }
+.nav a:focus-visible { outline: 2px solid var(--st-ink); outline-offset: 2px; }
+body.phone .nav a { font-size: 12px; }
+.nav svg { display: block; flex: 0 0 auto; }
+.s { display: none; }
+body.phone .l { display: none; }
+body.phone .s { display: inline; }
+
+/* 0. Today's tabs, for comparison */
+.n0 { align-items: flex-end; gap: 6px; }
+.n0 a { height: 40px; padding: 0 18px; border: 1.5px solid var(--st-rule); border-radius: 12px 12px 0 0; background: var(--st-paper); font-size: 14px; }
+.n0 a[aria-current] { height: 46px; padding: 0 24px; border-bottom: 0; background: var(--st-green); font-size: 15px; }
+body.phone .n0 { gap: 2px; }
+body.phone .n0 a { height: 32px; padding: 0 5px; font-size: 11px; border-radius: 10px 10px 0 0; }
+body.phone .n0 a[aria-current] { height: 36px; padding: 0 8px; font-size: 12px; }
+
+/* 1. Index cards: the tabs, squared */
+.n1 { align-items: flex-end; }
+.n1 a { height: 38px; padding: 0 18px; border: 1px solid var(--st-ink); border-bottom: 0; background: var(--st-paper); margin-left: -1px; transition: height .2s var(--ease), background .2s; }
+.n1 a:hover, .n1 a[aria-current] { height: 48px; }
+.n1 a[aria-current] { background: var(--st-yellow); }
+body.phone .n1 a { height: 30px; padding: 0 8px; }
+body.phone .n1 a:hover, body.phone .n1 a[aria-current] { height: 38px; }
+
+/* 2. Yellow slider */
+.n2 { align-items: stretch; }
+.n2::before { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: var(--w, 0); transform: translateX(var(--x, 0)); background: var(--st-yellow); transition: transform .42s var(--ease), width .42s var(--ease); }
+.n2 a { padding: 0 22px; font-size: 16px; }
+body.phone .n2 a { padding: 0 9px; font-size: 12px; }
+
+/* 3. Expanding tiles */
+.n3 { gap: 6px; }
+.n3 a { height: 44px; padding: 0 9px; border: 1px solid var(--st-ink); background: var(--st-paper); transition: background .25s; }
+.n3 svg { width: 24px; height: 24px; }
+.n3 .lab { display: block; max-width: 0; margin-left: 0; overflow: hidden; opacity: 0; transition: max-width .45s cubic-bezier(.3, 1, .4, 1), margin .45s cubic-bezier(.3, 1, .4, 1), opacity .3s; }
+.n3 a[aria-current], .n3 a:hover, .n3 a:focus-visible { background: var(--st-yellow); }
+.n3 a[aria-current] .lab, .n3 a:hover .lab, .n3 a:focus-visible .lab { max-width: 130px; margin-left: 8px; opacity: 1; }
+.n3:hover a[aria-current]:not(:hover) .lab { max-width: 0; margin-left: 0; opacity: 0; }
+body.phone .n3 { gap: 4px; }
+body.phone .n3 a { height: 40px; padding: 0 7px; }
+
+/* 4. Tiles, like the category row */
+.n4 a { flex-direction: column; gap: 5px; height: 62px; min-width: 70px; padding: 0 10px; border: 1px solid var(--st-ink); background: var(--st-paper); margin-left: -1px; font: 400 9px/1 var(--st-font-mono); letter-spacing: .04em; text-transform: uppercase; transition: background .15s; }
+.n4 svg { width: 26px; height: 26px; transition: transform .3s cubic-bezier(.3, 1.8, .5, 1); }
+.n4 a:hover svg { transform: translateY(-3px); }
+.n4 a:hover, .n4 a[aria-current] { background: var(--st-yellow); }
+body.phone .n4 a { height: 46px; min-width: 50px; padding: 0 4px; font-size: 8px; gap: 4px; }
+body.phone .n4 svg { width: 20px; height: 20px; }
+
+/* 5. Highlighter and numbers */
+.n5 { gap: 26px; }
+.n5 a { font-size: 17px; padding: 5px 5px; background: linear-gradient(var(--st-yellow), var(--st-yellow)) no-repeat 0 82% / 0% 58%; transition: background-size .38s cubic-bezier(.4, 0, .2, 1); }
+.n5 a:hover, .n5 a[aria-current] { background-size: 100% 58%; }
+.n5 .no { font: 400 10px/1 var(--st-font-mono); letter-spacing: .04em; margin-right: 6px; align-self: flex-start; }
+body.phone .n5 { gap: 7px; }
+body.phone .n5 a { font-size: 12px; padding: 4px 3px; }
+body.phone .n5 .no { display: none; }
+
+/* 6. Tide marks */
+.n6 { align-items: stretch; }
+.n6 a { padding: 0 20px 0 24px; overflow: hidden; border-left: 2px solid var(--st-ink);
+  background: repeating-linear-gradient(to bottom, var(--st-ink) 0 1.5px, transparent 1.5px 9px) left top / 7px 100% no-repeat; }
+.n6 a::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 0; background: var(--st-blue); z-index: -1; transition: height .6s cubic-bezier(.4, 0, .2, 1); }
+.n6 a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 5px; background: var(--st-coral); transition: bottom .6s cubic-bezier(.4, 0, .2, 1); }
+.n6 a:hover::before { height: 26%; }
+.n6 a[aria-current]::before { height: 26%; }
+.n6 a[aria-current]::after { bottom: 26%; }
+.n6 a[aria-current]:hover::before { height: 58%; }
+.n6 a[aria-current]:hover::after { bottom: 58%; }
+body.phone .n6 a { padding: 0 7px 0 12px; }
+body.phone .n6 a { background-size: 5px 100%; }
+
+/* 7. Segmented box */
+.n7 { flex: 0 0 auto; margin: auto var(--pad) auto auto; padding: 0; border: 1px solid var(--st-ink); background: var(--st-paper); }
+.n7::before { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: var(--w, 0); transform: translateX(var(--x, 0)); background: var(--st-yellow); transition: transform .32s cubic-bezier(.4, 0, .2, 1), width .32s cubic-bezier(.4, 0, .2, 1); }
+.n7 a { height: 40px; padding: 0 18px; font: 500 12px/1 var(--st-font-mono); letter-spacing: .04em; text-transform: uppercase; }
+.n7 a + a { border-left: 1px solid var(--st-ink); }
+body.phone .n7 a { height: 36px; padding: 0 8px; font-size: 10px; }
+
+/* 8. Rolling labels */
+.n8 { gap: 8px; }
+.n8 a { height: 38px; padding: 0 16px; border: 1px solid var(--st-ink); background: var(--st-paper); overflow: hidden; font: 500 12px/1 var(--st-font-mono); letter-spacing: .04em; text-transform: uppercase; transition: color .2s; }
+.n8 a::before { content: ""; position: absolute; inset: 0; background: var(--st-yellow); transform: translateY(101%); transition: transform .36s cubic-bezier(.3, 1, .4, 1); z-index: -1; }
+.n8 a:hover::before, .n8 a:focus-visible::before { transform: none; }
+.n8 .roll { display: block; height: 14px; overflow: hidden; }
+.n8 .roll span { display: block; height: 14px; line-height: 14px; transition: transform .36s cubic-bezier(.3, 1, .4, 1); }
+.n8 a:hover .roll > span, .n8 a:focus-visible .roll > span { transform: translateY(-100%); }
+.n8 a[aria-current] { background: var(--st-ink); color: var(--st-paper); }
+.n8 a[aria-current]:hover { color: var(--st-ink); }
+body.phone .n8 { gap: 4px; }
+body.phone .n8 a { height: 34px; padding: 0 7px; font-size: 10px; }
+.n8 .roll .l, .n8 .roll .s { height: auto; transform: none !important; }
+.n8 .roll .s { display: none; }
+body.phone .n8 .roll .l { display: none; }
+body.phone .n8 .roll .s { display: inline; }
+
+/* 9. Coloured-in squares */
+.n9 { align-items: flex-start; padding-top: 28px; padding-left: 0; }
+.n9 a { height: 28px; isolation: auto; font-size: 14px; }
+.n9 a > .t { position: relative; z-index: 1; }
+.n9 .cells { position: absolute; inset: 0; display: flex; mix-blend-mode: multiply; }
+.n9 .cells i { flex: 0 0 28px; background: var(--st-yellow); opacity: 0; transform: scale(.3); transition: opacity .12s, transform .28s cubic-bezier(.3, 1.8, .5, 1); transition-delay: calc(var(--i) * 45ms); }
+.n9 a:hover .cells i, .n9 a:focus-visible .cells i, .n9 a[aria-current] .cells i { opacity: 1; transform: none; }
+.n9 a[aria-current] { box-shadow: inset 0 0 0 1.5px var(--st-ink); }
+body.phone .n9 { padding-top: 14px; }
+body.phone .n9 a { font-size: 12px; }
+
+/* 10. Yellow reach */
+.n10 { justify-content: flex-start; align-items: stretch; padding-left: 0; }
+.n10::before { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: calc(var(--x, 0px) + var(--w, 0px)); background: var(--st-yellow); border-right: 4px solid var(--st-coral); transition: width .5s var(--ease); }
+.n10 a { padding: 0 20px; font-size: 16px; }
+body.phone .n10 a { padding: 0 8px; font-size: 12px; }
+
+/* 11. Brackets */
+.n11 { gap: 10px; }
+.n11 a { font: 400 13px/1 var(--st-font-mono); padding: 9px 14px; text-transform: lowercase; }
+.n11 a[aria-current] { font-weight: 500; }
+.n11::before, .n11::after { content: ""; position: absolute; top: 50%; left: 0; width: 8px; height: 32px; margin-top: -16px; border: 2px solid var(--st-ink); transition: transform .38s var(--ease); }
+.n11::before { border-right: 0; transform: translateX(var(--x, 0)); }
+.n11::after { border-left: 0; transform: translateX(calc(var(--x, 0px) + var(--w, 0px) - 8px)); }
+body.phone .n11 { gap: 0; }
+body.phone .n11 a { font-size: 11px; padding: 9px 8px; }
+
+/* 12. Margin tabs */
+.n12 { position: absolute; right: 0; top: 100%; margin-top: 30px; flex-direction: column; align-items: flex-end; justify-content: flex-start; gap: 6px; padding: 0; z-index: 6; }
+.n12 a { writing-mode: vertical-rl; width: calc(var(--inset) - 6px); padding: 14px 0; border: 1px solid var(--st-ink); border-right: 0; background: var(--st-paper); font-size: 14px; transition: width .28s var(--ease), background .2s; }
+.n12 a:hover, .n12 a[aria-current] { width: calc(var(--inset) + 10px); }
+.n12 a[aria-current] { background: var(--st-yellow); }
+.o12 .stub { height: 440px; }
+body.phone .n12 { position: relative; top: auto; right: auto; margin: auto var(--pad) auto auto; flex: 0 0 auto; flex-direction: row; align-items: center; gap: 0; z-index: auto; }
+body.phone .n12 a, body.phone .n12 a:hover, body.phone .n12 a[aria-current] { writing-mode: horizontal-tb; width: auto; height: 34px; padding: 0 7px; border-right: 1px solid var(--st-ink); margin-left: -1px; font-size: 11px; }
+body.phone .o12 .stub { height: 196px; }
+
+/* 13. Wave underline, and Add as a button */
+.n13 { gap: 26px; }
+.n13 a { font-size: 16px; padding: 10px 1px 15px; }
+.n13 a:not(.cta)::after { content: ""; position: absolute; left: 0; right: 0; bottom: 3px; height: 8px; opacity: 0; transition: opacity .2s;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='8' viewBox='0 0 24 8'%3E%3Cpath d='M0 4c3 0 3-3 6-3s3 3 6 3 3 3 6 3 3-3 6-3' fill='none' stroke='%2386B2CB' stroke-width='2.4'/%3E%3C/svg%3E") repeat-x 0 0 / 24px 8px; }
+.n13 a[aria-current]::after, .n13 a:hover::after { opacity: 1; }
+.n13 a:hover::after { animation: flow .7s linear infinite; }
+@keyframes flow { to { background-position-x: -24px; } }
+.n13 a.cta { height: 40px; padding: 0 16px; border: 1px solid var(--st-ink); background: var(--st-yellow); font-size: 15px; transition: background .2s, color .2s; }
+.n13 a.cta:hover { background: var(--st-coral); }
+.n13 a.cta[aria-current] { background: var(--st-ink); color: var(--st-paper); }
+body.phone .n13 { gap: 9px; }
+body.phone .n13 a { font-size: 12px; padding: 8px 1px 13px; }
+body.phone .n13 a.cta { height: 34px; padding: 0 8px; font-size: 12px; }
+
+@media (prefers-reduced-motion: reduce) { * { transition-duration: .01s !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="intro">
+    <p class="mono">Design exploration, 12 December 2026</p>
+    <h1>Navigation options</h1>
+    <p>The folder tabs are the one rounded, blue-outlined, green-filled thing on a page of square ink outlines and yellow blocks. Here are thirteen other ways to carry the four destinations, each built from parts the site already has. Option 0 is the header as it is today.</p>
+    <p>Everything is live: hover, use the Tab key, and click an item to make it the current page. Switch to the phone width to see how each one fits beside the logo at 390 px.</p>
+  </div>
+  <div class="bar">
+    <span class="mono">Width</span>
+    <button type="button" id="w-desktop" aria-pressed="true">Desktop</button>
+    <button type="button" id="w-phone" aria-pressed="false">Phone</button>
+    <nav class="jump" id="jump" aria-label="Options"></nav>
+  </div>
+  <div id="opts"></div>
+</div>
+
+<script>
+const LOGO = '<svg class="logo" viewBox="-63 -78 270 169" role="img" aria-label="Slack Tide"><g font-family="Inter, Arial, sans-serif" font-weight="800" font-size="100" letter-spacing="-2" class="logo-text"><text x="-2.5" y="0" text-anchor="end">s</text><text x="16" y="0">ack</text><text x="26.5" y="88.6">i</text><text x="52.82" y="88.6">de</text></g><rect class="logo-staff" x="0" y="-75.6" width="14.5" height="164.2"/><rect class="logo-water" x="0" y="53.53" width="14.5" height="35.07"/><path class="logo-marks" d="M0 -61.92h5.51M0 -48.23h8.70M0 -34.55h5.51M0 -20.87h8.70M0 -7.18h5.51M0 6.50h8.70M0 20.18h5.51M0 33.87h8.70" fill="none"/><rect class="logo-bar" x="-13" y="48.28" width="42.5" height="10.5"/></svg>';
+
+const ico = (fill, shape, lines) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${shape}" fill="${fill}" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/><path d="${lines}" fill="none" stroke="#1A1A1A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const ITEMS = [
+  { l: "Events", s: "Events", i: ico("#FFA657", "M4 6h16v14H4z", "M4 10.5h16M8 3.5v5M16 3.5v5") },
+  { l: "Groups", s: "Groups", i: ico("#6CCB77", "M5 8.5a3 3 0 106 0 3 3 0 00-6 0zM13 8.5a3 3 0 106 0 3 3 0 00-6 0z", "M3 20c0-3 2-5 5-5s5 2 5 5M14 15.3c.6-.2 1.3-.3 2-.3 3 0 5 2 5 5") },
+  { l: "About", s: "About", i: ico("#86B2CB", "M12 3a9 9 0 100 18 9 9 0 000-18z", "M12 11v6M12 7.5h.01") },
+  { l: "Add an event", s: "Add", i: ico("#FF6B6C", "M4 4h16v16H4z", "M12 8v8M8 12h8") },
+];
+const lab = it => `<span class="l">${it.l}</span><span class="s">${it.s}</span>`;
+const plain = it => lab(it);
+const withIcon = it => `${it.i}<span class="lab">${lab(it)}</span>`;
+
+const OPTIONS = [
+  { n: 0, name: "Today's tabs", note: "For comparison. Rounded tops, blue outline, green fill: three things nothing else on the page does.", item: plain },
+  { n: 1, name: "Index cards", note: "The smallest change. The same tabs standing on the rule, redrawn in the page's own terms: square, 1 px ink, yellow for the current page. A tab rises to full height under the pointer.", item: plain },
+  { n: 2, name: "Yellow slider", note: "No boxes at all. A second yellow block, the same height as the logo's, sits behind the current page and slides with a little overshoot to whatever the pointer is on, then home again.", item: plain, slide: true },
+  { n: 3, name: "Expanding tiles", note: "Four icon squares drawn like the category tiles. The current one is yellow and opened out to show its name; the others open as the pointer reaches them and the current one closes to make room. The most compact on a phone.", item: withIcon },
+  { n: 4, name: "Tile row", note: "The category tiles' twin: icon over a small mono label, yellow when chosen, one joined strip. The icon hops on hover. Navigation and filters would then look like one family, which is either the point or the problem.", item: withIcon },
+  { n: 5, name: "Highlighter", note: "Plain words with mono numbers, as in a table of contents. A yellow marker stroke is drawn left to right under the word on hover and stays under the current page.", item: (it, i) => `<span class="no">0${i + 1}</span>${lab(it)}` },
+  { n: 6, name: "Tide marks", note: "Each destination is a short tide staff, with the logo's gauge marks up its left edge. Blue water rises behind the word on hover; the current page holds its water with the coral crossbar riding on top.", item: plain },
+  { n: 7, name: "Segmented box", note: "One ink box with four cells and mono capitals, the same construction as the List, Calendar and Map buttons and the cards' ruled cells. A yellow fill slides from cell to cell.", item: plain, slide: true },
+  { n: 8, name: "Rolling labels", note: "Separate mono buttons. On hover the yellow comes up from below like a tide and the label rolls over, a fresh copy following it up. The current page is stamped in ink.", item: it => `<span class="roll"><span>${lab(it)}</span><span aria-hidden="true">${lab(it)}</span></span>` },
+  { n: 9, name: "Coloured-in squares", note: "The navigation is drawn on the graph paper itself. Every item snaps to whole 28 px grid squares, and hovering colours them in one square at a time, the grid lines showing through the yellow like marker on paper.", item: it => `<span class="cells"></span><span class="t">${lab(it)}</span>`, cells: true },
+  { n: 10, name: "Yellow reach", note: "The logo's yellow block stretches along the header as far as the current page and stops at a coral line, so the header reads like a gauge: further right, further in. It runs out and back as the pointer moves.", item: plain, slide: true },
+  { n: 11, name: "Brackets", note: "The quietest one: lower-case mono words, and a pair of square brackets that travel together to the word under the pointer, widening or narrowing to fit it. <a href=\"brackets.html\">Five versions of this one</a> are on their own page.", item: plain, slide: true },
+  { n: 12, name: "Margin tabs", note: "Index tabs on the edge of the sheet. They live in the empty strip outside the right margin line, set sideways, and slide out across the line when hovered or current. The header is left to the logo alone. Falls back to a plain row on the phone, where the margin is 20 px.", item: plain },
+  { n: 13, name: "Wave, with Add as a button", note: "Three plain words with a blue wave under the current one; on hover the wave runs. Add an event is an action rather than a place, so here it is taken out of the set and made the one yellow button. That split could be combined with most of the other options.", item: (it, i) => i === 3 ? `<span class="l">+ ${it.l}</span><span class="s">+ ${it.s}</span>` : lab(it), cta: 3 },
+];
+
+const TILES = [["All", "#FFEF6B"], ["Nightlife", "#FF6B6C"], ["Active", "#6CCB77"], ["Arts", "#86B2CB"], ["Learn", "#C9A7E3"], ["Seasonal", "#FFA657"], ["Fundraisers", "#FFEF6B"], ["Community", "#B8C7D1"]];
+const stub = `<div class="stub"><p class="mono">Saturday 12 December</p><h3>Today</h3><div class="tiles">${TILES.map(([t, c]) => `<span><b style="background:${c}"></b>${t}</span>`).join("")}</div></div>`;
+
+const two = n => String(n).padStart(2, "0");
+document.getElementById("opts").innerHTML = OPTIONS.map(o => `
+<section class="opt o${o.n}" id="o${o.n}">
+  <div class="opt-meta"><span class="num">${two(o.n)}</span><h2>${o.name}</h2><p>${o.note}</p></div>
+  <div class="frame"><header class="head"><a class="wordmark" href="#o${o.n}" aria-label="Slack Tide, home">${LOGO}</a>
+    <nav class="nav n${o.n}" aria-label="Sections, option ${o.n}"${o.slide ? " data-slide" : ""}${o.cells ? " data-cells" : ""}>${ITEMS.map((it, i) =>
+      `<a href="#"${o.cta === i ? ' class="cta"' : ""}${i === 0 ? ' aria-current="page"' : ""}>${o.item(it, i)}</a>`).join("")}</nav></header>${stub}</div>
+</section>`).join("");
+document.getElementById("jump").innerHTML = OPTIONS.map(o => `<a href="#o${o.n}" title="${o.name}">${two(o.n)}</a>`).join("");
+
+// The slider options read two custom properties: where the target item starts and how wide it is.
+const current = nav => nav.querySelector('[aria-current]');
+function place(nav, a) {
+  if (!a || a.classList.contains("cta") && nav.classList.contains("n13")) return;
+  nav.style.setProperty("--x", a.offsetLeft + "px");
+  nav.style.setProperty("--w", a.offsetWidth + "px");
+}
+// Option 9: size every item to whole grid squares and put the row's right edge on a grid line.
+function cells(nav) {
+  const unit = 28, frame = nav.closest(".frame");
+  const pad = parseFloat(getComputedStyle(document.body).getPropertyValue("--pad"));
+  nav.style.paddingRight = (frame.clientWidth - Math.floor((frame.clientWidth - pad) / unit) * unit) + "px";
+  nav.querySelectorAll("a").forEach(a => {
+    a.style.width = "";
+    const n = Math.ceil((a.querySelector(".t").offsetWidth + (document.body.classList.contains("phone") ? 6 : 18)) / unit);
+    a.style.width = n * unit + "px";
+    a.querySelector(".cells").innerHTML = Array.from({ length: n }, (_, i) => `<i style="--i:${i}"></i>`).join("");
+  });
+}
+function layout() {
+  document.querySelectorAll("[data-cells]").forEach(cells);
+  document.querySelectorAll("[data-slide]").forEach(nav => place(nav, current(nav)));
+}
+document.querySelectorAll(".nav").forEach(nav => {
+  nav.addEventListener("click", e => {
+    const a = e.target.closest("a"); if (!a) return;
+    e.preventDefault();
+    nav.querySelectorAll("a").forEach(x => x.removeAttribute("aria-current"));
+    a.setAttribute("aria-current", "page");
+    if (nav.dataset.slide !== undefined) place(nav, a);
+  });
+  if (nav.dataset.slide === undefined) return;
+  nav.addEventListener("mouseover", e => { const a = e.target.closest("a"); if (a) place(nav, a); });
+  nav.addEventListener("focusin", e => { const a = e.target.closest("a"); if (a) place(nav, a); });
+  nav.addEventListener("mouseleave", () => place(nav, current(nav)));
+  nav.addEventListener("focusout", () => place(nav, current(nav)));
+});
+function setWidth(phone) {
+  document.body.classList.toggle("phone", phone);
+  document.getElementById("w-phone").setAttribute("aria-pressed", phone);
+  document.getElementById("w-desktop").setAttribute("aria-pressed", !phone);
+  layout();
+}
+document.getElementById("w-phone").onclick = () => setWidth(true);
+document.getElementById("w-desktop").onclick = () => setWidth(false);
+document.querySelector(".wordmark") && document.querySelectorAll(".wordmark").forEach(w => w.addEventListener("click", e => e.preventDefault()));
+addEventListener("resize", layout);
+setWidth(innerWidth < 700 || new URLSearchParams(location.search).has("phone"));
+document.fonts && document.fonts.ready.then(layout);
+// Anything that moves the items without resizing the window (a late font, a scrollbar) needs the same.
+if (window.ResizeObserver) {
+  let queued = 0;
+  const ro = new ResizeObserver(() => { cancelAnimationFrame(queued); queued = requestAnimationFrame(layout); });
+  document.querySelectorAll("[data-slide], [data-slide] a, [data-cells]").forEach(el => ro.observe(el));
+}
+// The options are written by this script, so a link to one (#o7) has to be followed by hand.
+if (location.hash.length > 1) { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
+</script>
+</body>
+</html>

@@ -137,6 +137,13 @@ def test_build_writes_pages_and_reads_config(data, tmp_path):
     assert '<a class="btn" href="../">' in cal_views and cal_views.count("aria-current") == 1
     for a in ("tokens.css", "site.css", "site.js", "admin.js"):
         assert (out / "assets" / a).exists()
+    # The navigation's brackets (2026-12-12): the stylesheet reads what the script sets, and the
+    # folder tabs' tokens went with the tabs.
+    nav_css, nav_js = ((out / "assets" / a).read_text(encoding="utf-8") for a in ("site.css", "site.js"))
+    for name in ("--nav-x", "--nav-w", "is-away", "is-set", "is-live"):
+        assert name in nav_css and name in nav_js
+    nav_tokens = (out / "assets" / "tokens.css").read_text(encoding="utf-8")
+    assert "--st-border-tab: 1.5px" in nav_tokens and "--st-radius-tab" not in nav_tokens and "--st-tab-idle" not in nav_tokens
     # The favicon sits at the site's root and every page points at it with its own relative path.
     assert (out / "favicon.ico").read_bytes()[:4] == b"\x00\x00\x01\x00" and (out / "apple-touch-icon.png").read_bytes()[:4] == b"\x89PNG"
     assert "<svg" in (out / "favicon.svg").read_text(encoding="utf-8")

@@ -6,19 +6,18 @@
   /* Surfaces */
   --st-canvas: #ECE6E0;        /* page background outside the frame */
   --st-paper: #F6F1EE;         /* inside the frame; cards; controls */
-  --st-tab-idle: #F6F1EE;      /* inactive section tab fill */
   --st-ink: #1A1A1A;           /* all text, frame, outlines */
 
   /* Fumayo palette, sampled from the mood board */
   --st-yellow: #FFEF6B;        /* wordmark block, Add your event, selected category tile, card date strip */
-  --st-green: #6CCB77;         /* active section tab */
+  --st-green: #6CCB77;         /* approved, on the admin page (the active section tab until 12 December 2026) */
   --st-blue: #86B2CB;          /* tide staff fill, Tonight badge border context */
-  --st-coral: #FF6B6C;         /* tide marker line; category Nightlife */
+  --st-coral: #FF6B6C;         /* tide marker line; the navigation brackets that follow the pointer; category Nightlife */
 
   /* Page ruling */
   --st-grid: #C7D6DE;          /* 1px square grid lines */
   --st-grid-size: 28px;        /* grid cell and vertical leading */
-  --st-rule: #A9C1CF;          /* header and footer horizontal rules, tab outlines */
+  --st-rule: #A9C1CF;          /* header and footer horizontal rules */
   --st-margin: #F3A6A4;        /* vertical margin lines, both sides, full frame height */
 
   /* Category colours, one per entry of config.CATEGORIES, keyed by its slug. Ink text on every one. */
@@ -31,16 +30,16 @@
   --st-cat-community: #B8C7D1;
 
   /* Type */
-  --st-font-sans: 'Bricolage Grotesque', system-ui, sans-serif;  /* titles, tabs, buttons: 700 and 800; loaded with its opsz axis, so the headline gets the display cut (2026-11-29, was Archivo) */
-  --st-font-mono: 'IBM Plex Mono', Menlo, monospace;        /* dates, places, labels, controls: 400 and 500 */
+  --st-font-sans: 'Bricolage Grotesque', system-ui, sans-serif;  /* titles, buttons: 700 and 800; loaded with its opsz axis, so the headline gets the display cut (2026-11-29, was Archivo) */
+  --st-font-mono: 'IBM Plex Mono', Menlo, monospace;        /* dates, places, labels, controls, the navigation: 400 and 500 */
   --st-h1-phone: 800 28px/28px var(--st-font-sans);
   --st-h1-desktop: 800 46px/48px var(--st-font-sans);
   --st-card-title-phone: 700 13px/1.2 var(--st-font-sans);
   --st-card-title-desktop: 700 16px/1.2 var(--st-font-sans);
   --st-row-title-phone: 700 14px/28px var(--st-font-sans);
   --st-row-title-desktop: 700 15px/28px var(--st-font-sans);
-  --st-tab-phone: 700 13px/1 var(--st-font-sans);
-  --st-tab-desktop: 700 15px/1 var(--st-font-sans);
+  --st-tab-phone: 400 11px/1 var(--st-font-mono);    /* the navigation words, set lower case; 500 on the current page (bold sans tabs until 12 December 2026) */
+  --st-tab-desktop: 400 13px/1 var(--st-font-mono);
   --st-wordmark-phone: 800 20px/1 var(--st-font-sans);
   --st-wordmark-desktop: 800 26px/1 var(--st-font-sans);
   --st-meta-phone: 400 10px/1.3 var(--st-font-mono);
@@ -55,17 +54,15 @@
   /* Line weights */
   --st-border-frame: 2px;      /* outer rounded frame, ink */
   --st-border-rule: 2px;       /* header and footer rules, blue */
-  --st-border-tab: 1.5px;      /* section tab outlines, blue */
+  --st-border-tab: 1.5px;      /* the navigation brackets: ink around the current page, coral under the pointer */
   --st-border-control: 1px;    /* select, Map, Calendar, search, category tiles, tide panel, ink */
   --st-border-card: 1px;       /* event card outer edge and internal cell dividers, ink */
   --st-border-swatch: 1.5px;   /* category swatch squares, ink */
   --st-margin-line: 1.5px;     /* vertical margin lines on the phone; 2px on desktop */
 
-  /* Radii. Only the frame and the tabs are rounded. */
+  /* Radii. Only the frame is rounded. */
   --st-radius-frame-phone: 20px;
   --st-radius-frame-desktop: 24px;
-  --st-radius-tab-phone: 10px 10px 0 0;
-  --st-radius-tab-desktop: 12px 12px 0 0;
   --st-radius-control: 0;
   --st-radius-card: 0;
 
