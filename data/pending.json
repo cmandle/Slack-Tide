@@ -1,520 +1,10 @@
 {
- "generated_at": "2026-12-11T03:33:36.757224+00:00",
- "pending_count": 31,
- "soon_count": 20,
- "approved_count": 70,
+ "generated_at": "2026-12-12T03:25:48.147716+00:00",
+ "pending_count": 25,
+ "soon_count": 6,
+ "approved_count": 48,
  "rejected_count": 0,
  "series": [
-  {
-   "id": "1787d9131506",
-   "title": "Fix It Forward- Clothing Mending Workshop",
-   "venue": "Main Library , 613 Pleasant St.",
-   "town": "New Bedford",
-   "category": "Learn",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T15:00:00-05:00",
-   "last_start": "2026-12-10T15:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T15:00:00-05:00",
-     "end": "2026-12-10T17:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Fix It Forward- Clothing Mending Workshop Main Library , 613 Pleasant St. Learn how to replace or tighten a button, repair zippers, and patch a hole! Repair your own clothes with mending techniques taught by Claudia De Sousa- Baptista of Bushwood Tailors Opportunity Shop. Be sure to bring a clothing",
-   "categories": [
-    "Learn"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T15:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "66e4997e6247",
-   "title": "Lights in the Dark: Exhibition",
-   "venue": "Gallery X",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:00:00-05:00",
-   "last_start": "2026-12-10T16:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Lights in the Dark: Exhibition Gallery X, 169 William Street Gallery X presents the final open-call, community art exhibition of the year with Lights in the Dark …During the darkest time of year, as solstice nears, many cultures hold theirs festivals of light. This exhibition, featuring artwork by 3",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T16:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "470929b6fc58",
-   "title": "Gallery X Members Exhibition: Small WorX",
-   "venue": "Gallery X",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:00:00-05:00",
-   "last_start": "2026-12-10T16:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Gallery X Members Exhibition: Small WorX Gallery X, 169 William Street On view in the Frederick Douglass Gallery at Gallery, Small WorX features over 100 works by artist members of Gallery X. While the artwork is an eclectic mix of styles and mediums, one thing they have in common…all are smaller th",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T16:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "af275d96de0f",
-   "title": "Tie-Dye Coaster Making",
-   "venue": "Bristol Community College, New Bedford",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:00:00-05:00",
-   "last_start": "2026-12-10T16:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Tie-Dye Coaster Making Bristol Community College, 800 Purchase St. Join the New Bedford Team during AHA Night to make your own Tie-Dye Coaster. Bring your creativity and enjoy a night of hands-on crafting! All supplies will be provided. We hope to see you there! Ends: 7:00pm",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T16:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "33cfaaf7befd",
-   "title": "Whaling Museum Free Entry and Make and Take Snowflakes",
-   "venue": "Whaling Museum 18 Johnny Cake Hill",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:00:00-05:00",
-   "last_start": "2026-12-10T16:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Whaling Museum Free Entry and Make and Take Snowflakes Whaling Museum 18 Johnny Cake Hill Celebrate the season with a festive visit to the Whaling Museum! Create a paper snowflake to take home, sip complimentary cider, explore our galleries, and discover unique gifts for everyone on your list. Bring",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T16:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "8539c0d044a4",
-   "title": "NBRR Open Lab With Special Guests from RISD Rover!",
-   "venue": "1277 Purchase Street",
-   "town": "New Bedford",
-   "category": "Community",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:30:00-05:00",
-   "last_start": "2026-12-10T16:30:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:30:00-05:00",
-     "end": "2026-12-10T18:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "NBRR Open Lab With Special Guests from RISD Rover! 1277 Purchase Street Come for a tour of the lab and a chance to see what the RISD Rover students are working on! We'll have Legos out and other activities for youth available this month. See future tech in the old Glaser Glass building! Ends: 6:30 p",
-   "categories": [
-    "Community"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T16:30:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "6923085b4f24",
-   "title": "Cocoa Bar and Live Music",
-   "venue": "Interwoven 634 Pleasant St.",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:00:00-05:00",
-   "last_start": "2026-12-10T17:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Cocoa Bar and Live Music Interwoven 634 Pleasant St. Interwoven will feature a Cocoa Bar and all the sweet toppings, sponsored by the Coastal Food Shed and a local dairy of the South Coast. Jake Girard will be playing live music in the store front window. Ends: 8:00 pm",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T17:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "73ecdb50df1c",
-   "title": "New Bedford Art Museum- Free Entry and Activity",
-   "venue": "New Bedford Art Museum",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:00:00-05:00",
-   "last_start": "2026-12-10T17:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "New Bedford Art Museum- Free Entry and Activity New Bedford Art Museum, 608 Pleasant St. Celebrate the holiday season at the New Bedford Art Museum with free admission, the opening reception of our brand-new exhibition, Tech Tonic , and a festive, hands-on art activity! NEW Exhibition & Opening Rece",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T17:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "b4e8e101e8a0",
-   "title": "Open House, Talk and Guided Meditation",
-   "venue": "Serlingpa Meditation Center",
-   "town": "New Bedford",
-   "category": "Learn",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:30:00-05:00",
-   "last_start": "2026-12-10T17:30:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:30:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Open House, Talk and Guided Meditation Serlingpa Meditation Center 514 Pleasant St. Brief Talk & Guided Meditation on Giving at 6:00 PM Step away from the busyness of everyday life and experience the peace of Serlingpa Meditation Center. Explore our beautiful meditation room, surrounded by inspiring",
-   "categories": [
-    "Learn"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T17:30:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "d1be880ee578",
-   "title": "Não Me Digas! Presents ~ Learn to play Marralhinha & Meet the Artists, Amandio & Sheila Sousa",
-   "venue": "Opp Shop Studio, 106 William St.",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Não Me Digas! Presents ~ Learn to play Marralhinha & Meet the Artists, Amandio & Sheila Sousa Opp Shop Studio, 106 William St. Learn to play the Azorean game, Marralhinha with local crafts-person Sheila Sousa who collaborates with husband Amandio Sousa to create the Marralhinha boards carried at Bus",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T18:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "d6f87e2545c6",
-   "title": "Sip and Shop- Vendor's Market",
-   "venue": "Moby Dick Brewery- 16 S. Water St.",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Sip and Shop- Vendor's Market Moby Dick Brewery- 16 S. Water St. Celebrate the season and support local businesses at the Holiday Sip & Shop at Moby Dick Brewing in downtown New Bedford. This festive shopping event features local artists and makers offering unique, handcrafted gifts, along with craf",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T18:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "3afdeeb776d0",
-   "title": "Follow the Carolers!- Traditional American Songs- Seaport Sessions",
-   "venue": "Beauty Union 338 Acushnet Ave",
-   "town": "Acushnet",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Follow the Carolers!- Traditional American Songs- Seaport Sessions Beauty Union 338 Acushnet Ave The Multi-Cultural Trio: Many Voices, One Community Stop by Beauty Union, a salon and collective of beauty artists in downtown New Bedford, and enjoy the sounds of the season and follow along with the Tr",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T18:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "01f687dd97e9",
-   "title": "Follow the Carolers!- Songs of Africa- Seaport Sessions",
-   "venue": "Bento's Bar and Grille",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Follow the Carolers!- Songs of Africa- Seaport Sessions Bento's Bar and Grille, 555 Pleasant St. Follow the Carolers From Bento's! Gather with friends and neighbors for an inspiring holiday musical presentation featuring the renowned music ministry of Pastor Lauri Smalls and the congregation of Unio",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T18:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "c231a49d06dd",
-   "title": "Follow The Carolers! - Puerto Rican Traditions- Seaport Sessions",
-   "venue": "Unitarian Universalist Church, 71 8th St.",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Follow The Carolers! - Puerto Rican Traditions- Seaport Sessions Unitarian Universalist Church, 71 8th St. Follow the Carolers from First Unitarian Church! Join the Puerto Rican Holiday Parranda at 6:00 pm led by Angie Vargas, The Puerto Rican Latin American Art and Culture Commitee and First Encoun",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T18:00:00-05:00",
-   "soon": true
-  },
-  {
-   "id": "a3b19e77a5e0",
-   "title": "Free Movie at the Z- The Preacher's Wife",
-   "venue": "Zeiterion Theater-684 Purchase St.",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T19:00:00-05:00",
-   "last_start": "2026-12-10T19:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T19:00:00-05:00",
-     "end": "2026-12-10T21:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Free Movie at the Z- The Preacher's Wife Zeiterion Theater-684 Purchase St. Gather at The Z this holiday season for a delightful Christmas rom-com that will send your spirits soaring! Starring Academy Award winner Denzel Washington and multi-talented Whitney Houston in the titular role of the preach",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-10T19:00:00-05:00",
-   "soon": true
-  },
   {
    "id": "4a560277b787",
    "title": "Nouveau Dinner",
@@ -727,7 +217,7 @@
    "edited_by": "",
    "edited_on": "",
    "next_start": "2026-12-18T12:00:00-05:00",
-   "soon": false
+   "soon": true
   },
   {
    "id": "5de209a79932",
@@ -934,6 +424,74 @@
    "soon": false
   },
   {
+   "id": "3c50cef38c67",
+   "title": "Long Dam Walk",
+   "venue": "Copicut Reservoir",
+   "town": "Fall River",
+   "category": "Active",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/long-dam-walk/",
+   "cost": "Free – $5",
+   "first_start": "2027-01-18T10:00:00-05:00",
+   "last_start": "2027-01-18T10:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-01-18T10:00:00-05:00",
+     "end": "2027-01-18T13:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "A group of DNRT volunteers and staff will lead you on a lengthy hike across the Copicut Dam and through various Reserves. This walk is approximately 6.5 miles and will take 2.5 - 3 hours. Free for DNRT members, $5 for general public. Sorry, no dogs allowed on this hike. Register here!",
+   "categories": [
+    "Active"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-01-18T10:00:00-05:00",
+   "soon": false
+  },
+  {
+   "id": "cb55ef4bccfc",
+   "title": "Winter Bird Walk",
+   "venue": "Ocean View Farm",
+   "town": "Dartmouth",
+   "category": "Active",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/winter-bird-walk/",
+   "cost": "Free",
+   "first_start": "2027-01-23T09:00:00-05:00",
+   "last_start": "2027-01-23T09:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-01-23T09:00:00-05:00",
+     "end": "2027-01-23T11:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Not all birds have gone south for winter (and some come to Massachusetts from further north!). Join us as we search for winter birds with Land Manager Linda Vanderveer. Registration opens December 23.",
+   "categories": [
+    "Active"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-01-23T09:00:00-05:00",
+   "soon": false
+  },
+  {
    "id": "f463128a1b49",
    "title": "Live Music: Mark Flynn",
    "venue": "Sakonnet Vineyard",
@@ -965,6 +523,142 @@
    "edited_by": "",
    "edited_on": "",
    "next_start": "2027-01-23T13:00:00-05:00",
+   "soon": false
+  },
+  {
+   "id": "1fb4658d47ec",
+   "title": "Wednesday Night Owl Prowl",
+   "venue": "Slocum's River Reserve",
+   "town": "Dartmouth",
+   "category": "Active",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/wednesday-night-owl-prowl/",
+   "cost": "Free",
+   "first_start": "2027-01-27T19:00:00-05:00",
+   "last_start": "2027-01-27T19:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-01-27T19:00:00-05:00",
+     "end": "2027-01-27T20:30:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Land Manager Linda Vanderveer will lead a group on a night hike through Slocum's River Reserve in search of Great Horned and Screech Owls. Registration opens December 27.",
+   "categories": [
+    "Active"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-01-27T19:00:00-05:00",
+   "soon": false
+  },
+  {
+   "id": "4e90eeb75d65",
+   "title": "Thursday Night Owl Prowl",
+   "venue": "Slocum's River Reserve",
+   "town": "Dartmouth",
+   "category": "Active",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/thursday-owl-prowl/",
+   "cost": "Free",
+   "first_start": "2027-01-28T19:00:00-05:00",
+   "last_start": "2027-01-28T19:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-01-28T19:00:00-05:00",
+     "end": "2027-01-28T20:30:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Our Owl Prowls are very popular, so we are hosting two! Development & Outreach Specialist Kendra Parker will lead another group on a night hike through Slocum's River Reserve. Registration opens December 27.",
+   "categories": [
+    "Active"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-01-28T19:00:00-05:00",
+   "soon": false
+  },
+  {
+   "id": "3a266f62aafe",
+   "title": "Lanterns (+Pizza!) for the Lunar New Year",
+   "venue": "DNRT Center @ Helfand Farm",
+   "town": "Dartmouth",
+   "category": "Seasonal",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/lanterns-pizza-for-the-lunar-new-year/",
+   "cost": "$10",
+   "first_start": "2027-02-05T17:30:00-05:00",
+   "last_start": "2027-02-05T17:30:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-02-05T17:30:00-05:00",
+     "end": "2027-02-05T19:30:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "We cannot wait to kick off our Year of the Goat scavenger hunt tomorrow. In preparation, we will be making paper lanterns and having a pizza dinner. This event is suitable for both children and adults. $10 per person. Registration opens January 5.",
+   "categories": [
+    "Seasonal"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-02-05T17:30:00-05:00",
+   "soon": false
+  },
+  {
+   "id": "02593b07acba",
+   "title": "Year of the Goat Scavenger Hunt",
+   "venue": "Various Reserves",
+   "town": "Dartmouth",
+   "category": "Community",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/year-of-the-goat-scavenger-hunt/",
+   "cost": "Free",
+   "first_start": "2027-02-06T00:00:00-05:00",
+   "last_start": "2027-02-06T00:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-02-06T00:00:00-05:00",
+     "end": "2027-03-31T23:59:59-04:00",
+     "all_day": true
+    }
+   ],
+   "summary": "Wooden goats have been painted by DNRT members and volunteers and can be found at different properties February 6 through March 31, 2027. Each goat has a descriptive sheet with it letting you know its name and story. Write down the name on your scavenger sheet. Find 10 goats total OR find 6 goats at",
+   "categories": [
+    "Community"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-02-06T00:00:00-05:00",
    "soon": false
   },
   {
@@ -1002,6 +696,40 @@
    "soon": false
   },
   {
+   "id": "3d4da088d9dd",
+   "title": "Winter Walk",
+   "venue": "Frank Knowles/Little River Reserve",
+   "town": "Dartmouth",
+   "category": "Active",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/winter-walk/",
+   "cost": "Free",
+   "first_start": "2027-02-13T09:00:00-05:00",
+   "last_start": "2027-02-13T09:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-02-13T09:00:00-05:00",
+     "end": "2027-02-13T11:30:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Bundle up and let's hit the trails for a winter hike! Development & Outreach Specialist Kendra Parker will lead a group through this expansive property. This walk will be approximately 3.5 miles. Registration opens January 13.",
+   "categories": [
+    "Active"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-02-13T09:00:00-05:00",
+   "soon": false
+  },
+  {
    "id": "30904d122f7d",
    "title": "Live Music: Avi Jacob",
    "venue": "Sakonnet Vineyard",
@@ -1036,6 +764,40 @@
    "soon": false
   },
   {
+   "id": "e81930b80920",
+   "title": "Owl Pellet Dissection - School Vacation Activity",
+   "venue": "DNRT Center @ Helfand Farm",
+   "town": "Dartmouth",
+   "category": "Nightlife",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/owl-pellet-dissection-school-vacation-activity/",
+   "cost": "$10",
+   "first_start": "2027-02-17T10:00:00-05:00",
+   "last_start": "2027-02-17T10:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-02-17T10:00:00-05:00",
+     "end": "2027-02-17T11:30:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Owl pellets are the regurgitated remains of an owl's meal, including all the bones of the animals it ate. After eating, owls expel what cannot be digested as a pellet. Come to DNRT to pick apart a pellet and piece together what was for dinner. It might sound yucky, but it's a lot of fun! $10 per chi",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-02-17T10:00:00-05:00",
+   "soon": false
+  },
+  {
    "id": "edf76b54b7be",
    "title": "Live Music: Dan Greaves",
    "venue": "Sakonnet Vineyard",
@@ -1067,6 +829,40 @@
    "edited_by": "",
    "edited_on": "",
    "next_start": "2027-02-20T13:00:00-05:00",
+   "soon": false
+  },
+  {
+   "id": "621307b7c46f",
+   "title": "New England Ice Harvesting Talk",
+   "venue": "North Dartmouth Public Library",
+   "town": "Dartmouth",
+   "category": "Learn",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/neice/",
+   "cost": "",
+   "first_start": "2027-02-25T18:00:00-05:00",
+   "last_start": "2027-02-25T18:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-02-25T18:00:00-05:00",
+     "end": "2027-02-25T19:30:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Join DNRT and the Dartmouth Historical Society for this illustrated talk by Jane Hennedy as she provides a crystal-clear look into a process that was once commonplace for people in past centuries. The program includes examples from regional collections on food preservation methods used prior to ice ",
+   "categories": [
+    "Learn"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-02-25T18:00:00-05:00",
    "soon": false
   }
  ]

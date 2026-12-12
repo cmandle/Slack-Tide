@@ -1,48 +1,48 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 154,
-   "seconds": 4.64
+   "rows": 150,
+   "seconds": 4.74
   },
   "viva-fall-river": {
    "rows": 212,
-   "seconds": 13.24
+   "seconds": 12.86
   },
   "dnrt": {
-   "rows": 4,
-   "seconds": 4.48
+   "rows": 13,
+   "seconds": 4.62
   },
   "zeiterion": {
    "rows": 27,
-   "seconds": 0.45
+   "seconds": 0.37
   },
   "buzzards-bay-coalition": {
    "rows": 6,
-   "seconds": 5.18
+   "seconds": 5.91
   },
   "aha-next-aha": {
-   "rows": 36,
-   "seconds": 0.41
+   "rows": 0,
+   "seconds": 0.4
   },
   "cisco-live-music": {
    "rows": 8,
-   "seconds": 0.14
+   "seconds": 0.2
   },
   "south-coast-places-for-people": {
    "rows": 2,
-   "seconds": 0.58
+   "seconds": 0.67
   },
   "south-coast-girls-walk": {
    "rows": 2,
-   "seconds": 0.87
+   "seconds": 0.9
   },
   "hatch-street-studios": {
    "rows": 1,
-   "seconds": 0.14
+   "seconds": 0.75
   },
   "sakonnet-vineyard": {
    "rows": 13,
-   "seconds": 0.09
+   "seconds": 0.97
   },
   "standing-new-bedford": {
    "rows": 63,
@@ -50,36 +50,37 @@
   }
  },
  "errors": {},
- "primary_rows": 162,
+ "primary_rows": 135,
  "dropped": {},
- "series": 101,
+ "series": 73,
  "approval": {
-  "approved": 70,
-  "pending": 31
+  "approved": 48,
+  "pending": 25
  },
  "by_town": {
-  "New Bedford": 76,
-  "Dartmouth": 4,
-  "Acushnet": 3,
+  "New Bedford": 40,
   "Little Compton": 12,
   "": 2,
   "Mattapoisett": 1,
+  "Dartmouth": 12,
+  "Acushnet": 2,
   "Westport": 1,
   "Fairhaven": 1,
-  "Wareham": 1
+  "Wareham": 1,
+  "Fall River": 1
  },
  "by_category": {
-  "Nightlife": 28,
-  "Active": 9,
-  "Learn": 3,
-  "Community": 6,
-  "Arts": 34,
-  "Seasonal": 21
+  "Arts": 20,
+  "Nightlife": 24,
+  "Seasonal": 10,
+  "Active": 14,
+  "Community": 3,
+  "Learn": 2
  },
  "by_cadence": {
+  "monthly": 4,
   "weekly": 5,
-  "once": 91,
-  "monthly": 3,
+  "once": 62,
   "irregular": 1,
   "weekends": 1
  },
@@ -94,9 +95,9 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 366,
-  "check_matched": 17,
-  "check_missed_rows": 349,
+  "check_total": 362,
+  "check_matched": 12,
+  "check_missed_rows": 350,
   "check_missed_series": 76,
   "check_missed": [
    {
@@ -159,7 +160,7 @@
     "title": "Musical Bingo",
     "venue": "The Vault Performing Arts Center & Pub",
     "town": "New Bedford",
-    "first_start": "2026-12-10T18:30:00-05:00",
+    "first_start": "2026-12-17T18:30:00-05:00",
     "rows": 13
    },
    {
@@ -213,14 +214,14 @@
    },
    {
     "title": "Thursday Night Trivia",
-    "venue": "St James Irish Pub",
+    "venue": "Saint James Irish Pub",
     "town": "Fall River",
-    "first_start": "2026-12-10T20:00:00-05:00",
+    "first_start": "2026-12-17T20:00:00-05:00",
     "rows": 13
    },
    {
     "title": "Wing Wednesday!!",
-    "venue": "St James Irish Pub",
+    "venue": "Saint James Irish Pub",
     "town": "Fall River",
     "first_start": "2026-12-16T18:00:00-05:00",
     "rows": 13
@@ -229,7 +230,7 @@
     "title": "Zach Guillette Thursdays",
     "venue": "Canned Heat Craft Beer Co.",
     "town": "Fall River",
-    "first_start": "2026-12-10T18:00:00-05:00",
+    "first_start": "2026-12-17T18:00:00-05:00",
     "rows": 13
    },
    {
@@ -331,6 +332,13 @@
     "rows": 2
    },
    {
+    "title": "Interwoven Arts, Studio Showcase",
+    "venue": "Interwoven",
+    "town": "New Bedford",
+    "first_start": "2026-12-12T12:00:00-05:00",
+    "rows": 2
+   },
+   {
     "title": "Quinn Sullivan - Fall River",
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
@@ -387,6 +395,13 @@
     "rows": 1
    },
    {
+    "title": "Atlanta Rhythm Section",
+    "venue": "Narrows Center for the Arts",
+    "town": "Fall River",
+    "first_start": "2027-03-11T20:00:00-05:00",
+    "rows": 1
+   },
+   {
     "title": "Author Book Talk: Steve Mentz",
     "venue": "New Bedford Whaling Museum",
     "town": "New Bedford",
@@ -419,13 +434,6 @@
     "venue": "Gallery X",
     "town": "New Bedford",
     "first_start": "2026-12-18T18:30:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "City of Fall River Energy Fair",
-    "venue": "Fall River Government Center",
-    "town": "Fall River",
-    "first_start": "2026-12-10T13:00:00-05:00",
     "rows": 1
    },
    {
@@ -541,13 +549,6 @@
     "rows": 1
    },
    {
-    "title": "Robert'S Rules Round Two: Putting It Into Practice",
-    "venue": "Keith Middle School",
-    "town": "New Bedford",
-    "first_start": "2026-12-10T17:30:00-05:00",
-    "rows": 1
-   },
-   {
     "title": "Ronnie Earl & the Broadcasters",
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
@@ -637,9 +638,9 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 138,
-  "primary_only_series": 78,
-  "coverage_ratio": 0.046
+  "primary_only_count": 104,
+  "primary_only_series": 43,
+  "coverage_ratio": 0.033
  },
  "tide_error": null
 }

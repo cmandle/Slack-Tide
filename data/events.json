@@ -1,874 +1,8 @@
 {
- "generated_at": "2026-12-11T03:33:36.757224+00:00",
- "series_count": 101,
- "occurrence_count": 162,
+ "generated_at": "2026-12-12T03:25:48.147716+00:00",
+ "series_count": 73,
+ "occurrence_count": 135,
  "series": [
-  {
-   "id": "59a471eb1d08",
-   "title": "Trivia night",
-   "venue": "PLAY Arcade",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "standing-new-bedford",
-   "url": "https://www.playarcadenb.com/",
-   "cost": "",
-   "first_start": "2026-12-09T19:00:00-05:00",
-   "last_start": "2027-03-10T19:00:00-05:00",
-   "count": 14,
-   "cadence": "weekly",
-   "weekday": 2,
-   "occurrences": [
-    {
-     "start": "2026-12-09T19:00:00-05:00",
-     "end": "2026-12-09T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2026-12-16T19:00:00-05:00",
-     "end": "2026-12-16T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2026-12-23T19:00:00-05:00",
-     "end": "2026-12-23T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2026-12-30T19:00:00-05:00",
-     "end": "2026-12-30T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-06T19:00:00-05:00",
-     "end": "2027-01-06T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-13T19:00:00-05:00",
-     "end": "2027-01-13T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-20T19:00:00-05:00",
-     "end": "2027-01-20T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-27T19:00:00-05:00",
-     "end": "2027-01-27T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-03T19:00:00-05:00",
-     "end": "2027-02-03T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-10T19:00:00-05:00",
-     "end": "2027-02-10T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-17T19:00:00-05:00",
-     "end": "2027-02-17T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-24T19:00:00-05:00",
-     "end": "2027-02-24T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-03-03T19:00:00-05:00",
-     "end": "2027-03-03T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-03-10T19:00:00-05:00",
-     "end": "2027-03-10T21:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "4c93cfea1082",
-   "title": "Trivia night",
-   "venue": "New Beige",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "standing-new-bedford",
-   "url": "https://newbeigema.squarespace.com/",
-   "cost": "",
-   "first_start": "2026-12-09T19:00:00-05:00",
-   "last_start": "2027-03-10T19:00:00-05:00",
-   "count": 14,
-   "cadence": "weekly",
-   "weekday": 2,
-   "occurrences": [
-    {
-     "start": "2026-12-09T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2026-12-16T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2026-12-23T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2026-12-30T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-01-06T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-01-13T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-01-20T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-01-27T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-02-03T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-02-10T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-02-17T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-02-24T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-03-03T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-03-10T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "Themed rounds mixed with general trivia; play alone or with a team. Reservations are not required.",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "f54e688a31cc",
-   "title": "Hikes for Tykes",
-   "venue": "",
-   "town": "Dartmouth",
-   "category": "Active",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/hikes-for-tykes/",
-   "cost": "$10",
-   "first_start": "2026-12-10T10:00:00-05:00",
-   "last_start": "2026-12-10T10:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T10:00:00-05:00",
-     "end": "2027-08-12T11:15:00-04:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Bring your little explorer as we journey through the woods! Each month we will visit a new property and have a new topic for your preschool aged explorer to learn about. All sessions include a take home activity (these take home packets cannot be guaranteed for those that sign up with less than 24 h",
-   "categories": [
-    "Active"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "1787d9131506",
-   "title": "Fix It Forward- Clothing Mending Workshop",
-   "venue": "Main Library , 613 Pleasant St.",
-   "town": "New Bedford",
-   "category": "Learn",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T15:00:00-05:00",
-   "last_start": "2026-12-10T15:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T15:00:00-05:00",
-     "end": "2026-12-10T17:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Fix It Forward- Clothing Mending Workshop Main Library , 613 Pleasant St. Learn how to replace or tighten a button, repair zippers, and patch a hole! Repair your own clothes with mending techniques taught by Claudia De Sousa- Baptista of Bushwood Tailors Opportunity Shop. Be sure to bring a clothing",
-   "categories": [
-    "Learn"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "c630e36e3e56",
-   "title": "Youth Services: Paint a Holiday Tree!",
-   "venue": "New Bedford Free Public Library",
-   "town": "New Bedford",
-   "category": "Community",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T15:00:00-05:00",
-   "last_start": "2026-12-10T15:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T15:00:00-05:00",
-     "end": "2026-12-10T17:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Youth Services: Paint a Holiday Tree! New Bedford Main Library's Youth Services 613 Pleasant Street Visit the New Bedford Main Library's Youth Services to Paint a Holiday Tree! Kids can paint their next masterpiece with washable paint supplies available. There is no registration for this free youth ",
-   "categories": [
-    "Community"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "66e4997e6247",
-   "title": "Lights in the Dark: Exhibition",
-   "venue": "Gallery X",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:00:00-05:00",
-   "last_start": "2026-12-10T16:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Lights in the Dark: Exhibition Gallery X, 169 William Street Gallery X presents the final open-call, community art exhibition of the year with Lights in the Dark …During the darkest time of year, as solstice nears, many cultures hold theirs festivals of light. This exhibition, featuring artwork by 3",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "470929b6fc58",
-   "title": "Gallery X Members Exhibition: Small WorX",
-   "venue": "Gallery X",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:00:00-05:00",
-   "last_start": "2026-12-10T16:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Gallery X Members Exhibition: Small WorX Gallery X, 169 William Street On view in the Frederick Douglass Gallery at Gallery, Small WorX features over 100 works by artist members of Gallery X. While the artwork is an eclectic mix of styles and mediums, one thing they have in common…all are smaller th",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "af275d96de0f",
-   "title": "Tie-Dye Coaster Making",
-   "venue": "Bristol Community College, New Bedford",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:00:00-05:00",
-   "last_start": "2026-12-10T16:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Tie-Dye Coaster Making Bristol Community College, 800 Purchase St. Join the New Bedford Team during AHA Night to make your own Tie-Dye Coaster. Bring your creativity and enjoy a night of hands-on crafting! All supplies will be provided. We hope to see you there! Ends: 7:00pm",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "33cfaaf7befd",
-   "title": "Whaling Museum Free Entry and Make and Take Snowflakes",
-   "venue": "Whaling Museum 18 Johnny Cake Hill",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:00:00-05:00",
-   "last_start": "2026-12-10T16:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Whaling Museum Free Entry and Make and Take Snowflakes Whaling Museum 18 Johnny Cake Hill Celebrate the season with a festive visit to the Whaling Museum! Create a paper snowflake to take home, sip complimentary cider, explore our galleries, and discover unique gifts for everyone on your list. Bring",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "e54575eb80cb",
-   "title": "Christmas on County",
-   "venue": "Rotch Duff Jones House, 396 County St",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:00:00-05:00",
-   "last_start": "2026-12-10T16:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:00:00-05:00",
-     "end": "2026-12-10T18:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Christmas on County Rotch Duff Jones House, 396 County St Celebrate the season at the RJD with beautifully decorated holiday rooms, festive fun, and the annual Cookie Challenge. Wear your ugliest holiday sweater, sample homemade cookies, and vote for your favorite. Donations are welcome. This event ",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "8539c0d044a4",
-   "title": "NBRR Open Lab With Special Guests from RISD Rover!",
-   "venue": "1277 Purchase Street",
-   "town": "New Bedford",
-   "category": "Community",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:30:00-05:00",
-   "last_start": "2026-12-10T16:30:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:30:00-05:00",
-     "end": "2026-12-10T18:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "NBRR Open Lab With Special Guests from RISD Rover! 1277 Purchase Street Come for a tour of the lab and a chance to see what the RISD Rover students are working on! We'll have Legos out and other activities for youth available this month. See future tech in the old Glaser Glass building! Ends: 6:30 p",
-   "categories": [
-    "Community"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "076acb0fe7e7",
-   "title": "Digital Drawing with SketchyGOichie DRAW!",
-   "venue": "Third Eye Unlimited 230 Union St.",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:30:00-05:00",
-   "last_start": "2026-12-10T16:30:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:30:00-05:00",
-     "end": "2026-12-10T18:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Digital Drawing with SketchyGOichie DRAW! Third Eye Unlimited 230 Union St. Kids of all ages are invited to drop in and create their own festive artwork on iPads! Our teaching artists will guide young artists through digital drawing, from first sketch to finished piece, while they celebrate the seas",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "eb4ad85e22a1",
-   "title": "Meet and Greet with Santa!",
-   "venue": "United Way 128 Union St.",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:30:00-05:00",
-   "last_start": "2026-12-10T16:30:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:30:00-05:00",
-     "end": "2026-12-10T18:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Meet and Greet with Santa! United Way 128 Union St. Bring the whole family for a special Meet and Greet with Santa! Kids can share their wishes, snap festive photos, and experience the joy of the season. Enjoy cookies, crafts, and a visit from our festive face painter during AHA! New Bedford. Ends: ",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "d4237e80a7f7",
-   "title": "Open House on AHA!",
-   "venue": "3rd EyE Youth Empowerment",
-   "town": "New Bedford",
-   "category": "Community",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T16:30:00-05:00",
-   "last_start": "2026-12-10T16:30:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T16:30:00-05:00",
-     "end": "2026-12-10T21:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Open House on AHA! 3rd EyE Youth Empowerment, 230 Union Street Drop by 3rd EyE's community incubator at 230 Union Street for an evening of creativity, connections and community conversations. 4:30-6:30pm - Hands-on activities and resources with Livity Tree Art, Southeast Recovery Learning Community ",
-   "categories": [
-    "Community"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "6923085b4f24",
-   "title": "Cocoa Bar and Live Music",
-   "venue": "Interwoven 634 Pleasant St.",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:00:00-05:00",
-   "last_start": "2026-12-10T17:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Cocoa Bar and Live Music Interwoven 634 Pleasant St. Interwoven will feature a Cocoa Bar and all the sweet toppings, sponsored by the Coastal Food Shed and a local dairy of the South Coast. Jake Girard will be playing live music in the store front window. Ends: 8:00 pm",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "73ecdb50df1c",
-   "title": "New Bedford Art Museum- Free Entry and Activity",
-   "venue": "New Bedford Art Museum",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:00:00-05:00",
-   "last_start": "2026-12-10T17:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "New Bedford Art Museum- Free Entry and Activity New Bedford Art Museum, 608 Pleasant St. Celebrate the holiday season at the New Bedford Art Museum with free admission, the opening reception of our brand-new exhibition, Tech Tonic , and a festive, hands-on art activity! NEW Exhibition & Opening Rece",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "35c1dcb02403",
-   "title": "Make Your Own Gingerbread House and Christmas Carol Sing-Along",
-   "venue": "Pilgrim United Church",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:00:00-05:00",
-   "last_start": "2026-12-10T17:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Make Your Own Gingerbread House and Christmas Carol Sing-Along Pilgrim United Church Home - 634 Purchase St Join Pilgrim United Church of Christ and Mercy Meals & More to make your own Gingerbread House, enjoy some hot cocoa and enjoy a night of sing along Christmas Carols with the \"Singing Santas a",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "57e9303b3eaa",
-   "title": "AHA! Gift Wrapping Station",
-   "venue": "Starstore 715 Purchase St.",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:00:00-05:00",
-   "last_start": "2026-12-10T17:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "AHA! Gift Wrapping Station Starstore 715 Purchase St. Did some holiday shopping downtown and supported the New Bedford economy this holiday season? Then stop by the AHA! Gift Wrapping Station at the Star Store and let us wrap your gifts for you. Wrapping station sponsored by First Citizens Credit Un",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "9314656798dd",
-   "title": "Scallop Shell Decorating & Holiday Shopping",
-   "venue": "New Bedford Fishing Heritage Center",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:00:00-05:00",
-   "last_start": "2026-12-10T17:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Scallop Shell Decorating & Holiday Shopping New Bedford Fishing Heritage Center, 33 Bethel Street Stop by the Center to decorate scallop shells, enjoy free hot chocolate, and shop our gift shop, which features wonderful items including clothing, books, jewelry, and more. As always, the Center will b",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "5d3036b76147",
-   "title": "Unitarian Universalist Church Open House & Youth Celebration",
-   "venue": "The First Unitarian Church, 71 8th St.",
-   "town": "New Bedford",
-   "category": "Community",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:00:00-05:00",
-   "last_start": "2026-12-10T17:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Unitarian Universalist Church Open House & Youth Celebration The First Unitarian Church, 71 8th St. Step inside one of New Bedford's architectural treasures during the Unitarian Universalist Church Open House & Youth Celebration! Visit the sanctuary to experience the breathtaking 1911 Tiffany Mosaic",
-   "categories": [
-    "Community"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "854c84a5589a",
-   "title": "Open House At Pathways to Freedom and Caricatures with Deutra",
-   "venue": "Pathways 2 Freedom Hub, 669 Purchase Street",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:00:00-05:00",
-   "last_start": "2026-12-10T17:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:00:00-05:00",
-     "end": "2026-12-10T20:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Open House At Pathways to Freedom and Caricatures with Deutra Pathways 2 Freedom Hub, 669 Purchase Street Experience all that Pathways to Freedom has to offer the community at their Open House, and meet Deutra, a talented artist whose work celebrates creativity, storytelling, and self-expression. Wa",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "b66835cbbecd",
-   "title": "On Matter: A Northeast Regional Ceramics & Printmaking Exhibition",
-   "venue": "The Star Store",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:00:00-05:00",
-   "last_start": "2026-12-10T17:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:00:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "On Matter: A Northeast Regional Ceramics & Printmaking Exhibition The Star Store, 715 Purchase Street Join us at the Star Store for On Matter, a regional exhibition that brings together ceramics and printmaking, both practices rooted in materials and process. This exhibition explores why making matt",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "461b72a2bfae",
-   "title": "Holiday Fun at New Bedford Community Health!",
-   "venue": "New Bedford Community Health Courtyard: 384 Acushnet Ave",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:00:00-05:00",
-   "last_start": "2026-12-10T17:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Holiday Fun at New Bedford Community Health! New Bedford Community Health Courtyard: 384 Acushnet Ave Get into the holiday spirit with New Bedford Community Health during December AHA! Night! Join us for a festive evening featuring photos with Santa, make-your-own Christmas ornaments, a hot chocolat",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
   {
    "id": "a61790e6d5b5",
    "title": "AHA! Night",
@@ -879,8 +13,8 @@
    "url": "https://ahanewbedford.org/",
    "cost": "",
    "first_start": "2026-12-10T17:00:00-05:00",
-   "last_start": "2027-02-11T17:00:00-05:00",
-   "count": 3,
+   "last_start": "2027-03-11T17:00:00-05:00",
+   "count": 4,
    "cadence": "monthly",
    "weekday": 3,
    "occurrences": [
@@ -898,559 +32,16 @@
      "start": "2027-02-11T17:00:00-05:00",
      "end": "2027-02-11T21:00:00-05:00",
      "all_day": false
+    },
+    {
+     "start": "2027-03-11T17:00:00-05:00",
+     "end": "2027-03-11T21:00:00-05:00",
+     "all_day": false
     }
    ],
    "summary": "Free arts and culture night across downtown New Bedford on the second Thursday of every month. The month's theme and programme are on ahanewbedford.org.",
    "categories": [
     "Arts"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "b4e8e101e8a0",
-   "title": "Open House, Talk and Guided Meditation",
-   "venue": "Serlingpa Meditation Center",
-   "town": "New Bedford",
-   "category": "Learn",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:30:00-05:00",
-   "last_start": "2026-12-10T17:30:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:30:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Open House, Talk and Guided Meditation Serlingpa Meditation Center 514 Pleasant St. Brief Talk & Guided Meditation on Giving at 6:00 PM Step away from the busyness of everyday life and experience the peace of Serlingpa Meditation Center. Explore our beautiful meditation room, surrounded by inspiring",
-   "categories": [
-    "Learn"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "44328bdf76cf",
-   "title": "Cool Spaces and Healthy Places",
-   "venue": "Co-Creative Center, 800 Purchase St.",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T17:30:00-05:00",
-   "last_start": "2026-12-10T17:30:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T17:30:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Cool Spaces and Healthy Places Co-Creative Center, 800 Purchase St. Join the Green Team at the Co-Creative Center for a community leadership celebration and engagement event featuring Groundwork Southcoast's Community Findings Presentation. Hear directly from the young people leading this important",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {
-    "description": "Cool Spaces and Healthy Places Co-Creative Center, 800 Purchase St. Join the Green Team at the Co-Creative Center for a community leadership celebration and engagement event featuring Groundwork Southcoast's Community Findings Presentation. Hear directly from the young people leading this important"
-   },
-   "original": {
-    "description": "Cool Spaces and Healthy Places Co-Creative Center, 800 Purchase St. Join the Green Team at the Co-Creative Center for a community leadership celebration and engagement event featuring Groundwork Southcoast's Community Findings Presentation. Hear directly from the young people leading this important "
-   },
-   "edited_by": "cmandle015@gmail.com",
-   "edited_on": "2026-11-29"
-  },
-  {
-   "id": "d1be880ee578",
-   "title": "Não Me Digas! Presents ~ Learn to play Marralhinha & Meet the Artists, Amandio & Sheila Sousa",
-   "venue": "Opp Shop Studio, 106 William St.",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Não Me Digas! Presents ~ Learn to play Marralhinha & Meet the Artists, Amandio & Sheila Sousa Opp Shop Studio, 106 William St. Learn to play the Azorean game, Marralhinha with local crafts-person Sheila Sousa who collaborates with husband Amandio Sousa to create the Marralhinha boards carried at Bus",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "d6f87e2545c6",
-   "title": "Sip and Shop- Vendor's Market",
-   "venue": "Moby Dick Brewery- 16 S. Water St.",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Sip and Shop- Vendor's Market Moby Dick Brewery- 16 S. Water St. Celebrate the season and support local businesses at the Holiday Sip & Shop at Moby Dick Brewing in downtown New Bedford. This festive shopping event features local artists and makers offering unique, handcrafted gifts, along with craf",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "84e66a0d9880",
-   "title": "Vendor Market at Harbor Hotel",
-   "venue": "New Bedford Harbor Hotel",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Vendor Market at Harbor Hotel New Bedford Harbor Hotel. 222 Union St. Shop local and discover unique handmade goods, artwork, gifts, specialty foods, and more at the Vendor Market at Harbor Hotel. Featuring talented local artists, makers, and small businesses, the market offers an opportunity to fin",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "3afdeeb776d0",
-   "title": "Follow the Carolers!- Traditional American Songs- Seaport Sessions",
-   "venue": "Beauty Union 338 Acushnet Ave",
-   "town": "Acushnet",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Follow the Carolers!- Traditional American Songs- Seaport Sessions Beauty Union 338 Acushnet Ave The Multi-Cultural Trio: Many Voices, One Community Stop by Beauty Union, a salon and collective of beauty artists in downtown New Bedford, and enjoy the sounds of the season and follow along with the Tr",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "01f687dd97e9",
-   "title": "Follow the Carolers!- Songs of Africa- Seaport Sessions",
-   "venue": "Bento's Bar and Grille",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Follow the Carolers!- Songs of Africa- Seaport Sessions Bento's Bar and Grille, 555 Pleasant St. Follow the Carolers From Bento's! Gather with friends and neighbors for an inspiring holiday musical presentation featuring the renowned music ministry of Pastor Lauri Smalls and the congregation of Unio",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "c231a49d06dd",
-   "title": "Follow The Carolers! - Puerto Rican Traditions- Seaport Sessions",
-   "venue": "Unitarian Universalist Church, 71 8th St.",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Follow The Carolers! - Puerto Rican Traditions- Seaport Sessions Unitarian Universalist Church, 71 8th St. Follow the Carolers from First Unitarian Church! Join the Puerto Rican Holiday Parranda at 6:00 pm led by Angie Vargas, The Puerto Rican Latin American Art and Culture Commitee and First Encoun",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "856e99869fe4",
-   "title": "Arts Illuminated",
-   "venue": "Steeple Playhouse, 159 William St.",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T20:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Arts Illuminated Steeple Playhouse, 159 William St. Hosted by The New Bedford Light, this free event features short, one-on-one sessions with selected creators, framed by samples of their work. Stay for our signature Afterglow reception, where you can mingle with the artists, browse works up close, ",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "d9993e826e2c",
-   "title": "Jazz with the Buttonwood Brass Band",
-   "venue": "New Bedford Harbor Hotel",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T18:00:00-05:00",
-   "last_start": "2026-12-10T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T18:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Jazz with the Buttonwood Brass Band New Bedford Harbor Hotel, 222 Union St. Enjoy some speakeasy jazz from the Buttonwood Brass Band , on every AHA! Night at the New Bedford Harbor Hotel. Ends: 8:00pm",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "8f4f66429cfe",
-   "title": "The Preacher's Wife (1996)",
-   "venue": "The Zeiterion",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "zeiterion",
-   "url": "https://zeiterion.org/events/the-preachers-wife",
-   "cost": "",
-   "first_start": "2026-12-10T19:00:00-05:00",
-   "last_start": "2026-12-10T19:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "approved",
-   "decided_by": "source trust",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "a3b19e77a5e0",
-   "title": "Free Movie at the Z- The Preacher's Wife",
-   "venue": "Zeiterion Theater-684 Purchase St.",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T19:00:00-05:00",
-   "last_start": "2026-12-10T19:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T19:00:00-05:00",
-     "end": "2026-12-10T21:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Free Movie at the Z- The Preacher's Wife Zeiterion Theater-684 Purchase St. Gather at The Z this holiday season for a delightful Christmas rom-com that will send your spirits soaring! Starring Academy Award winner Denzel Washington and multi-talented Whitney Houston in the titular role of the preach",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "a86fb21dc41f",
-   "title": "Gather Around the Fire Pit: Cross-cultural Caroling Finale",
-   "venue": "Pour Farm , 780 Purchase St.",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T19:00:00-05:00",
-   "last_start": "2026-12-10T19:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T19:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Gather Around the Fire Pit: Cross-cultural Caroling Finale Pour Farm , 780 Purchase St. Photo Credit: Josh Souza for NB Creative Gather around the fire pit at Wings Court for a festive community singalong and an opportunity to experience the German tradition of Bierstacheln at Pour Farm, where a hea",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "8a57189c0cdc",
-   "title": "AHA! Moment- Seaport Sessions- Live Music and Zines!",
-   "venue": "Aviary Books 22 William St.",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T19:00:00-05:00",
-   "last_start": "2026-12-10T19:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T19:00:00-05:00",
-     "end": "2026-12-10T21:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "AHA! Moment- Seaport Sessions- Live Music and Zines! Aviary Books 22 William St. Join Cape Cod writer and musician Michael T. Fournier , whose zine Policymaker is celebrating its 55th issue, along with touring artists Amanda Huron and Mike Andre . Through zines, storytelling, and music, these indepe",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "8a044b453d85",
-   "title": "AHA! After Dark- Bento's Karaoke Night with DJ Big Chan",
-   "venue": "Bento's Bar and Grille",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T20:00:00-05:00",
-   "last_start": "2026-12-10T20:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T20:00:00-05:00",
-     "end": "2026-12-10T22:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "AHA! After Dark- Bento's Karaoke Night with DJ Big Chan Bento's Bar and Grille, 555 Pleasant St. Step into the spotlight and sing your heart out at Karaoke Night with DJ Chan! From today's biggest hits to favorite throwback tunes, there's a song for everyone. Whether you're taking the stage or cheer",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "c05ad05cf130",
-   "title": "Neal McCarthy Trio",
-   "venue": "The Pour Farm Tavern",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T20:00:00-05:00",
-   "last_start": "2026-12-10T20:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T20:00:00-05:00",
-     "end": "2026-12-10T23:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Neal McCarthy Trio The Pour Farm Tavern, 780 Purchase St. Grab a bite or a pint and listen to Electric Blues & Rock with the Neal McCarthy Trio as they play from 8-11:30pm. Ends: 11:30 pm",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "19708b8ba512",
-   "title": "Karaoke at PLAY",
-   "venue": "PLAY Arcade",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "aha-next-aha",
-   "url": "https://ahanewbedford.org/next-aha/",
-   "cost": "",
-   "first_start": "2026-12-10T20:00:00-05:00",
-   "last_start": "2026-12-10T20:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-10T20:00:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "Karaoke at PLAY PLAY Arcade, 34 Union St. Belt out some tunes at PLAY Arcade! There's karaoke, food, fun, and games! Ends: Midnight",
-   "categories": [
-    "Nightlife"
    ],
    "approval": "approved",
    "decided_by": "mail@l3l.us",
@@ -1469,8 +60,8 @@
    "url": "https://www.playarcadenb.com/",
    "cost": "",
    "first_start": "2026-12-10T20:00:00-05:00",
-   "last_start": "2027-03-04T20:00:00-05:00",
-   "count": 13,
+   "last_start": "2027-03-11T20:00:00-05:00",
+   "count": 14,
    "cadence": "weekly",
    "weekday": 3,
    "occurrences": [
@@ -1537,6 +128,11 @@
     {
      "start": "2027-03-04T20:00:00-05:00",
      "end": "2027-03-05T00:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-03-11T20:00:00-05:00",
+     "end": "2027-03-12T00:00:00-05:00",
      "all_day": false
     }
    ],
@@ -2087,6 +683,190 @@
    ],
    "approval": "pending",
    "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "59a471eb1d08",
+   "title": "Trivia night",
+   "venue": "PLAY Arcade",
+   "town": "New Bedford",
+   "category": "Nightlife",
+   "source_id": "standing-new-bedford",
+   "url": "https://www.playarcadenb.com/",
+   "cost": "",
+   "first_start": "2026-12-16T19:00:00-05:00",
+   "last_start": "2027-03-10T19:00:00-05:00",
+   "count": 13,
+   "cadence": "weekly",
+   "weekday": 2,
+   "occurrences": [
+    {
+     "start": "2026-12-16T19:00:00-05:00",
+     "end": "2026-12-16T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2026-12-23T19:00:00-05:00",
+     "end": "2026-12-23T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2026-12-30T19:00:00-05:00",
+     "end": "2026-12-30T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-06T19:00:00-05:00",
+     "end": "2027-01-06T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-13T19:00:00-05:00",
+     "end": "2027-01-13T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-20T19:00:00-05:00",
+     "end": "2027-01-20T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-27T19:00:00-05:00",
+     "end": "2027-01-27T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-03T19:00:00-05:00",
+     "end": "2027-02-03T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-10T19:00:00-05:00",
+     "end": "2027-02-10T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-17T19:00:00-05:00",
+     "end": "2027-02-17T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-24T19:00:00-05:00",
+     "end": "2027-02-24T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-03-03T19:00:00-05:00",
+     "end": "2027-03-03T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-03-10T19:00:00-05:00",
+     "end": "2027-03-10T21:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "approved",
+   "decided_by": "mail@l3l.us",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "4c93cfea1082",
+   "title": "Trivia night",
+   "venue": "New Beige",
+   "town": "New Bedford",
+   "category": "Nightlife",
+   "source_id": "standing-new-bedford",
+   "url": "https://newbeigema.squarespace.com/",
+   "cost": "",
+   "first_start": "2026-12-16T19:00:00-05:00",
+   "last_start": "2027-03-10T19:00:00-05:00",
+   "count": 13,
+   "cadence": "weekly",
+   "weekday": 2,
+   "occurrences": [
+    {
+     "start": "2026-12-16T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2026-12-23T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2026-12-30T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-01-06T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-01-13T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-01-20T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-01-27T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-02-03T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-02-10T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-02-17T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-02-24T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-03-03T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-03-10T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    }
+   ],
+   "summary": "Themed rounds mixed with general trivia; play alone or with a team. Reservations are not required.",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "approved",
+   "decided_by": "mail@l3l.us",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -3009,6 +1789,38 @@
    "edited_on": ""
   },
   {
+   "id": "3c50cef38c67",
+   "title": "Long Dam Walk",
+   "venue": "Copicut Reservoir",
+   "town": "Fall River",
+   "category": "Active",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/long-dam-walk/",
+   "cost": "Free – $5",
+   "first_start": "2027-01-18T10:00:00-05:00",
+   "last_start": "2027-01-18T10:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-01-18T10:00:00-05:00",
+     "end": "2027-01-18T13:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "A group of DNRT volunteers and staff will lead you on a lengthy hike across the Copicut Dam and through various Reserves. This walk is approximately 6.5 miles and will take 2.5 - 3 hours. Free for DNRT members, $5 for general public. Sorry, no dogs allowed on this hike. Register here!",
+   "categories": [
+    "Active"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
    "id": "39170b00c882",
    "title": "Host Your Holiday Party at The Zeiterion",
    "venue": "The Zeiterion",
@@ -3035,6 +1847,38 @@
    ],
    "approval": "approved",
    "decided_by": "source trust",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "cb55ef4bccfc",
+   "title": "Winter Bird Walk",
+   "venue": "Ocean View Farm",
+   "town": "Dartmouth",
+   "category": "Active",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/winter-bird-walk/",
+   "cost": "Free",
+   "first_start": "2027-01-23T09:00:00-05:00",
+   "last_start": "2027-01-23T09:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-01-23T09:00:00-05:00",
+     "end": "2027-01-23T11:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Not all birds have gone south for winter (and some come to Massachusetts from further north!). Join us as we search for winter birds with Land Manager Linda Vanderveer. Registration opens December 23.",
+   "categories": [
+    "Active"
+   ],
+   "approval": "pending",
+   "decided_by": "",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -3105,6 +1949,70 @@
    "edited_on": ""
   },
   {
+   "id": "1fb4658d47ec",
+   "title": "Wednesday Night Owl Prowl",
+   "venue": "Slocum's River Reserve",
+   "town": "Dartmouth",
+   "category": "Active",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/wednesday-night-owl-prowl/",
+   "cost": "Free",
+   "first_start": "2027-01-27T19:00:00-05:00",
+   "last_start": "2027-01-27T19:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-01-27T19:00:00-05:00",
+     "end": "2027-01-27T20:30:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Land Manager Linda Vanderveer will lead a group on a night hike through Slocum's River Reserve in search of Great Horned and Screech Owls. Registration opens December 27.",
+   "categories": [
+    "Active"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "4e90eeb75d65",
+   "title": "Thursday Night Owl Prowl",
+   "venue": "Slocum's River Reserve",
+   "town": "Dartmouth",
+   "category": "Active",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/thursday-owl-prowl/",
+   "cost": "Free",
+   "first_start": "2027-01-28T19:00:00-05:00",
+   "last_start": "2027-01-28T19:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-01-28T19:00:00-05:00",
+     "end": "2027-01-28T20:30:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Our Owl Prowls are very popular, so we are hosting two! Development & Outreach Specialist Kendra Parker will lead another group on a night hike through Slocum's River Reserve. Registration opens December 27.",
+   "categories": [
+    "Active"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
    "id": "5acb4d56ad4f",
    "title": "The Princess Bride:",
    "venue": "The Zeiterion",
@@ -3169,6 +2077,38 @@
    "edited_on": ""
   },
   {
+   "id": "3a266f62aafe",
+   "title": "Lanterns (+Pizza!) for the Lunar New Year",
+   "venue": "DNRT Center @ Helfand Farm",
+   "town": "Dartmouth",
+   "category": "Seasonal",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/lanterns-pizza-for-the-lunar-new-year/",
+   "cost": "$10",
+   "first_start": "2027-02-05T17:30:00-05:00",
+   "last_start": "2027-02-05T17:30:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-02-05T17:30:00-05:00",
+     "end": "2027-02-05T19:30:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "We cannot wait to kick off our Year of the Goat scavenger hunt tomorrow. In preparation, we will be making paper lanterns and having a pizza dinner. This event is suitable for both children and adults. $10 per person. Registration opens January 5.",
+   "categories": [
+    "Seasonal"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
    "id": "0917615ad474",
    "title": "You've Still Got a Friend:",
    "venue": "The Zeiterion",
@@ -3195,6 +2135,38 @@
    ],
    "approval": "approved",
    "decided_by": "source trust",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "02593b07acba",
+   "title": "Year of the Goat Scavenger Hunt",
+   "venue": "Various Reserves",
+   "town": "Dartmouth",
+   "category": "Community",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/year-of-the-goat-scavenger-hunt/",
+   "cost": "Free",
+   "first_start": "2027-02-06T00:00:00-05:00",
+   "last_start": "2027-02-06T00:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-02-06T00:00:00-05:00",
+     "end": "2027-03-31T23:59:59-04:00",
+     "all_day": true
+    }
+   ],
+   "summary": "Wooden goats have been painted by DNRT members and volunteers and can be found at different properties February 6 through March 31, 2027. Each goat has a descriptive sheet with it letting you know its name and story. Write down the name on your scavenger sheet. Find 10 goats total OR find 6 goats at",
+   "categories": [
+    "Community"
+   ],
+   "approval": "pending",
+   "decided_by": "",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -3233,6 +2205,38 @@
    "edited_on": ""
   },
   {
+   "id": "f54e688a31cc",
+   "title": "Hikes for Tykes",
+   "venue": "",
+   "town": "Dartmouth",
+   "category": "Active",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/hikes-for-tykes/",
+   "cost": "$10",
+   "first_start": "2027-02-11T10:00:00-05:00",
+   "last_start": "2027-02-11T10:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-02-11T10:00:00-05:00",
+     "end": "2027-10-14T11:15:00-04:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Bring your little explorer as we journey through the woods! Each month we will visit a new property and have a new topic for your preschool aged explorer to learn about. All sessions include a take home activity (these take home packets cannot be guaranteed for those that sign up with less than 24 h",
+   "categories": [
+    "Active"
+   ],
+   "approval": "approved",
+   "decided_by": "mail@l3l.us",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
    "id": "bad28f902f46",
    "title": "Jazz Jam",
    "venue": "The Zeiterion",
@@ -3242,13 +2246,18 @@
    "url": "https://zeiterion.org/events/feb-jazz-jam-2027",
    "cost": "",
    "first_start": "2027-02-11T18:00:00-05:00",
-   "last_start": "2027-02-11T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
+   "last_start": "2027-03-11T18:00:00-05:00",
+   "count": 2,
+   "cadence": "monthly",
+   "weekday": 3,
    "occurrences": [
     {
      "start": "2027-02-11T18:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-03-11T18:00:00-05:00",
      "end": null,
      "all_day": false
     }
@@ -3259,6 +2268,38 @@
    ],
    "approval": "approved",
    "decided_by": "source trust",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "3d4da088d9dd",
+   "title": "Winter Walk",
+   "venue": "Frank Knowles/Little River Reserve",
+   "town": "Dartmouth",
+   "category": "Active",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/winter-walk/",
+   "cost": "Free",
+   "first_start": "2027-02-13T09:00:00-05:00",
+   "last_start": "2027-02-13T09:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-02-13T09:00:00-05:00",
+     "end": "2027-02-13T11:30:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Bundle up and let's hit the trails for a winter hike! Development & Outreach Specialist Kendra Parker will lead a group through this expansive property. This walk will be approximately 3.5 miles. Registration opens January 13.",
+   "categories": [
+    "Active"
+   ],
+   "approval": "pending",
+   "decided_by": "",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -3361,6 +2402,38 @@
    "edited_on": ""
   },
   {
+   "id": "e81930b80920",
+   "title": "Owl Pellet Dissection - School Vacation Activity",
+   "venue": "DNRT Center @ Helfand Farm",
+   "town": "Dartmouth",
+   "category": "Nightlife",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/owl-pellet-dissection-school-vacation-activity/",
+   "cost": "$10",
+   "first_start": "2027-02-17T10:00:00-05:00",
+   "last_start": "2027-02-17T10:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-02-17T10:00:00-05:00",
+     "end": "2027-02-17T11:30:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Owl pellets are the regurgitated remains of an owl's meal, including all the bones of the animals it ate. After eating, owls expel what cannot be digested as a pellet. Come to DNRT to pick apart a pellet and piece together what was for dinner. It might sound yucky, but it's a lot of fun! $10 per chi",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
    "id": "edf76b54b7be",
    "title": "Live Music: Dan Greaves",
    "venue": "Sakonnet Vineyard",
@@ -3419,6 +2492,38 @@
    ],
    "approval": "approved",
    "decided_by": "source trust",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "621307b7c46f",
+   "title": "New England Ice Harvesting Talk",
+   "venue": "North Dartmouth Public Library",
+   "town": "Dartmouth",
+   "category": "Learn",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/neice/",
+   "cost": "",
+   "first_start": "2027-02-25T18:00:00-05:00",
+   "last_start": "2027-02-25T18:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-02-25T18:00:00-05:00",
+     "end": "2027-02-25T19:30:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Join DNRT and the Dartmouth Historical Society for this illustrated talk by Jane Hennedy as she provides a crystal-clear look into a process that was once commonplace for people in past centuries. The program includes examples from regional collections on food preservation methods used prior to ice ",
+   "categories": [
+    "Learn"
+   ],
+   "approval": "pending",
+   "decided_by": "",
    "edits": {},
    "original": {},
    "edited_by": "",
