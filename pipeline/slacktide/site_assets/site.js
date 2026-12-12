@@ -132,6 +132,50 @@
     });
   }
 
+  /* The navigation's brackets. The ink pair around the current page is CSS; this moves the coral
+     pair, which rests unseen on the current page, leaves for the link under the pointer or the
+     keyboard focus, and goes back when they leave. site.css reads what is set here: --nav-x and
+     --nav-w (the link's offset and width in the row), .is-away while the pair is out, .is-set to
+     place it without travel, .is-live once this has taken over from the stylesheet's own hover. */
+  var nav = document.querySelector(".tabs");
+  if (nav) {
+    var navHome = nav.querySelector('.tab[aria-current="page"]');
+    var navTimer = 0;
+    var navFind = function (state) { try { return nav.querySelector(".tab:" + state); } catch (e) { return null; } };
+    var navPlace = function (link) {
+      nav.style.setProperty("--nav-x", link.offsetLeft + "px");
+      nav.style.setProperty("--nav-w", link.offsetWidth + "px");
+    };
+    var navPoint = function (link) {
+      var to = link || navHome;
+      window.clearTimeout(navTimer);
+      if (!to) { nav.classList.remove("is-away"); return; }
+      if (!nav.classList.contains("is-away")) {
+        /* Setting out: start from the current page as it is laid out now (a font may have arrived
+           since the last time), or appear in place on a page that has no current link. */
+        nav.classList.add("is-set");
+        navPlace(navHome || to);
+        void nav.offsetWidth;
+        nav.classList.remove("is-set");
+      }
+      navPlace(to);
+      if (to === navHome) nav.classList.remove("is-away"); else nav.classList.add("is-away");
+    };
+    Array.prototype.forEach.call(nav.querySelectorAll(".tab"), function (link) {
+      link.addEventListener("mouseenter", function () { navPoint(link); });
+      /* A moment's grace on leaving, so crossing the gap to the next word is one journey, not two. */
+      link.addEventListener("mouseleave", function () {
+        window.clearTimeout(navTimer);
+        navTimer = window.setTimeout(function () { navPoint(navFind("focus-visible")); }, 90);
+      });
+      link.addEventListener("focus", function () { navPoint(link); });
+      link.addEventListener("blur", function () { navPoint(navFind("hover")); });
+    });
+    /* Back and Forward can revive the page as it was left, the pair still out on the link clicked. */
+    window.addEventListener("pageshow", function (e) { if (e.persisted) navPoint(navFind("focus-visible")); });
+    nav.classList.add("is-live");
+  }
+
   /* The form posts to a Google Form when one is configured (data-action), else it opens the
      visitor's email client with the details filled in. The hidden "website" field catches bots. */
   function formData(form) {

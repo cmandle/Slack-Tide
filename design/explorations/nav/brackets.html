@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Slack Tide: brackets, five ways</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@800&text=sackidem&display=swap">
+<link rel="stylesheet" href="../../tokens.css">
+<style>
+/* Brackets, five ways, 12 December 2026: option 11 of index.html taken further.
+   Nothing here is read by the site build. The frame and header are copied from index.html;
+   the rules that differ per version are .na to .ne. Click an item to make it the current page. */
+:root { --inset: 48px; --pad: 64px; --ease: cubic-bezier(.3, 1.25, .5, 1); }
+body.phone { --inset: 20px; --pad: 26px; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--st-canvas); color: var(--st-ink); font: 500 14px/1.45 var(--st-font-sans); -webkit-font-smoothing: antialiased; }
+.page { max-width: 1232px; margin: 0 auto; padding: 28px 16px 96px; }
+.intro h1 { font: 800 34px/1.05 var(--st-font-sans); letter-spacing: -.03em; margin: 0 0 10px; }
+.intro p { max-width: 68ch; margin: 0 0 8px; }
+.intro a { color: var(--st-ink); }
+.mono { font: 500 11px/1.4 var(--st-font-mono); letter-spacing: .1em; text-transform: uppercase; }
+.bar { position: sticky; top: 0; z-index: 30; display: flex; gap: 12px; align-items: center; padding: 10px 0; background: var(--st-canvas); border-bottom: 1px solid var(--st-ink); margin-top: 16px; }
+.bar button { font: 400 12px/1 var(--st-font-mono); color: var(--st-ink); background: var(--st-paper); border: 1px solid var(--st-ink); padding: 9px 12px; cursor: pointer; margin-left: -13px; }
+.bar button:first-of-type { margin-left: 0; }
+.bar button[aria-pressed="true"] { background: var(--st-yellow); }
+.bar .jump { margin-left: auto; display: flex; flex-wrap: wrap; gap: 2px; }
+.bar .jump a { font: 400 11px/1 var(--st-font-mono); color: var(--st-ink); text-decoration: none; padding: 6px 5px; }
+.bar .jump a:hover { background: var(--st-yellow); }
+.opt { margin-top: 44px; scroll-margin-top: 64px; }
+.opt-meta { display: grid; grid-template-columns: auto 1fr; gap: 2px 14px; margin: 0 0 12px; max-width: 900px; }
+.opt-meta .num { grid-row: span 2; font: 800 34px/1 var(--st-font-sans); letter-spacing: -.03em; background: var(--st-yellow); padding: 6px 10px; align-self: start; }
+.opt-meta h2 { font: 800 20px/1.2 var(--st-font-sans); letter-spacing: -.02em; margin: 0; }
+.opt-meta p { margin: 0; max-width: 78ch; }
+
+/* The frame, as on the site */
+.frame { position: relative; max-width: 1200px; margin: 0 auto; border: 2px solid var(--st-ink); border-bottom: 0; border-radius: 24px 24px 0 0; overflow: hidden;
+  background-color: var(--st-paper);
+  background-image: linear-gradient(var(--st-grid) 1px, transparent 1px), linear-gradient(90deg, var(--st-grid) 1px, transparent 1px);
+  background-size: 28px 28px; }
+body.phone .frame { max-width: 390px; border-radius: 20px 20px 0 0; }
+.frame::before, .frame::after { content: ""; position: absolute; top: 0; bottom: 0; width: 2px; background: var(--st-margin); z-index: 5; pointer-events: none; }
+.frame::before { left: calc(var(--inset) - 2px); }
+.frame::after { right: calc(var(--inset) - 2px); }
+.head { display: flex; align-items: stretch; position: relative; padding-left: calc(var(--inset) - 2px); border-bottom: 2px solid var(--st-rule); }
+.wordmark { display: flex; align-items: center; flex: 0 0 auto; padding: 6px 14px; background: var(--st-yellow); }
+.logo { display: block; height: 64px; width: auto; aspect-ratio: 270 / 169; }
+body.phone .logo { height: 46px; }
+.logo-text, .logo-staff { fill: var(--st-ink); }
+.logo-water { fill: var(--st-blue); }
+.logo-bar { fill: var(--st-coral); }
+.logo-marks { stroke: var(--st-yellow); stroke-width: 2.1; }
+.stub { padding: 20px var(--pad) 0; height: 196px; overflow: hidden; -webkit-mask-image: linear-gradient(#000 55%, transparent); mask-image: linear-gradient(#000 55%, transparent); }
+.stub .mono { line-height: 28px; }
+.stub h3 { font: 800 46px/48px var(--st-font-sans); letter-spacing: -.03em; margin: 0 0 16px; }
+body.phone .stub h3 { font-size: 28px; line-height: 28px; }
+.tiles { display: flex; gap: 8px; }
+.tiles span { flex: 1 1 0; height: 66px; border: 1px solid var(--st-ink); background: var(--st-paper); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; font: 400 9px/1 var(--st-font-mono); letter-spacing: .04em; text-transform: uppercase; }
+.tiles b { width: 18px; height: 18px; border: 1.5px solid var(--st-ink); }
+.tiles span:first-child { background: var(--st-yellow); }
+body.phone .tiles span:nth-child(n+5) { display: none; }
+
+/* Shared nav scaffolding */
+.nav { flex: 1 1 auto; min-width: 0; display: flex; justify-content: flex-end; align-items: center; padding: 0 var(--pad) 0 8px; position: relative; }
+.nav a { position: relative; isolation: isolate; flex: 0 0 auto; display: flex; align-items: center; justify-content: center; color: var(--st-ink); text-decoration: none; white-space: nowrap; cursor: pointer; }
+.nav a:focus-visible { outline: 2px solid var(--st-ink); outline-offset: 2px; }
+.s { display: none; }
+body.phone .l { display: none; }
+body.phone .s { display: inline; }
+
+/* The travelling pair. One element draws both brackets (two stems, four arms, all gradients), so
+   the pair can change width as it travels. The script gives it --x and --w: where the item under
+   the pointer (or the current page) starts and how wide it is. The pair is the focus indicator. */
+.bn { --c: var(--st-ink); --t: 2px; --arm: 8px; --h: 32px; }
+.bn::before, .bn::after {
+  content: ""; position: absolute; left: 0; top: 50%; height: var(--h); margin-top: calc(var(--h) / -2);
+  width: var(--w, 0px); transform: translateX(var(--x, 0px)); pointer-events: none;
+  background:
+    linear-gradient(var(--c), var(--c)) left top / var(--arm) var(--t) no-repeat,
+    linear-gradient(var(--c), var(--c)) left bottom / var(--arm) var(--t) no-repeat,
+    linear-gradient(var(--c), var(--c)) right top / var(--arm) var(--t) no-repeat,
+    linear-gradient(var(--c), var(--c)) right bottom / var(--arm) var(--t) no-repeat,
+    linear-gradient(var(--c), var(--c)) left top / var(--t) 100% no-repeat,
+    linear-gradient(var(--c), var(--c)) right top / var(--t) 100% no-repeat;
+  transition: transform .38s var(--ease), width .38s var(--ease), opacity .2s;
+}
+.bn::after { content: none; }
+.bn a:focus-visible { outline: none; }
+body.settling .bn::before, body.settling .bn::after { transition: none !important; }
+
+/* 11. As first shown */
+.n11 { gap: 10px; }
+.n11 a { font: 400 13px/1 var(--st-font-mono); padding: 9px 14px; text-transform: lowercase; }
+.n11 a[aria-current] { font-weight: 500; }
+body.phone .n11 { gap: 0; }
+body.phone .n11 a { font-size: 11px; padding: 9px 8px; }
+
+/* 11a. Home and away: the ink pair stays on the current page, a coral pair goes with the pointer */
+.na { gap: 10px; }
+.na a { font: 400 13px/1 var(--st-font-mono); padding: 9px 14px; text-transform: lowercase; }
+.na a[aria-current] { font-weight: 500; }
+.na::before { width: var(--hw, 0px); transform: translateX(var(--hx, 0px)); }
+.na::after { content: ""; --c: var(--st-coral); opacity: 0; transition: transform .38s var(--ease), width .38s var(--ease), opacity .2s .3s; }
+.na.away::after { opacity: 1; transition-delay: 0s; }
+.na.t15 { --t: 1.5px; }   /* the weight of the swatch outlines */
+.na.t1 { --t: 1px; }      /* the weight of every ink outline: tiles, cards, buttons */
+body.phone .na { gap: 0; }
+body.phone .na a { font-size: 11px; padding: 9px 8px; }
+
+/* 11b. Yellow between: heavier brackets around a yellow block, the words in the heading face */
+.nb { --t: 3px; --arm: 10px; --h: 44px; gap: 2px; }
+.nb::before { background-color: var(--st-yellow); }
+.nb a { font: 700 16px/1 var(--st-font-sans); padding: 0 22px; height: 44px; }
+body.phone .nb { --t: 2.5px; --arm: 7px; --h: 34px; gap: 0; }
+body.phone .nb a { font-size: 12px; padding: 0 9px; height: 34px; }
+
+/* 11c. Opening, with a note: every word has its own pair, closed up behind it. They spring apart
+   on hover and stay apart on the current page, and a short note unfolds between them. */
+.nc { gap: 10px; }
+.nc a { font: 400 13px/1 var(--st-font-mono); padding: 0 16px; height: 32px; text-transform: lowercase; }
+.nc a[aria-current] { font-weight: 500; }
+.nc a::before, .nc a::after { content: ""; position: absolute; top: 0; bottom: 0; width: 8px; border: 2px solid var(--st-coral); opacity: 0; transition: left .42s var(--ease), right .42s var(--ease), opacity .2s; }
+.nc a::before { border-right: 0; left: calc(50% - 9px); }
+.nc a::after { border-left: 0; right: calc(50% - 9px); }
+.nc a:hover::before, .nc a:focus-visible::before, .nc a[aria-current]::before { left: 0; opacity: 1; }
+.nc a:hover::after, .nc a:focus-visible::after, .nc a[aria-current]::after { right: 0; opacity: 1; }
+.nc a[aria-current]::before, .nc a[aria-current]::after { border-color: var(--st-ink); }
+.nc a:focus-visible { outline: none; }
+.nc .note { display: block; max-width: 0; margin-left: 0; overflow: hidden; opacity: 0; font-weight: 400; font-size: 11px; transition: max-width .45s cubic-bezier(.3, 1, .4, 1), margin .45s cubic-bezier(.3, 1, .4, 1), opacity .3s; }
+.nc .note::before { content: "\00b7"; margin-right: 8px; }
+.nc a:hover .note, .nc a:focus-visible .note, .nc a[aria-current] .note { max-width: 130px; margin-left: 8px; opacity: 1; }
+.nc:hover a[aria-current]:not(:hover) .note { max-width: 0; margin-left: 0; opacity: 0; }
+body.phone .nc { gap: 0; }
+body.phone .nc a { font-size: 11px; padding: 0 10px; }
+body.phone .nc .note { display: none; }
+
+/* 11d. Corner marks: the brackets reduced to four corners, on the small capitals of the labels */
+.nd { --t: 2px; --arm: 9px; --h: 38px; gap: 6px; }
+.nd::before { background:
+    linear-gradient(var(--c), var(--c)) left top / var(--arm) var(--t) no-repeat,
+    linear-gradient(var(--c), var(--c)) left top / var(--t) var(--arm) no-repeat,
+    linear-gradient(var(--c), var(--c)) right top / var(--arm) var(--t) no-repeat,
+    linear-gradient(var(--c), var(--c)) right top / var(--t) var(--arm) no-repeat,
+    linear-gradient(var(--c), var(--c)) left bottom / var(--arm) var(--t) no-repeat,
+    linear-gradient(var(--c), var(--c)) left bottom / var(--t) var(--arm) no-repeat,
+    linear-gradient(var(--c), var(--c)) right bottom / var(--arm) var(--t) no-repeat,
+    linear-gradient(var(--c), var(--c)) right bottom / var(--t) var(--arm) no-repeat; }
+.nd a { font: 500 12px/1 var(--st-font-mono); letter-spacing: .06em; text-transform: uppercase; padding: 0 18px; height: 38px; }
+body.phone .nd { --arm: 6px; --h: 30px; gap: 0; }
+body.phone .nd a { font-size: 10px; padding: 0 9px; height: 30px; }
+
+/* 11e. Staff brackets: the pair stands on the rule at nearly the header's height, in the weight
+   of the logo's tide staff and with its gauge marks cut into both stems */
+.ne { align-items: stretch; --t: 5px; --arm: 14px; }
+.ne::before { top: 10px; bottom: 0; height: auto; margin-top: 0; background:
+    repeating-linear-gradient(to bottom, transparent 0 7px, var(--st-paper) 7px 9px) left center / 3px calc(100% - 26px) no-repeat,
+    repeating-linear-gradient(to bottom, transparent 0 7px, var(--st-paper) 7px 9px) right center / 3px calc(100% - 26px) no-repeat,
+    linear-gradient(var(--c), var(--c)) left top / var(--arm) var(--t) no-repeat,
+    linear-gradient(var(--c), var(--c)) left bottom / var(--arm) var(--t) no-repeat,
+    linear-gradient(var(--c), var(--c)) right top / var(--arm) var(--t) no-repeat,
+    linear-gradient(var(--c), var(--c)) right bottom / var(--arm) var(--t) no-repeat,
+    linear-gradient(var(--c), var(--c)) left top / var(--t) 100% no-repeat,
+    linear-gradient(var(--c), var(--c)) right top / var(--t) 100% no-repeat; }
+.ne a { font: 800 17px/1 var(--st-font-sans); letter-spacing: -.02em; padding: 10px 26px 0; }
+body.phone .ne { --t: 4px; --arm: 9px; }
+body.phone .ne::before { top: 8px; }
+body.phone .ne a { font-size: 12px; padding: 8px 8px 0; letter-spacing: -.01em; }
+
+@media (prefers-reduced-motion: reduce) { * { transition-duration: .01s !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="intro">
+    <p class="mono">Design exploration, 12 December 2026</p>
+    <h1>Brackets, five ways</h1>
+    <p>Option 11 of the <a href="index.html">navigation options</a>, taken further. The first header below is that option as it was shown; 11a to 11e each change one thing about it: how many pairs there are, what is between them, whether they travel or open, how much of a bracket is drawn, and how tall it stands. 11a is shown three times, with its brackets drawn at 2, 1.5 and 1 px.</p>
+    <p>Everything is live: hover, use the Tab key, and click an item to make it the current page. The notes in 11c use today's real counts (73 listings, 4 groups) but their wording is a placeholder.</p>
+  </div>
+  <div class="bar">
+    <span class="mono">Width</span>
+    <button type="button" id="w-desktop" aria-pressed="true">Desktop</button>
+    <button type="button" id="w-phone" aria-pressed="false">Phone</button>
+    <nav class="jump" id="jump" aria-label="Versions"></nav>
+  </div>
+  <div id="opts"></div>
+</div>
+
+<script>
+const LOGO = '<svg class="logo" viewBox="-63 -78 270 169" role="img" aria-label="Slack Tide"><g font-family="Inter, Arial, sans-serif" font-weight="800" font-size="100" letter-spacing="-2" class="logo-text"><text x="-2.5" y="0" text-anchor="end">s</text><text x="16" y="0">ack</text><text x="26.5" y="88.6">i</text><text x="52.82" y="88.6">de</text></g><rect class="logo-staff" x="0" y="-75.6" width="14.5" height="164.2"/><rect class="logo-water" x="0" y="53.53" width="14.5" height="35.07"/><path class="logo-marks" d="M0 -61.92h5.51M0 -48.23h8.70M0 -34.55h5.51M0 -20.87h8.70M0 -7.18h5.51M0 6.50h8.70M0 20.18h5.51M0 33.87h8.70" fill="none"/><rect class="logo-bar" x="-13" y="48.28" width="42.5" height="10.5"/></svg>';
+
+const ITEMS = [
+  { l: "Events", s: "Events", note: "73 listed" },
+  { l: "Groups", s: "Groups", note: "4 that meet" },
+  { l: "About", s: "About", note: "who we are" },
+  { l: "Add an event", s: "Add", note: "it is free" },
+];
+const lab = it => `<span class="l">${it.l}</span><span class="s">${it.s}</span>`;
+
+const OPTIONS = [
+  { id: "11", cls: "n11 bn", travel: true, name: "As first shown", note: "Lower-case mono words and one pair of square brackets that travels to the word under the pointer and home again. Its weakness: while the pair is away, nothing marks the page you are on." },
+  { id: "11a", cls: "na bn", travel: true, name: "Home and away", note: "Two pairs. The ink pair never leaves the current page; a coral pair slips out from under it to follow the pointer, and slips back under when the pointer goes. Ink is where you are, coral is where you are pointing. Otherwise as quiet as the first. The brackets are 2 px lines, as in the first." },
+  { id: "11a-15", num: "11a", jump: "1.5px", cls: "na t15 bn", travel: true, name: "Home and away, 1.5 px line", note: "The same in every other respect, with both pairs drawn at 1.5 px: the weight of the category swatch outlines." },
+  { id: "11a-1", num: "11a", jump: "1px", cls: "na t1 bn", travel: true, name: "Home and away, 1 px line", note: "The same again at 1 px, the weight of every ink outline on the page: the tiles, the cards, the List, Calendar and Map buttons." },
+  { id: "11b", cls: "nb bn", travel: true, name: "Yellow between", note: "The loud one. Heavier brackets with the logo's yellow held between them, and the words in the heading face. It is the yellow slider of option 2 given edges, so it reads as a selection even at a glance." },
+  { id: "11c", cls: "nc", name: "Opening, with a note", note: "Nothing travels. Every word has its own pair closed up behind it; they spring apart on hover and stay apart on the current page, and a few words unfold between them: a count for Events and Groups, a phrase for the others. The neighbours shuffle along to make room. On the phone the note is left out.", item: it => `<span class="w">${lab(it)}</span><span class="note">${it.note}</span>` },
+  { id: "11d", cls: "nd bn", travel: true, name: "Corner marks", note: "The brackets cut down to four corners, like the crop marks on a proof, around the small mono capitals the site uses for every label. The lightest drawing of the five, and the one closest to the graph paper." },
+  { id: "11e", cls: "ne bn", travel: true, name: "Staff brackets", note: "The pair stands on the header's rule at almost the header's full height, drawn at the weight of the logo's tide staff with its gauge marks cut into both stems, so the current page is held between two staffs. The word is set in the heading face at its heaviest." },
+];
+
+const TILES = [["All", "#FFEF6B"], ["Nightlife", "#FF6B6C"], ["Active", "#6CCB77"], ["Arts", "#86B2CB"], ["Learn", "#C9A7E3"], ["Seasonal", "#FFA657"], ["Fundraisers", "#FFEF6B"], ["Community", "#B8C7D1"]];
+const stub = `<div class="stub"><p class="mono">Saturday 12 December</p><h3>Today</h3><div class="tiles">${TILES.map(([t, c]) => `<span><b style="background:${c}"></b>${t}</span>`).join("")}</div></div>`;
+
+document.getElementById("opts").innerHTML = OPTIONS.map(o => `
+<section class="opt" id="o${o.id}">
+  <div class="opt-meta"><span class="num">${o.num || o.id}</span><h2>${o.name}</h2><p>${o.note}</p></div>
+  <div class="frame"><header class="head"><a class="wordmark" href="#o${o.id}" aria-label="Slack Tide, home">${LOGO}</a>
+    <nav class="nav ${o.cls}" aria-label="Sections, version ${o.id}"${o.travel ? " data-travel" : ""}>${ITEMS.map((it, i) =>
+      `<a href="#"${i === 0 ? ' aria-current="page"' : ""}>${(o.item || lab)(it)}</a>`).join("")}</nav></header>${stub}</div>
+</section>`).join("");
+document.getElementById("jump").innerHTML = OPTIONS.map(o => `<a href="#o${o.id}" title="${o.name}">${o.jump || o.id}</a>`).join("");
+
+// --x and --w are the pair that follows the pointer; --hx and --hw (11a) are the pair that stays home.
+const current = nav => nav.querySelector("[aria-current]");
+function place(nav, a, home) {
+  nav.style.setProperty(home ? "--hx" : "--x", a.offsetLeft + "px");
+  nav.style.setProperty(home ? "--hw" : "--w", a.offsetWidth + "px");
+}
+function point(nav, a) {
+  place(nav, a);
+  nav.classList.toggle("away", a !== current(nav));
+}
+function layout() {
+  document.body.classList.add("settling");   // no travel while the page is being laid out
+  document.querySelectorAll("[data-travel]").forEach(nav => { place(nav, current(nav), true); point(nav, current(nav)); });
+  requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.remove("settling")));
+}
+document.querySelectorAll(".nav").forEach(nav => {
+  const travels = nav.dataset.travel !== undefined;
+  nav.addEventListener("click", e => {
+    const a = e.target.closest("a"); if (!a) return;
+    e.preventDefault();
+    nav.querySelectorAll("a").forEach(x => x.removeAttribute("aria-current"));
+    a.setAttribute("aria-current", "page");
+    if (travels) { place(nav, a, true); point(nav, a); }
+  });
+  if (!travels) return;
+  nav.addEventListener("mouseover", e => { const a = e.target.closest("a"); if (a) point(nav, a); });
+  nav.addEventListener("focusin", e => { const a = e.target.closest("a"); if (a) point(nav, a); });
+  nav.addEventListener("mouseleave", () => point(nav, current(nav)));
+  nav.addEventListener("focusout", () => point(nav, current(nav)));
+});
+function setWidth(phone) {
+  document.body.classList.toggle("phone", phone);
+  document.getElementById("w-phone").setAttribute("aria-pressed", phone);
+  document.getElementById("w-desktop").setAttribute("aria-pressed", !phone);
+  layout();
+}
+document.getElementById("w-phone").onclick = () => setWidth(true);
+document.getElementById("w-desktop").onclick = () => setWidth(false);
+document.querySelectorAll(".wordmark").forEach(w => w.addEventListener("click", e => e.preventDefault()));
+addEventListener("resize", layout);
+setWidth(innerWidth < 700 || new URLSearchParams(location.search).has("phone"));
+document.fonts && document.fonts.ready.then(layout);
+// Anything that moves the items without resizing the window (a late font, a scrollbar) needs the same.
+if (window.ResizeObserver) {
+  let queued = 0;
+  const ro = new ResizeObserver(() => { cancelAnimationFrame(queued); queued = requestAnimationFrame(layout); });
+  document.querySelectorAll("[data-travel], [data-travel] a").forEach(el => ro.observe(el));
+}
+// The versions are written by this script, so a link to one (#o11c) has to be followed by hand.
+if (location.hash.length > 1) { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
+</script>
+</body>
+</html>

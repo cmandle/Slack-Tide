@@ -8,7 +8,7 @@ Mood boards: analog and retro details with flat primary colours. The direct refe
 
 ## Structure
 
-Two sections, equal in the navigation: **Events** and **Groups & meetups** (named "Community groups & meetups" until 22 November 2026; the canvas artboards still carry the long name). They are tabs. (Volunteer opportunities was a third tab until 8 November 2026, when it was removed; volunteer events list under Community.) Events is the landing section. Calendar and Map are views of Events, reached from controls inside the section, not top-level navigation. Groups is a directory. Only the Events section is designed so far.
+Two sections, equal in the navigation: **Events** and **Groups & meetups** (named "Community groups & meetups" until 22 November 2026; the canvas artboards still carry the long name). They are tabs (drawn as folder tabs until 12 December 2026, as bracketed words since; see Section navigation). (Volunteer opportunities was a third tab until 8 November 2026, when it was removed; volunteer events list under Community.) Events is the landing section. Calendar and Map are views of Events, reached from controls inside the section, not top-level navigation. Groups is a directory. Only the Events section is designed so far.
 
 Phase 1 scope on every page: listings, filters, the provenance line, the report link, the organiser call to action. No accounts, no going or saved markers, no calendar subscription, no ratings, no comments.
 
@@ -24,13 +24,18 @@ Phase 1 scope on every page: listings, filters, the provenance line, the report 
 - The wordmark is the words "Slack Tide" alone, Bricolage Grotesque 800, on a yellow block with no outline. The block's left edge registers on the left margin line; its top edge sits against the frame border, below the rounded corner. No mark or icon beside the words.
 - The header's bottom edge is a 2 px rule in `--st-rule`, drawn in front of the header content, full frame width.
 - Phone header: wordmark block left, a 44 px square search button (1 px ink outline) at right, set 12 px inboard of the right margin line.
-- Desktop header is 81 px tall and holds the wordmark block and the three section tabs. Search and the organiser call to action are not in the desktop header (removed in review); see Open items.
+- Desktop header is 81 px tall and holds the wordmark block and the section navigation. Search and the organiser call to action are not in the desktop header (removed in review); see Open items.
 
-## Section tabs
+## Section navigation
 
-- Rounded tops only (10 px phone, 12 px desktop), 1.5 px outline in `--st-rule`, square bottoms that sit on the blue rule. All three tabs have their bottoms on the rule.
-- Active tab: `--st-green` fill, no bottom border. Inactive: `--st-paper` fill. Ink text, Bricolage Grotesque 700.
-- On the phone the tabs sit in their own row under the header, on a second 2 px blue rule that spans margin line to margin line.
+Since 12 December 2026. Until then these were folder tabs (rounded tops, a 1.5 px blue outline, a green fill on the active one, Bricolage Grotesque 700), which the editors found out of keeping with a page of square ink outlines and yellow blocks. The markup and the class names (`.tabs`, `.tab`) still say tabs.
+
+- Four words: Events, Groups, About, Add an event ("Add" on the phone). Set lower case in IBM Plex Mono 400 with CSS `text-transform` (`--st-tab-phone` 11 px, `--st-tab-desktop` 13 px), right justified in the header and centred on its height. The current page's word is 500.
+- The current page stands between a pair of square brackets in ink: 1.5 px lines (`--st-border-tab`), 32 px tall, 8 px arms.
+- A second pair in `--st-coral` rests unseen on the current page. It leaves from under the ink pair to follow the pointer or the keyboard focus, widening or narrowing to fit the word (0.38 s, a slight overshoot), and travels back and fades when they go. Ink is where you are, coral is where you are pointing. Keyboard focus also underlines the word in ink, because coral on paper is too faint to be the only sign.
+- With reduced motion the coral pair appears on the word without travelling. Without JavaScript the ink pair is still there (it is CSS on the current link) and a coral pair stands on the hovered word.
+- No fill, no box and no rounded corner: the frame is the only rounded thing left on the page.
+- Chosen from thirteen options, then five versions of the brackets, then three line weights, all in `design/explorations/nav/` (this is 11a at 1.5 px).
 
 ## Controls (Events section)
 
@@ -78,7 +83,7 @@ Data: NOAA CO-OPS tide predictions for a station configured per town (default Ne
 
 Since 29 November 2026 the organiser call to action is the tab "Add an event", beside a tab "About" (a short description of the site); the tab row is Events, Groups (the page heading too), About, Add an event. The yellow block below the list and the pop-up form it opened are gone. The same day the controls moved to the top of the three Events views, above the heading: the town select, the category tiles, then the view switch under the tiles, left aligned, as three buttons: List (the Today page), Calendar and Map, the current one pressed in. The town and the category carry from one view to the next. On the calendar the month heading follows the controls, with the month stepper beside it: two joined 36 px square arrow buttons, the unavailable direction greyed; the stickers give up their place to it on the phone.
 
-Also 29 November 2026: the header is one line at every width. The tabs stand on the same blue rule as the logo block, to its right, right justified; there is no second rule and no tab row of their own. On the phone they are set small (11 px, the last one reading "Add") so the four fit beside the logo down to 360 px, and scroll below that. The tide panel is off the Today page and parked (`SHOW_TIDE` in `build.py` restores it) because the tide moved into the logo. The wordmark is now a drawn logo (explorations and the reasoning in `design/explorations/logo/`, option 6b with behaviour D): slack over tide in Inter Extra Bold on the yellow block, one long ink staff as the l of slack and the stem of the t of tide, foot marks cut in the block's yellow, the water in `--st-blue` at the New Bedford Harbor level of the moment, and the t's crossbar in `--st-coral`. The crossbar rides the water at the lowest tides and rests at a t's normal height from about 1.2 ft up. 46 px tall on the phone, 63 px in the 81 px desktop header. This replaces the statements below that the wordmark is words alone in Bricolage Grotesque and that the staff does not appear beside it.
+Also 29 November 2026: the header is one line at every width. The tabs stand on the same blue rule as the logo block, to its right, right justified; there is no second rule and no tab row of their own. On the phone they are set small (11 px, the last one reading "Add") so the four fit beside the logo down to 360 px, and scroll below that. (Since 12 December 2026 they are bracketed words centred on the header's height rather than tabs standing on the rule, and they fit down to 320 px; see Section navigation.) The tide panel is off the Today page and parked (`SHOW_TIDE` in `build.py` restores it) because the tide moved into the logo. The wordmark is now a drawn logo (explorations and the reasoning in `design/explorations/logo/`, option 6b with behaviour D): slack over tide in Inter Extra Bold on the yellow block, one long ink staff as the l of slack and the stem of the t of tide, foot marks cut in the block's yellow, the water in `--st-blue` at the New Bedford Harbor level of the moment, and the t's crossbar in `--st-coral`. The crossbar rides the water at the lowest tides and rests at a t's normal height from about 1.2 ft up. 46 px tall on the phone, 63 px in the 81 px desktop header. This replaces the statements below that the wordmark is words alone in Bricolage Grotesque and that the staff does not appear beside it.
 
 Phone, as first drawn: "Add your event" as a full-width 48 px yellow block with ink text and no outline, below the week-ahead list. Footer: two mono lines, "Every listing is read by a person before it lands here." and "Spotted something wrong? Let us know" (link).
 
@@ -86,8 +91,8 @@ Desktop: footer inside the frame above a 2 px blue rule, with the provenance sen
 
 ## Type
 
-- Bricolage Grotesque 700 and 800 for the wordmark, headings, tab labels, card and row titles, buttons (chosen 29 November 2026 from the seven pairings in `design/explorations/type/`; Archivo 700 and 900 until then). It is loaded with its optical size axis (`opsz` 12 to 96), so the page heading and the wordmark take the display cut with its thin horizontal curves and tapered joins, and titles at card size fall back to the text cut. The page heading, the wordmark and dialog headings are tracked at `--st-letterspacing-display` (-0.03em) with a line height of about 1.05. The canvas artboards still show Archivo until the next reissue.
-- IBM Plex Mono 400 and 500 for dates, times, places, prices, labels, controls, section headings, footer.
+- Bricolage Grotesque 700 and 800 for the wordmark, headings, card and row titles, buttons (chosen 29 November 2026 from the seven pairings in `design/explorations/type/`; Archivo 700 and 900 until then). It is loaded with its optical size axis (`opsz` 12 to 96), so the page heading and the wordmark take the display cut with its thin horizontal curves and tapered joins, and titles at card size fall back to the text cut. The page heading, the wordmark and dialog headings are tracked at `--st-letterspacing-display` (-0.03em) with a line height of about 1.05. The canvas artboards still show Archivo until the next reissue.
+- IBM Plex Mono 400 and 500 for dates, times, places, prices, labels, controls, section headings, footer, and since 12 December 2026 the section navigation.
 - Both from Google Fonts. Load with `display=swap`. Uppercase is applied with CSS `text-transform` on mono labels; source copy stays sentence case per the repository convention.
 - Sizes are in `design/tokens.css`.
 
@@ -98,9 +103,9 @@ All text is ink `#1A1A1A` on every fill; no white text anywhere. Contrast of ink
 ## Line weights and corners
 
 - 2 px: outer frame (ink), header and footer rules (blue), week-ahead heading underline (ink).
-- 1.5 px: tab outlines (blue), margin lines on the phone, swatch outlines.
+- 1.5 px: the navigation brackets (ink and coral), margin lines on the phone, swatch outlines.
 - 1 px: all controls, all cards and their internal dividers (the week card's date cell and category band have no inner edge).
-- Rounded: frame corners and tab tops only. Everything else is square. No rotation, no dashed rules, no drop shadows.
+- Rounded: frame corners only. Everything else is square. No rotation, no dashed rules, no drop shadows.
 
 ## Copy
 
