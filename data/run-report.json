@@ -2,47 +2,47 @@
  "sources": {
   "explore-new-bedford": {
    "rows": 148,
-   "seconds": 4.38
+   "seconds": 3.8
   },
   "viva-fall-river": {
-   "rows": 209,
-   "seconds": 16.17
+   "rows": 210,
+   "seconds": 14.63
   },
   "dnrt": {
    "rows": 13,
-   "seconds": 0.36
+   "seconds": 0.26
   },
   "zeiterion": {
    "rows": 26,
-   "seconds": 0.35
+   "seconds": 0.36
   },
   "buzzards-bay-coalition": {
    "rows": 6,
-   "seconds": 5.91
+   "seconds": 6.87
   },
   "aha-next-aha": {
    "rows": 0,
-   "seconds": 0.51
+   "seconds": 0.43
   },
   "cisco-live-music": {
-   "rows": 8,
-   "seconds": 0.16
+   "rows": 7,
+   "seconds": 0.24
   },
   "south-coast-places-for-people": {
    "rows": 2,
-   "seconds": 0.23
+   "seconds": 0.46
   },
   "south-coast-girls-walk": {
    "rows": 2,
-   "seconds": 0.34
+   "seconds": 0.43
   },
   "hatch-street-studios": {
    "rows": 1,
-   "seconds": 0.31
+   "seconds": 0.38
   },
   "sakonnet-vineyard": {
    "rows": 12,
-   "seconds": 0.28
+   "seconds": 0.35
   },
   "standing-new-bedford": {
    "rows": 61,
@@ -50,15 +50,15 @@
   }
  },
  "errors": {},
- "primary_rows": 131,
+ "primary_rows": 130,
  "dropped": {},
- "series": 71,
+ "series": 70,
  "approval": {
-  "approved": 71
+  "approved": 70
  },
  "by_town": {
-  "New Bedford": 39,
   "Little Compton": 11,
+  "New Bedford": 38,
   "": 2,
   "Mattapoisett": 1,
   "Dartmouth": 12,
@@ -69,7 +69,7 @@
   "Fall River": 1
  },
  "by_category": {
-  "Nightlife": 23,
+  "Nightlife": 22,
   "Seasonal": 9,
   "Active": 14,
   "Arts": 20,
@@ -77,8 +77,8 @@
   "Learn": 2
  },
  "by_cadence": {
-  "once": 60,
   "irregular": 1,
+  "once": 59,
   "weekly": 5,
   "monthly": 4,
   "weekends": 1
@@ -95,9 +95,9 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 357,
+  "check_total": 358,
   "check_matched": 11,
-  "check_missed_rows": 346,
+  "check_missed_rows": 347,
   "check_missed_series": 73,
   "check_missed": [
    {
@@ -185,6 +185,13 @@
     "rows": 13
    },
    {
+    "title": "Primo After Dark - Weekly DJ Sets",
+    "venue": "Primo on Water Street",
+    "town": "Fall River",
+    "first_start": "2026-12-18T20:00:00-05:00",
+    "rows": 13
+   },
+   {
     "title": "Sketchbook Club",
     "venue": "New Bedford Art Museum",
     "town": "New Bedford",
@@ -225,13 +232,6 @@
     "town": "Fall River",
     "first_start": "2026-12-17T18:00:00-05:00",
     "rows": 13
-   },
-   {
-    "title": "Primo After Dark - Weekly DJ Sets",
-    "venue": "Primo on Water Street",
-    "town": "Fall River",
-    "first_start": "2026-12-18T20:00:00-05:00",
-    "rows": 12
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
@@ -617,8 +617,8 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 101,
-  "primary_only_series": 42,
+  "primary_only_count": 100,
+  "primary_only_series": 41,
   "coverage_ratio": 0.031
  },
  "tide_error": null
