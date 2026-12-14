@@ -1,109 +1,8 @@
 {
- "generated_at": "2026-12-13T02:02:34.714149+00:00",
- "series_count": 70,
- "occurrence_count": 130,
+ "generated_at": "2026-12-14T01:58:02.390510+00:00",
+ "series_count": 68,
+ "occurrence_count": 127,
  "series": [
-  {
-   "id": "1667c518b923",
-   "title": "Live Music: Stefan Couture",
-   "venue": "Sakonnet Vineyard",
-   "town": "Little Compton",
-   "category": "Nightlife",
-   "source_id": "sakonnet-vineyard",
-   "url": "https://www.sakonnetwine.com/events/gpd2rpatpbzn6lj4apfdgg87xewbng-khnm2-8zh9a",
-   "cost": "",
-   "first_start": "2026-12-12T13:00:00-05:00",
-   "last_start": "2027-01-30T13:00:00-05:00",
-   "count": 2,
-   "cadence": "irregular",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-12T13:00:00-05:00",
-     "end": "2026-12-12T16:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-30T13:00:00-05:00",
-     "end": "2027-01-30T16:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Sip, savor, and unwind with live music at Sakonnet Vineyard. Enjoy performances by talented local musicians while sipping your favorite estate-grown wines and taking in the beauty of the vineyard. Gather your friends and spend the afternoon with us!",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "e7e38fbf272a",
-   "title": "Carols & Cocktails",
-   "venue": "The Zeiterion",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "zeiterion",
-   "url": "https://zeiterion.org/events/nbft-carols-cocktails",
-   "cost": "",
-   "first_start": "2026-12-12T19:00:00-05:00",
-   "last_start": "2026-12-12T19:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-12T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "source trust",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "40650edcdd4a",
-   "title": "A Celtic Christmas with Pourmen",
-   "venue": "Cisco Brewers Kitchen & Bar",
-   "town": "New Bedford",
-   "category": "Seasonal",
-   "source_id": "cisco-live-music",
-   "url": "https://www.ciscokitchenbar.com/live-music/",
-   "cost": "",
-   "first_start": "2026-12-12T20:00:00-05:00",
-   "last_start": "2026-12-12T20:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-12T20:00:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
   {
    "id": "74c627ad4d7a",
    "title": "Brunch: Bob Jennings from the legendary band Beatlejuice featuring Ed Grenga",
@@ -1937,6 +1836,38 @@
    ],
    "approval": "approved",
    "decided_by": "source trust",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "1667c518b923",
+   "title": "Live Music: Stefan Couture",
+   "venue": "Sakonnet Vineyard",
+   "town": "Little Compton",
+   "category": "Nightlife",
+   "source_id": "sakonnet-vineyard",
+   "url": "https://www.sakonnetwine.com/events/scgt9224jzeyshpwrbpr94s2fzjh8f",
+   "cost": "",
+   "first_start": "2027-01-30T13:00:00-05:00",
+   "last_start": "2027-01-30T13:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-01-30T13:00:00-05:00",
+     "end": "2027-01-30T16:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Sip, savor, and unwind with live music at Sakonnet Vineyard. Enjoy performances by talented local musicians while sipping your favorite estate-grown wines and taking in the beauty of the vineyard. Gather your friends and spend the afternoon with us!",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "approved",
+   "decided_by": "mail@l3l.us",
    "edits": {},
    "original": {},
    "edited_by": "",
