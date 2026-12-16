@@ -1,64 +1,65 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 142,
-   "seconds": 3.93
+   "rows": 144,
+   "seconds": 5.29
   },
   "viva-fall-river": {
-   "rows": 210,
-   "seconds": 13.88
+   "rows": 206,
+   "seconds": 14.87
   },
   "dnrt": {
-   "rows": 13,
-   "seconds": 4.87
+   "rows": 14,
+   "seconds": 3.71
   },
   "zeiterion": {
-   "rows": 24,
-   "seconds": 0.53
+   "rows": 22,
+   "seconds": 4.13
   },
   "buzzards-bay-coalition": {
    "rows": 5,
-   "seconds": 5.02
+   "seconds": 4.96
   },
   "aha-next-aha": {
    "rows": 0,
-   "seconds": 3.27
+   "seconds": 5.42
   },
   "cisco-live-music": {
    "rows": 5,
-   "seconds": 0.16
+   "seconds": 0.24
   },
   "south-coast-places-for-people": {
    "rows": 2,
-   "seconds": 0.52
+   "seconds": 0.39
   },
   "south-coast-girls-walk": {
    "rows": 1,
-   "seconds": 0.97
+   "seconds": 1.48
   },
   "hatch-street-studios": {
    "rows": 1,
-   "seconds": 0.44
+   "seconds": 0.82
   },
   "sakonnet-vineyard": {
    "rows": 11,
-   "seconds": 0.99
+   "seconds": 0.36
   },
   "standing-new-bedford": {
-   "rows": 61,
+   "rows": 62,
    "seconds": 0.0
   }
  },
  "errors": {},
  "primary_rows": 123,
  "dropped": {},
- "series": 65,
+ "series": 64,
  "approval": {
-  "approved": 65
+  "approved": 63,
+  "pending": 1
  },
  "by_town": {
-  "New Bedford": 35,
-  "Dartmouth": 12,
+  "New Bedford": 33,
+  "Dartmouth": 13,
   "Little Compton": 11,
   "Acushnet": 2,
   "": 1,
@@ -68,16 +69,16 @@
   "Fall River": 1
  },
  "by_category": {
-  "Nightlife": 22,
-  "Arts": 20,
+  "Nightlife": 23,
   "Community": 3,
   "Active": 12,
-  "Seasonal": 6,
+  "Arts": 19,
+  "Seasonal": 5,
   "Learn": 2
  },
  "by_cadence": {
   "monthly": 4,
-  "once": 55,
+  "once": 54,
   "weekly": 5,
   "weekends": 1
  },
@@ -93,9 +94,9 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 352,
-  "check_matched": 10,
-  "check_missed_rows": 342,
+  "check_total": 350,
+  "check_matched": 13,
+  "check_missed_rows": 337,
   "check_missed_series": 72,
   "check_missed": [
    {
@@ -169,13 +170,6 @@
     "rows": 13
    },
    {
-    "title": "Open Mic",
-    "venue": "The Vault Performing Arts Center & Pub",
-    "town": "New Bedford",
-    "first_start": "2026-12-15T20:00:00-05:00",
-    "rows": 13
-   },
-   {
     "title": "Poppin' Prosecco with Primo! Brunch",
     "venue": "Primo on Water Street",
     "town": "Fall River",
@@ -204,13 +198,6 @@
     "rows": 13
    },
    {
-    "title": "The Waiting Room - Comedy Open Mic",
-    "venue": "",
-    "town": "Fall River",
-    "first_start": "2026-12-15T19:30:00-05:00",
-    "rows": 13
-   },
-   {
     "title": "Thursday Night Trivia",
     "venue": "Saint James Irish Pub",
     "town": "Fall River",
@@ -232,6 +219,20 @@
     "rows": 13
    },
    {
+    "title": "Open Mic",
+    "venue": "The Vault Performing Arts Center & Pub",
+    "town": "New Bedford",
+    "first_start": "2026-12-22T20:00:00-05:00",
+    "rows": 12
+   },
+   {
+    "title": "The Waiting Room - Comedy Open Mic",
+    "venue": "",
+    "town": "Fall River",
+    "first_start": "2026-12-22T19:30:00-05:00",
+    "rows": 12
+   },
+   {
     "title": "Planetarium Show: Moons Worlds of Mystery",
     "venue": "BMC Durfee High School",
     "town": "Fall River",
@@ -250,20 +251,6 @@
     "venue": "The Gallery Bar",
     "town": "New Bedford",
     "first_start": "2026-12-18T22:00:00-05:00",
-    "rows": 3
-   },
-   {
-    "title": "Free All Levels Yoga (Tuesdays & Thursdays)",
-    "venue": "First Congregational Church of Fall River",
-    "town": "Fall River",
-    "first_start": "2026-12-15T18:00:00-05:00",
-    "rows": 3
-   },
-   {
-    "title": "Half Priced Food (weekly)",
-    "venue": "Canned Heat Craft Beer Co.",
-    "town": "Fall River",
-    "first_start": "2026-12-15T16:00:00-05:00",
     "rows": 3
    },
    {
@@ -302,10 +289,24 @@
     "rows": 3
    },
    {
+    "title": "Free All Levels Yoga (Tuesdays & Thursdays)",
+    "venue": "First Congregational Church of Fall River",
+    "town": "Fall River",
+    "first_start": "2026-12-22T18:00:00-05:00",
+    "rows": 2
+   },
+   {
     "title": "Funky White Honkies",
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
     "first_start": "2027-01-02T20:00:00-05:00",
+    "rows": 2
+   },
+   {
+    "title": "Half Priced Food (weekly)",
+    "venue": "Canned Heat Craft Beer Co.",
+    "town": "Fall River",
+    "first_start": "2026-12-22T16:00:00-05:00",
     "rows": 2
    },
    {
@@ -320,13 +321,6 @@
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
     "first_start": "2026-12-18T20:00:00-05:00",
-    "rows": 2
-   },
-   {
-    "title": "Wheel Throwing: Classes for All Levels",
-    "venue": "New Bedford Art Museum",
-    "town": "New Bedford",
-    "first_start": "2026-12-15T17:30:00-05:00",
     "rows": 2
    },
    {
@@ -484,6 +478,13 @@
     "rows": 1
    },
    {
+    "title": "Midnight in Paris at Coastal Bubbles + Wine Bar",
+    "venue": "Coastal Bubbles + Wine Bar",
+    "town": "New Bedford",
+    "first_start": "2026-12-31T17:00:00-05:00",
+    "rows": 1
+   },
+   {
     "title": "Moby-Dick Marathon 2027",
     "venue": "New Bedford Whaling Museum",
     "town": "New Bedford",
@@ -495,13 +496,6 @@
     "venue": "Battleship Cove",
     "town": "Fall River",
     "first_start": "2026-12-18T17:00:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "Paint Nights",
-    "venue": "Canned Heat Craft Beer Co.",
-    "town": "Fall River",
-    "first_start": "2026-12-15T18:30:00-05:00",
     "rows": 1
    },
    {
@@ -582,6 +576,13 @@
     "rows": 1
    },
    {
+    "title": "Wheel Throwing: Classes for All Levels",
+    "venue": "New Bedford Art Museum",
+    "town": "New Bedford",
+    "first_start": "2026-12-22T17:30:00-05:00",
+    "rows": 1
+   },
+   {
     "title": "Wildflowers: Kurt Elling with Fred Hersch",
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
@@ -608,9 +609,9 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 96,
-  "primary_only_series": 38,
-  "coverage_ratio": 0.028
+  "primary_only_count": 95,
+  "primary_only_series": 36,
+  "coverage_ratio": 0.037
  },
  "tide_error": null
 }
