@@ -1,76 +1,83 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 140,
-   "seconds": 3.79
+   "rows": 142,
+   "seconds": 3.93
   },
   "viva-fall-river": {
    "rows": 210,
-   "seconds": 14.43
+   "seconds": 13.88
+  },
+  "dnrt": {
+   "rows": 13,
+   "seconds": 4.87
   },
   "zeiterion": {
    "rows": 24,
-   "seconds": 0.45
+   "seconds": 0.53
   },
   "buzzards-bay-coalition": {
    "rows": 5,
-   "seconds": 6.93
+   "seconds": 5.02
+  },
+  "aha-next-aha": {
+   "rows": 0,
+   "seconds": 3.27
   },
   "cisco-live-music": {
    "rows": 5,
-   "seconds": 0.23
+   "seconds": 0.16
   },
   "south-coast-places-for-people": {
    "rows": 2,
-   "seconds": 0.4
+   "seconds": 0.52
   },
   "south-coast-girls-walk": {
    "rows": 1,
-   "seconds": 0.95
+   "seconds": 0.97
   },
   "hatch-street-studios": {
    "rows": 1,
-   "seconds": 0.43
+   "seconds": 0.44
   },
   "sakonnet-vineyard": {
    "rows": 11,
-   "seconds": 0.27
+   "seconds": 0.99
   },
   "standing-new-bedford": {
    "rows": 61,
    "seconds": 0.0
   }
  },
- "errors": {
-  "dnrt": "JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 11 (char 12)",
-  "aha-next-aha": "ValueError: no listings found at https://ahanewbedford.org/next-aha/; the selectors are probably stale"
- },
- "primary_rows": 110,
+ "errors": {},
+ "primary_rows": 123,
  "dropped": {},
- "series": 52,
+ "series": 65,
  "approval": {
-  "approved": 52
+  "approved": 65
  },
  "by_town": {
   "New Bedford": 35,
+  "Dartmouth": 12,
   "Little Compton": 11,
   "Acushnet": 2,
   "": 1,
   "Westport": 1,
   "Fairhaven": 1,
-  "Wareham": 1
+  "Wareham": 1,
+  "Fall River": 1
  },
  "by_category": {
-  "Nightlife": 21,
+  "Nightlife": 22,
   "Arts": 20,
-  "Community": 2,
-  "Active": 4,
-  "Seasonal": 4,
-  "Learn": 1
+  "Community": 3,
+  "Active": 12,
+  "Seasonal": 6,
+  "Learn": 2
  },
  "by_cadence": {
   "monthly": 4,
-  "once": 42,
+  "once": 55,
   "weekly": 5,
   "weekends": 1
  },
@@ -86,10 +93,10 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 350,
+  "check_total": 352,
   "check_matched": 10,
-  "check_missed_rows": 340,
-  "check_missed_series": 71,
+  "check_missed_rows": 342,
+  "check_missed_series": 72,
   "check_missed": [
    {
     "title": "Weekend Brunch",
@@ -131,6 +138,13 @@
     "venue": "Primo on Water Street",
     "town": "Fall River",
     "first_start": "2026-12-16T07:00:00-05:00",
+    "rows": 13
+   },
+   {
+    "title": "LIFELONG LEARNING: Short-course in the History of Photography, 1839-1900",
+    "venue": "New Bedford Whaling Museum",
+    "town": "New Bedford",
+    "first_start": "2026-12-21T14:00:00-05:00",
     "rows": 13
    },
    {
@@ -216,13 +230,6 @@
     "town": "Fall River",
     "first_start": "2026-12-17T18:00:00-05:00",
     "rows": 13
-   },
-   {
-    "title": "LIFELONG LEARNING: Short-course in the History of Photography, 1839-1900",
-    "venue": "New Bedford Whaling Museum",
-    "town": "New Bedford",
-    "first_start": "2026-12-21T14:00:00-05:00",
-    "rows": 12
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
@@ -404,6 +411,13 @@
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
     "first_start": "2027-01-16T20:00:00-05:00",
+    "rows": 1
+   },
+   {
+    "title": "Escape the Box Comedy Night- 2027 Season Premier",
+    "venue": "Lighthouse Tavern",
+    "town": "New Bedford",
+    "first_start": "2027-01-08T20:00:00-05:00",
     "rows": 1
    },
    {
@@ -594,9 +608,9 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 95,
-  "primary_only_series": 37,
-  "coverage_ratio": 0.029
+  "primary_only_count": 96,
+  "primary_only_series": 38,
+  "coverage_ratio": 0.028
  },
  "tide_error": null
 }
