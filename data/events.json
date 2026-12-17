@@ -1,55 +1,8 @@
 {
- "generated_at": "2026-12-17T02:29:56.076475+00:00",
- "series_count": 50,
- "occurrence_count": 109,
+ "generated_at": "2026-12-17T16:38:49.688281+00:00",
+ "series_count": 51,
+ "occurrence_count": 111,
  "series": [
-  {
-   "id": "32167176f284",
-   "title": "Chef Hiroki's omakase dinner",
-   "venue": "Cisco Brewers Kitchen & Bar",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "standing-new-bedford",
-   "url": "https://www.ciscokitchenbar.com/happenings/",
-   "cost": "",
-   "first_start": "2026-12-15T00:00:00-05:00",
-   "last_start": "2027-03-16T00:00:00-04:00",
-   "count": 4,
-   "cadence": "monthly",
-   "weekday": 1,
-   "occurrences": [
-    {
-     "start": "2026-12-15T00:00:00-05:00",
-     "end": null,
-     "all_day": true
-    },
-    {
-     "start": "2027-01-19T00:00:00-05:00",
-     "end": null,
-     "all_day": true
-    },
-    {
-     "start": "2027-02-16T00:00:00-05:00",
-     "end": null,
-     "all_day": true
-    },
-    {
-     "start": "2027-03-16T00:00:00-04:00",
-     "end": null,
-     "all_day": true
-    }
-   ],
-   "summary": "A ten to twelve course omakase dinner. Reservations on the venue's page.",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
   {
    "id": "4b590850b626",
    "title": "SCPFP December Meetup",
@@ -92,8 +45,8 @@
    "url": "https://www.playarcadenb.com/",
    "cost": "",
    "first_start": "2026-12-16T19:00:00-05:00",
-   "last_start": "2027-03-10T19:00:00-05:00",
-   "count": 13,
+   "last_start": "2027-03-17T19:00:00-04:00",
+   "count": 14,
    "cadence": "weekly",
    "weekday": 2,
    "occurrences": [
@@ -161,6 +114,11 @@
      "start": "2027-03-10T19:00:00-05:00",
      "end": "2027-03-10T21:00:00-05:00",
      "all_day": false
+    },
+    {
+     "start": "2027-03-17T19:00:00-04:00",
+     "end": "2027-03-17T21:00:00-04:00",
+     "all_day": false
     }
    ],
    "summary": "",
@@ -184,8 +142,8 @@
    "url": "https://newbeigema.squarespace.com/",
    "cost": "",
    "first_start": "2026-12-16T19:00:00-05:00",
-   "last_start": "2027-03-10T19:00:00-05:00",
-   "count": 13,
+   "last_start": "2027-03-17T19:00:00-04:00",
+   "count": 14,
    "cadence": "weekly",
    "weekday": 2,
    "occurrences": [
@@ -251,6 +209,11 @@
     },
     {
      "start": "2027-03-10T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-03-17T19:00:00-04:00",
      "end": null,
      "all_day": false
     }
@@ -1362,6 +1325,48 @@
    "edited_on": ""
   },
   {
+   "id": "32167176f284",
+   "title": "Chef Hiroki's omakase dinner",
+   "venue": "Cisco Brewers Kitchen & Bar",
+   "town": "New Bedford",
+   "category": "Nightlife",
+   "source_id": "standing-new-bedford",
+   "url": "https://www.ciscokitchenbar.com/happenings/",
+   "cost": "",
+   "first_start": "2027-01-19T00:00:00-05:00",
+   "last_start": "2027-03-16T00:00:00-04:00",
+   "count": 3,
+   "cadence": "monthly",
+   "weekday": 1,
+   "occurrences": [
+    {
+     "start": "2027-01-19T00:00:00-05:00",
+     "end": null,
+     "all_day": true
+    },
+    {
+     "start": "2027-02-16T00:00:00-05:00",
+     "end": null,
+     "all_day": true
+    },
+    {
+     "start": "2027-03-16T00:00:00-04:00",
+     "end": null,
+     "all_day": true
+    }
+   ],
+   "summary": "A ten to twelve course omakase dinner. Reservations on the venue's page.",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "approved",
+   "decided_by": "mail@l3l.us",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
    "id": "f463128a1b49",
    "title": "Live Music: Mark Flynn",
    "venue": "Sakonnet Vineyard",
@@ -1895,6 +1900,38 @@
    "occurrences": [
     {
      "start": "2027-03-07T14:00:00-05:00",
+     "end": null,
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Arts"
+   ],
+   "approval": "approved",
+   "decided_by": "source trust",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "9c76d5cc152f",
+   "title": "Pitch your story for the chance to be part of The Z's first Student StorySLAM!",
+   "venue": "The Zeiterion",
+   "town": "New Bedford",
+   "category": "Arts",
+   "source_id": "zeiterion",
+   "url": "https://zeiterion.org/events/ad-storyslam",
+   "cost": "",
+   "first_start": "2027-03-17T11:36:00-04:00",
+   "last_start": "2027-03-17T11:36:00-04:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-03-17T11:36:00-04:00",
      "end": null,
      "all_day": false
     }
