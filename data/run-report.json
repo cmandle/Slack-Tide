@@ -1,76 +1,84 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 146,
-   "seconds": 3.06
+   "rows": 147,
+   "seconds": 3.75
   },
   "viva-fall-river": {
-   "rows": 204,
-   "seconds": 15.06
+   "rows": 206,
+   "seconds": 15.43
+  },
+  "dnrt": {
+   "rows": 14,
+   "seconds": 4.6
   },
   "zeiterion": {
    "rows": 23,
-   "seconds": 0.84
+   "seconds": 0.49
   },
   "buzzards-bay-coalition": {
    "rows": 5,
-   "seconds": 5.89
+   "seconds": 6.76
+  },
+  "aha-next-aha": {
+   "rows": 0,
+   "seconds": 2.55
   },
   "cisco-live-music": {
    "rows": 5,
-   "seconds": 0.14
+   "seconds": 0.31
   },
   "south-coast-places-for-people": {
-   "rows": 2,
-   "seconds": 0.35
+   "rows": 1,
+   "seconds": 2.7
   },
   "south-coast-girls-walk": {
    "rows": 1,
-   "seconds": 0.83
+   "seconds": 0.55
   },
   "hatch-street-studios": {
    "rows": 1,
-   "seconds": 0.67
+   "seconds": 0.31
   },
   "sakonnet-vineyard": {
    "rows": 11,
-   "seconds": 0.75
+   "seconds": 0.43
   },
   "standing-new-bedford": {
    "rows": 63,
    "seconds": 0.0
   }
  },
- "errors": {
-  "dnrt": "JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 11 (char 12)",
-  "aha-next-aha": "ValueError: no listings found at https://ahanewbedford.org/next-aha/; the selectors are probably stale"
- },
- "primary_rows": 111,
+ "errors": {},
+ "primary_rows": 124,
  "dropped": {},
- "series": 51,
+ "series": 64,
  "approval": {
-  "approved": 51
+  "approved": 63,
+  "pending": 1
  },
  "by_town": {
-  "New Bedford": 34,
+  "New Bedford": 33,
+  "Dartmouth": 13,
   "Little Compton": 11,
   "Acushnet": 2,
   "": 1,
   "Westport": 1,
   "Fairhaven": 1,
-  "Wareham": 1
+  "Wareham": 1,
+  "Fall River": 1
  },
  "by_category": {
-  "Community": 2,
-  "Nightlife": 21,
+  "Nightlife": 23,
+  "Active": 12,
   "Arts": 20,
-  "Active": 4,
-  "Seasonal": 3,
-  "Learn": 1
+  "Community": 2,
+  "Seasonal": 5,
+  "Learn": 2
  },
  "by_cadence": {
-  "once": 41,
   "weekly": 5,
+  "once": 54,
   "monthly": 4,
   "weekends": 1
  },
@@ -86,9 +94,9 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 350,
+  "check_total": 353,
   "check_matched": 14,
-  "check_missed_rows": 336,
+  "check_missed_rows": 339,
   "check_missed_series": 72,
   "check_missed": [
    {
@@ -103,7 +111,7 @@
     "venue": "First Unitarian Church in New Bedford - Parish Hall",
     "town": "New Bedford",
     "first_start": "2026-12-23T18:30:00-05:00",
-    "rows": 15
+    "rows": 16
    },
    {
     "title": "Figure Drawing Open Studio",
@@ -152,6 +160,13 @@
     "venue": "The Vault Performing Arts Center & Pub",
     "town": "New Bedford",
     "first_start": "2026-12-17T18:30:00-05:00",
+    "rows": 13
+   },
+   {
+    "title": "Musical Bingo (weekly)",
+    "venue": "The Liberal Club",
+    "town": "Fall River",
+    "first_start": "2026-12-23T19:00:00-05:00",
     "rows": 13
    },
    {
@@ -204,25 +219,18 @@
     "rows": 13
    },
    {
+    "title": "Wing Wednesday!!",
+    "venue": "St James Irish Pub",
+    "town": "Fall River",
+    "first_start": "2026-12-23T18:00:00-05:00",
+    "rows": 13
+   },
+   {
     "title": "Zach Guillette Thursdays",
     "venue": "Canned Heat Craft Beer Co.",
     "town": "Fall River",
     "first_start": "2026-12-17T18:00:00-05:00",
     "rows": 13
-   },
-   {
-    "title": "Musical Bingo (weekly)",
-    "venue": "The Liberal Club",
-    "town": "Fall River",
-    "first_start": "2026-12-23T19:00:00-05:00",
-    "rows": 12
-   },
-   {
-    "title": "Wing Wednesday!!",
-    "venue": "St James Irish Pub",
-    "town": "Fall River",
-    "first_start": "2026-12-23T18:00:00-05:00",
-    "rows": 12
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
