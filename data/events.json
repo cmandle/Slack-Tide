@@ -1,266 +1,8 @@
 {
- "generated_at": "2026-12-18T01:30:51.981641+00:00",
- "series_count": 64,
- "occurrence_count": 124,
+ "generated_at": "2026-12-18T16:17:19.544423+00:00",
+ "series_count": 63,
+ "occurrence_count": 122,
  "series": [
-  {
-   "id": "59a471eb1d08",
-   "title": "Trivia night",
-   "venue": "PLAY Arcade",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "standing-new-bedford",
-   "url": "https://www.playarcadenb.com/",
-   "cost": "",
-   "first_start": "2026-12-16T19:00:00-05:00",
-   "last_start": "2027-03-17T19:00:00-04:00",
-   "count": 14,
-   "cadence": "weekly",
-   "weekday": 2,
-   "occurrences": [
-    {
-     "start": "2026-12-16T19:00:00-05:00",
-     "end": "2026-12-16T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2026-12-23T19:00:00-05:00",
-     "end": "2026-12-23T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2026-12-30T19:00:00-05:00",
-     "end": "2026-12-30T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-06T19:00:00-05:00",
-     "end": "2027-01-06T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-13T19:00:00-05:00",
-     "end": "2027-01-13T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-20T19:00:00-05:00",
-     "end": "2027-01-20T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-27T19:00:00-05:00",
-     "end": "2027-01-27T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-03T19:00:00-05:00",
-     "end": "2027-02-03T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-10T19:00:00-05:00",
-     "end": "2027-02-10T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-17T19:00:00-05:00",
-     "end": "2027-02-17T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-24T19:00:00-05:00",
-     "end": "2027-02-24T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-03-03T19:00:00-05:00",
-     "end": "2027-03-03T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-03-10T19:00:00-05:00",
-     "end": "2027-03-10T21:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-03-17T19:00:00-04:00",
-     "end": "2027-03-17T21:00:00-04:00",
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "4c93cfea1082",
-   "title": "Trivia night",
-   "venue": "New Beige",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "standing-new-bedford",
-   "url": "https://newbeigema.squarespace.com/",
-   "cost": "",
-   "first_start": "2026-12-16T19:00:00-05:00",
-   "last_start": "2027-03-17T19:00:00-04:00",
-   "count": 14,
-   "cadence": "weekly",
-   "weekday": 2,
-   "occurrences": [
-    {
-     "start": "2026-12-16T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2026-12-23T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2026-12-30T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-01-06T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-01-13T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-01-20T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-01-27T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-02-03T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-02-10T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-02-17T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-02-24T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-03-03T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-03-10T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    },
-    {
-     "start": "2027-03-17T19:00:00-04:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "Themed rounds mixed with general trivia; play alone or with a team. Reservations are not required.",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "73059079afa2",
-   "title": "Helfand Farm Trail Work Party",
-   "venue": "DNRT Center @ Helfand Farm",
-   "town": "Dartmouth",
-   "category": "Active",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/helfand-farm-trail-work-party/",
-   "cost": "Free",
-   "first_start": "2026-12-17T09:00:00-05:00",
-   "last_start": "2026-12-17T09:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-17T09:00:00-05:00",
-     "end": "2026-12-17T12:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "At the Helfand Work Party on the 17th the crew will be tackling quite a lot of invasive plant management, equipment repairs, basic maintenance around the office, mowing some of our fields (if it is not too wet), and more! Lunch following trail work. Tools and snacks provided. No registration require",
-   "categories": [
-    "Active"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "35689837979c",
-   "title": "Pink Martini All-Stars present: A Season of Stars",
-   "venue": "The Zeiterion",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "zeiterion",
-   "url": "https://zeiterion.org/events/pink-martini",
-   "cost": "",
-   "first_start": "2026-12-17T20:00:00-05:00",
-   "last_start": "2026-12-17T20:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-17T20:00:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "approved",
-   "decided_by": "source trust",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
   {
    "id": "1fc8a5984799",
    "title": "Karaoke",
@@ -271,8 +13,8 @@
    "url": "https://www.playarcadenb.com/",
    "cost": "",
    "first_start": "2026-12-17T20:00:00-05:00",
-   "last_start": "2027-03-11T20:00:00-05:00",
-   "count": 13,
+   "last_start": "2027-03-18T20:00:00-04:00",
+   "count": 14,
    "cadence": "weekly",
    "weekday": 3,
    "occurrences": [
@@ -339,6 +81,11 @@
     {
      "start": "2027-03-11T20:00:00-05:00",
      "end": "2027-03-12T00:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-03-18T20:00:00-04:00",
+     "end": "2027-03-19T00:00:00-04:00",
      "all_day": false
     }
    ],
@@ -846,6 +593,190 @@
    ],
    "approval": "approved",
    "decided_by": "cmandle015@gmail.com",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "59a471eb1d08",
+   "title": "Trivia night",
+   "venue": "PLAY Arcade",
+   "town": "New Bedford",
+   "category": "Nightlife",
+   "source_id": "standing-new-bedford",
+   "url": "https://www.playarcadenb.com/",
+   "cost": "",
+   "first_start": "2026-12-23T19:00:00-05:00",
+   "last_start": "2027-03-17T19:00:00-04:00",
+   "count": 13,
+   "cadence": "weekly",
+   "weekday": 2,
+   "occurrences": [
+    {
+     "start": "2026-12-23T19:00:00-05:00",
+     "end": "2026-12-23T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2026-12-30T19:00:00-05:00",
+     "end": "2026-12-30T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-06T19:00:00-05:00",
+     "end": "2027-01-06T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-13T19:00:00-05:00",
+     "end": "2027-01-13T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-20T19:00:00-05:00",
+     "end": "2027-01-20T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-27T19:00:00-05:00",
+     "end": "2027-01-27T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-03T19:00:00-05:00",
+     "end": "2027-02-03T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-10T19:00:00-05:00",
+     "end": "2027-02-10T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-17T19:00:00-05:00",
+     "end": "2027-02-17T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-24T19:00:00-05:00",
+     "end": "2027-02-24T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-03-03T19:00:00-05:00",
+     "end": "2027-03-03T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-03-10T19:00:00-05:00",
+     "end": "2027-03-10T21:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-03-17T19:00:00-04:00",
+     "end": "2027-03-17T21:00:00-04:00",
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "approved",
+   "decided_by": "mail@l3l.us",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "4c93cfea1082",
+   "title": "Trivia night",
+   "venue": "New Beige",
+   "town": "New Bedford",
+   "category": "Nightlife",
+   "source_id": "standing-new-bedford",
+   "url": "https://newbeigema.squarespace.com/",
+   "cost": "",
+   "first_start": "2026-12-23T19:00:00-05:00",
+   "last_start": "2027-03-17T19:00:00-04:00",
+   "count": 13,
+   "cadence": "weekly",
+   "weekday": 2,
+   "occurrences": [
+    {
+     "start": "2026-12-23T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2026-12-30T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-01-06T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-01-13T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-01-20T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-01-27T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-02-03T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-02-10T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-02-17T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-02-24T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-03-03T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-03-10T19:00:00-05:00",
+     "end": null,
+     "all_day": false
+    },
+    {
+     "start": "2027-03-17T19:00:00-04:00",
+     "end": null,
+     "all_day": false
+    }
+   ],
+   "summary": "Themed rounds mixed with general trivia; play alone or with a team. Reservations are not required.",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "approved",
+   "decided_by": "mail@l3l.us",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -2124,6 +2055,38 @@
    "occurrences": [
     {
      "start": "2027-02-20T19:30:00-05:00",
+     "end": null,
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Arts"
+   ],
+   "approval": "approved",
+   "decided_by": "source trust",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "7a29f900c92a",
+   "title": "Cabo Verdean Dance Through the Decades",
+   "venue": "The Zeiterion",
+   "town": "New Bedford",
+   "category": "Arts",
+   "source_id": "zeiterion",
+   "url": "https://zeiterion.org/events/cabo-verde-dance",
+   "cost": "",
+   "first_start": "2027-02-24T18:00:00-05:00",
+   "last_start": "2027-02-24T18:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-02-24T18:00:00-05:00",
      "end": null,
      "all_day": false
     }

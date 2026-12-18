@@ -1,68 +1,68 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 147,
-   "seconds": 3.75
+   "rows": 143,
+   "seconds": 5.43
   },
   "viva-fall-river": {
-   "rows": 206,
-   "seconds": 15.43
+   "rows": 204,
+   "seconds": 13.84
   },
   "dnrt": {
-   "rows": 14,
-   "seconds": 4.6
+   "rows": 13,
+   "seconds": 5.41
   },
   "zeiterion": {
    "rows": 23,
-   "seconds": 0.49
+   "seconds": 0.64
   },
   "buzzards-bay-coalition": {
    "rows": 5,
-   "seconds": 6.76
+   "seconds": 9.29
   },
   "aha-next-aha": {
    "rows": 0,
-   "seconds": 2.55
+   "seconds": 0.74
   },
   "cisco-live-music": {
    "rows": 5,
-   "seconds": 0.31
+   "seconds": 0.17
   },
   "south-coast-places-for-people": {
    "rows": 1,
-   "seconds": 2.7
+   "seconds": 0.34
   },
   "south-coast-girls-walk": {
    "rows": 1,
-   "seconds": 0.55
+   "seconds": 0.64
   },
   "hatch-street-studios": {
    "rows": 1,
-   "seconds": 0.31
+   "seconds": 0.4
   },
   "sakonnet-vineyard": {
    "rows": 11,
-   "seconds": 0.43
+   "seconds": 0.45
   },
   "standing-new-bedford": {
-   "rows": 63,
+   "rows": 62,
    "seconds": 0.0
   }
  },
  "errors": {},
- "primary_rows": 124,
+ "primary_rows": 122,
  "dropped": {},
- "series": 64,
+ "series": 63,
  "approval": {
-  "approved": 63,
+  "approved": 62,
   "pending": 1
  },
  "by_town": {
   "New Bedford": 33,
-  "Dartmouth": 13,
   "Little Compton": 11,
   "Acushnet": 2,
   "": 1,
+  "Dartmouth": 12,
   "Westport": 1,
   "Fairhaven": 1,
   "Wareham": 1,
@@ -70,15 +70,15 @@
  },
  "by_category": {
   "Nightlife": 23,
-  "Active": 12,
-  "Arts": 20,
   "Community": 2,
+  "Active": 11,
   "Seasonal": 5,
+  "Arts": 20,
   "Learn": 2
  },
  "by_cadence": {
   "weekly": 5,
-  "once": 54,
+  "once": 53,
   "monthly": 4,
   "weekends": 1
  },
@@ -94,10 +94,10 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 353,
-  "check_matched": 14,
-  "check_missed_rows": 339,
-  "check_missed_series": 72,
+  "check_total": 347,
+  "check_matched": 13,
+  "check_missed_rows": 334,
+  "check_missed_series": 70,
   "check_missed": [
    {
     "title": "Weekend Brunch",
@@ -156,13 +156,6 @@
     "rows": 13
    },
    {
-    "title": "Musical Bingo",
-    "venue": "The Vault Performing Arts Center & Pub",
-    "town": "New Bedford",
-    "first_start": "2026-12-17T18:30:00-05:00",
-    "rows": 13
-   },
-   {
     "title": "Musical Bingo (weekly)",
     "venue": "The Liberal Club",
     "town": "Fall River",
@@ -212,25 +205,32 @@
     "rows": 13
    },
    {
-    "title": "Thursday Night Trivia",
-    "venue": "St James Irish Pub",
-    "town": "Fall River",
-    "first_start": "2026-12-17T20:00:00-05:00",
-    "rows": 13
-   },
-   {
     "title": "Wing Wednesday!!",
-    "venue": "St James Irish Pub",
+    "venue": "Saint James Irish Pub",
     "town": "Fall River",
     "first_start": "2026-12-23T18:00:00-05:00",
     "rows": 13
    },
    {
+    "title": "Musical Bingo",
+    "venue": "The Vault Performing Arts Center & Pub",
+    "town": "New Bedford",
+    "first_start": "2026-12-24T18:30:00-05:00",
+    "rows": 12
+   },
+   {
+    "title": "Thursday Night Trivia",
+    "venue": "Saint James Irish Pub",
+    "town": "Fall River",
+    "first_start": "2026-12-24T20:00:00-05:00",
+    "rows": 12
+   },
+   {
     "title": "Zach Guillette Thursdays",
     "venue": "Canned Heat Craft Beer Co.",
     "town": "Fall River",
-    "first_start": "2026-12-17T18:00:00-05:00",
-    "rows": 13
+    "first_start": "2026-12-24T18:00:00-05:00",
+    "rows": 12
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
@@ -352,13 +352,6 @@
     "rows": 1
    },
    {
-    "title": "Author Book Talk: Steve Mentz",
-    "venue": "New Bedford Whaling Museum",
-    "town": "New Bedford",
-    "first_start": "2026-12-17T12:00:00-05:00",
-    "rows": 1
-   },
-   {
     "title": "Breaking up Christmas",
     "venue": "Gallery X",
     "town": "New Bedford",
@@ -454,13 +447,6 @@
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
     "first_start": "2027-01-23T20:00:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "Liquid Spine: Film, Dance, and Dialogue",
-    "venue": "New Bedford Whaling Museum",
-    "town": "New Bedford",
-    "first_start": "2026-12-17T17:30:00-05:00",
     "rows": 1
    },
    {
@@ -609,9 +595,9 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 96,
+  "primary_only_count": 95,
   "primary_only_series": 36,
-  "coverage_ratio": 0.04
+  "coverage_ratio": 0.037
  },
  "tide_error": null
 }
