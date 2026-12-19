@@ -1,56 +1,56 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 145,
-   "seconds": 3.69
+   "rows": 139,
+   "seconds": 3.42
   },
   "viva-fall-river": {
-   "rows": 206,
-   "seconds": 16.63
+   "rows": 201,
+   "seconds": 13.76
   },
   "dnrt": {
    "rows": 13,
-   "seconds": 4.36
+   "seconds": 4.47
   },
   "zeiterion": {
    "rows": 23,
-   "seconds": 0.4
+   "seconds": 0.49
   },
   "buzzards-bay-coalition": {
    "rows": 5,
-   "seconds": 5.19
+   "seconds": 6.36
   },
   "aha-next-aha": {
    "rows": 0,
-   "seconds": 0.4
+   "seconds": 0.59
   },
   "cisco-live-music": {
    "rows": 5,
-   "seconds": 0.27
+   "seconds": 0.16
   },
   "south-coast-places-for-people": {
    "rows": 1,
-   "seconds": 0.39
+   "seconds": 0.36
   },
   "south-coast-girls-walk": {
    "rows": 1,
-   "seconds": 0.57
+   "seconds": 0.7
   },
   "hatch-street-studios": {
    "rows": 1,
-   "seconds": 0.44
+   "seconds": 0.45
   },
   "sakonnet-vineyard": {
    "rows": 11,
-   "seconds": 0.32
+   "seconds": 0.26
   },
   "standing-new-bedford": {
-   "rows": 62,
+   "rows": 61,
    "seconds": 0.0
   }
  },
  "errors": {},
- "primary_rows": 122,
+ "primary_rows": 121,
  "dropped": {},
  "series": 63,
  "approval": {
@@ -58,8 +58,8 @@
   "pending": 1
  },
  "by_town": {
-  "New Bedford": 33,
   "Little Compton": 11,
+  "New Bedford": 33,
   "Acushnet": 2,
   "": 1,
   "Dartmouth": 12,
@@ -77,8 +77,8 @@
   "Learn": 2
  },
  "by_cadence": {
-  "weekly": 5,
   "once": 53,
+  "weekly": 5,
   "monthly": 4,
   "weekends": 1
  },
@@ -94,10 +94,10 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 351,
+  "check_total": 340,
   "check_matched": 13,
-  "check_missed_rows": 338,
-  "check_missed_series": 71,
+  "check_missed_rows": 327,
+  "check_missed_series": 67,
   "check_missed": [
    {
     "title": "Weekend Brunch",
@@ -112,20 +112,6 @@
     "town": "New Bedford",
     "first_start": "2026-12-23T18:30:00-05:00",
     "rows": 16
-   },
-   {
-    "title": "Figure Drawing Open Studio",
-    "venue": "New Bedford Art Museum",
-    "town": "New Bedford",
-    "first_start": "2026-12-18T17:30:00-05:00",
-    "rows": 13
-   },
-   {
-    "title": "Friday Night Volleyball (weekly)",
-    "venue": "Greater Fall River Re-CREATION",
-    "town": "Fall River",
-    "first_start": "2026-12-18T17:00:00-05:00",
-    "rows": 13
    },
    {
     "title": "KidZone",
@@ -184,20 +170,6 @@
     "rows": 13
    },
    {
-    "title": "Primo After Dark - Weekly DJ Sets",
-    "venue": "Primo on Water Street",
-    "town": "Fall River",
-    "first_start": "2026-12-18T20:00:00-05:00",
-    "rows": 13
-   },
-   {
-    "title": "Sketchbook Club",
-    "venue": "New Bedford Art Museum",
-    "town": "New Bedford",
-    "first_start": "2026-12-18T18:00:00-05:00",
-    "rows": 13
-   },
-   {
     "title": "Tai Chi at Buttonwood Park",
     "venue": "Buttonwood Park 425 Hawthorn Street New Bedford, MA",
     "town": "New Bedford",
@@ -233,6 +205,34 @@
     "rows": 13
    },
    {
+    "title": "Figure Drawing Open Studio",
+    "venue": "New Bedford Art Museum",
+    "town": "New Bedford",
+    "first_start": "2026-12-25T17:30:00-05:00",
+    "rows": 12
+   },
+   {
+    "title": "Friday Night Volleyball (weekly)",
+    "venue": "Greater Fall River Re-CREATION",
+    "town": "Fall River",
+    "first_start": "2026-12-25T17:00:00-05:00",
+    "rows": 12
+   },
+   {
+    "title": "Primo After Dark - Weekly DJ Sets",
+    "venue": "Primo on Water Street",
+    "town": "Fall River",
+    "first_start": "2026-12-25T20:00:00-05:00",
+    "rows": 12
+   },
+   {
+    "title": "Sketchbook Club",
+    "venue": "New Bedford Art Museum",
+    "town": "New Bedford",
+    "first_start": "2026-12-25T18:00:00-05:00",
+    "rows": 12
+   },
+   {
     "title": "Planetarium Show: Moons Worlds of Mystery",
     "venue": "BMC Durfee High School",
     "town": "Fall River",
@@ -244,13 +244,6 @@
     "venue": "Munchies",
     "town": "Fall River",
     "first_start": "2026-12-25T08:00:00-05:00",
-    "rows": 3
-   },
-   {
-    "title": "Exit 27: Underground Dance Party",
-    "venue": "The Gallery Bar",
-    "town": "New Bedford",
-    "first_start": "2026-12-18T22:00:00-05:00",
     "rows": 3
    },
    {
@@ -275,18 +268,18 @@
     "rows": 3
    },
    {
-    "title": "Rhythm Is Going To Ge You",
-    "venue": "Fort Taber Community Center",
-    "town": "New Bedford",
-    "first_start": "2026-12-18T19:00:00-05:00",
-    "rows": 3
-   },
-   {
     "title": "Silent Book Club",
     "venue": "Once Upon a Bookstore",
     "town": "Fall River",
     "first_start": "2026-12-31T18:30:00-05:00",
     "rows": 3
+   },
+   {
+    "title": "Exit 27: Underground Dance Party",
+    "venue": "The Gallery Bar",
+    "town": "New Bedford",
+    "first_start": "2027-01-15T22:00:00-05:00",
+    "rows": 2
    },
    {
     "title": "Free All Levels Yoga (Tuesdays & Thursdays)",
@@ -317,10 +310,10 @@
     "rows": 2
    },
    {
-    "title": "Quinn Sullivan - Fall River",
-    "venue": "Narrows Center for the Arts",
-    "town": "Fall River",
-    "first_start": "2026-12-18T20:00:00-05:00",
+    "title": "Rhythm Is Going To Ge You",
+    "venue": "Fort Taber Community Center",
+    "town": "New Bedford",
+    "first_start": "2027-01-15T19:00:00-05:00",
     "rows": 2
    },
    {
@@ -370,20 +363,6 @@
     "venue": "Seamen's Bethel",
     "town": "New Bedford",
     "first_start": "2026-12-20T16:00:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "Christmas In Fall River Concert",
-    "venue": "BMC Durfee High School Auditorium",
-    "town": "Fall River",
-    "first_start": "2026-12-18T19:30:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "Cinema 169: Black Christmas",
-    "venue": "Gallery X",
-    "town": "New Bedford",
-    "first_start": "2026-12-18T18:30:00-05:00",
     "rows": 1
    },
    {
@@ -485,17 +464,17 @@
     "rows": 1
    },
    {
-    "title": "Navy Christmas Dinner",
-    "venue": "Battleship Cove",
-    "town": "Fall River",
-    "first_start": "2026-12-18T17:00:00-05:00",
-    "rows": 1
-   },
-   {
     "title": "Pearly Baker Band",
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
     "first_start": "2027-01-29T20:00:00-05:00",
+    "rows": 1
+   },
+   {
+    "title": "Quinn Sullivan - Saturday, Dec. 19",
+    "venue": "Narrows Center for the Arts",
+    "town": "Fall River",
+    "first_start": "2026-12-19T20:00:00-05:00",
     "rows": 1
    },
    {
@@ -555,13 +534,6 @@
     "rows": 1
    },
    {
-    "title": "Waterfront Advocacy & the 200-Mile Limit",
-    "venue": "New Bedford Whaling National Historical Park Theater",
-    "town": "New Bedford",
-    "first_start": "2026-12-18T19:00:00-05:00",
-    "rows": 1
-   },
-   {
     "title": "Wheel Throwing: Classes for All Levels",
     "venue": "New Bedford Art Museum",
     "town": "New Bedford",
@@ -602,9 +574,9 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 95,
+  "primary_only_count": 94,
   "primary_only_series": 36,
-  "coverage_ratio": 0.037
+  "coverage_ratio": 0.038
  },
  "tide_error": null
 }
