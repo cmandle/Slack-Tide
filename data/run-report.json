@@ -1,48 +1,48 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 143,
-   "seconds": 5.43
+   "rows": 145,
+   "seconds": 3.69
   },
   "viva-fall-river": {
-   "rows": 204,
-   "seconds": 13.84
+   "rows": 206,
+   "seconds": 16.63
   },
   "dnrt": {
    "rows": 13,
-   "seconds": 5.41
+   "seconds": 4.36
   },
   "zeiterion": {
    "rows": 23,
-   "seconds": 0.64
+   "seconds": 0.4
   },
   "buzzards-bay-coalition": {
    "rows": 5,
-   "seconds": 9.29
+   "seconds": 5.19
   },
   "aha-next-aha": {
    "rows": 0,
-   "seconds": 0.74
+   "seconds": 0.4
   },
   "cisco-live-music": {
    "rows": 5,
-   "seconds": 0.17
+   "seconds": 0.27
   },
   "south-coast-places-for-people": {
    "rows": 1,
-   "seconds": 0.34
+   "seconds": 0.39
   },
   "south-coast-girls-walk": {
    "rows": 1,
-   "seconds": 0.64
+   "seconds": 0.57
   },
   "hatch-street-studios": {
    "rows": 1,
-   "seconds": 0.4
+   "seconds": 0.44
   },
   "sakonnet-vineyard": {
    "rows": 11,
-   "seconds": 0.45
+   "seconds": 0.32
   },
   "standing-new-bedford": {
    "rows": 62,
@@ -94,10 +94,10 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 347,
+  "check_total": 351,
   "check_matched": 13,
-  "check_missed_rows": 334,
-  "check_missed_series": 70,
+  "check_missed_rows": 338,
+  "check_missed_series": 71,
   "check_missed": [
    {
     "title": "Weekend Brunch",
@@ -156,6 +156,13 @@
     "rows": 13
    },
    {
+    "title": "Musical Bingo",
+    "venue": "The Vault Performing Arts Center & Pub",
+    "town": "New Bedford",
+    "first_start": "2026-12-24T18:30:00-05:00",
+    "rows": 13
+   },
+   {
     "title": "Musical Bingo (weekly)",
     "venue": "The Liberal Club",
     "town": "Fall River",
@@ -205,6 +212,13 @@
     "rows": 13
    },
    {
+    "title": "Thursday Night Trivia",
+    "venue": "Saint James Irish Pub",
+    "town": "Fall River",
+    "first_start": "2026-12-24T20:00:00-05:00",
+    "rows": 13
+   },
+   {
     "title": "Wing Wednesday!!",
     "venue": "Saint James Irish Pub",
     "town": "Fall River",
@@ -212,25 +226,11 @@
     "rows": 13
    },
    {
-    "title": "Musical Bingo",
-    "venue": "The Vault Performing Arts Center & Pub",
-    "town": "New Bedford",
-    "first_start": "2026-12-24T18:30:00-05:00",
-    "rows": 12
-   },
-   {
-    "title": "Thursday Night Trivia",
-    "venue": "Saint James Irish Pub",
-    "town": "Fall River",
-    "first_start": "2026-12-24T20:00:00-05:00",
-    "rows": 12
-   },
-   {
     "title": "Zach Guillette Thursdays",
     "venue": "Canned Heat Craft Beer Co.",
     "town": "Fall River",
     "first_start": "2026-12-24T18:00:00-05:00",
-    "rows": 12
+    "rows": 13
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
@@ -433,6 +433,13 @@
     "venue": "New Bedford Whaling National Historical Park",
     "town": "New Bedford",
     "first_start": "2027-01-08T15:00:00-05:00",
+    "rows": 1
+   },
+   {
+    "title": "Interwoven \"Holiday Jam\" Independent Artist's Showcase",
+    "venue": "Interwoven",
+    "town": "New Bedford",
+    "first_start": "2026-12-19T12:00:00-05:00",
     "rows": 1
    },
    {
