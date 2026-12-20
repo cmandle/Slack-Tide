@@ -1,83 +1,75 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 139,
-   "seconds": 3.42
+   "rows": 142,
+   "seconds": 3.6
   },
   "viva-fall-river": {
-   "rows": 201,
-   "seconds": 13.76
-  },
-  "dnrt": {
-   "rows": 13,
-   "seconds": 4.47
+   "rows": 203,
+   "seconds": 14.05
   },
   "zeiterion": {
    "rows": 23,
-   "seconds": 0.49
+   "seconds": 0.26
   },
   "buzzards-bay-coalition": {
    "rows": 5,
-   "seconds": 6.36
-  },
-  "aha-next-aha": {
-   "rows": 0,
-   "seconds": 0.59
+   "seconds": 9.12
   },
   "cisco-live-music": {
-   "rows": 5,
+   "rows": 4,
    "seconds": 0.16
   },
   "south-coast-places-for-people": {
    "rows": 1,
-   "seconds": 0.36
+   "seconds": 0.72
   },
   "south-coast-girls-walk": {
    "rows": 1,
-   "seconds": 0.7
+   "seconds": 0.58
   },
   "hatch-street-studios": {
    "rows": 1,
-   "seconds": 0.45
+   "seconds": 0.54
   },
   "sakonnet-vineyard": {
-   "rows": 11,
-   "seconds": 0.26
+   "rows": 10,
+   "seconds": 0.31
   },
   "standing-new-bedford": {
    "rows": 61,
    "seconds": 0.0
   }
  },
- "errors": {},
- "primary_rows": 121,
+ "errors": {
+  "dnrt": "JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 11 (char 12)",
+  "aha-next-aha": "ValueError: no listings found at https://ahanewbedford.org/next-aha/; the selectors are probably stale"
+ },
+ "primary_rows": 106,
  "dropped": {},
- "series": 63,
+ "series": 48,
  "approval": {
-  "approved": 62,
-  "pending": 1
+  "approved": 48
  },
  "by_town": {
-  "Little Compton": 11,
-  "New Bedford": 33,
+  "New Bedford": 32,
   "Acushnet": 2,
   "": 1,
-  "Dartmouth": 12,
+  "Little Compton": 10,
   "Westport": 1,
   "Fairhaven": 1,
-  "Wareham": 1,
-  "Fall River": 1
+  "Wareham": 1
  },
  "by_category": {
-  "Nightlife": 23,
-  "Community": 2,
-  "Active": 11,
-  "Seasonal": 5,
+  "Community": 1,
+  "Active": 4,
+  "Seasonal": 3,
+  "Nightlife": 19,
   "Arts": 20,
-  "Learn": 2
+  "Learn": 1
  },
  "by_cadence": {
-  "once": 53,
+  "once": 38,
   "weekly": 5,
   "monthly": 4,
   "weekends": 1
@@ -94,9 +86,9 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 340,
+  "check_total": 345,
   "check_matched": 13,
-  "check_missed_rows": 327,
+  "check_missed_rows": 332,
   "check_missed_series": 67,
   "check_missed": [
    {
@@ -112,6 +104,20 @@
     "town": "New Bedford",
     "first_start": "2026-12-23T18:30:00-05:00",
     "rows": 16
+   },
+   {
+    "title": "Figure Drawing Open Studio",
+    "venue": "New Bedford Art Museum",
+    "town": "New Bedford",
+    "first_start": "2026-12-25T17:30:00-05:00",
+    "rows": 13
+   },
+   {
+    "title": "Friday Night Volleyball (weekly)",
+    "venue": "Greater Fall River Re-CREATION",
+    "town": "Fall River",
+    "first_start": "2026-12-25T17:00:00-05:00",
+    "rows": 13
    },
    {
     "title": "KidZone",
@@ -170,6 +176,20 @@
     "rows": 13
    },
    {
+    "title": "Primo After Dark - Weekly DJ Sets",
+    "venue": "Primo on Water Street",
+    "town": "Fall River",
+    "first_start": "2026-12-25T20:00:00-05:00",
+    "rows": 13
+   },
+   {
+    "title": "Sketchbook Club",
+    "venue": "New Bedford Art Museum",
+    "town": "New Bedford",
+    "first_start": "2026-12-25T18:00:00-05:00",
+    "rows": 13
+   },
+   {
     "title": "Tai Chi at Buttonwood Park",
     "venue": "Buttonwood Park 425 Hawthorn Street New Bedford, MA",
     "town": "New Bedford",
@@ -205,34 +225,6 @@
     "rows": 13
    },
    {
-    "title": "Figure Drawing Open Studio",
-    "venue": "New Bedford Art Museum",
-    "town": "New Bedford",
-    "first_start": "2026-12-25T17:30:00-05:00",
-    "rows": 12
-   },
-   {
-    "title": "Friday Night Volleyball (weekly)",
-    "venue": "Greater Fall River Re-CREATION",
-    "town": "Fall River",
-    "first_start": "2026-12-25T17:00:00-05:00",
-    "rows": 12
-   },
-   {
-    "title": "Primo After Dark - Weekly DJ Sets",
-    "venue": "Primo on Water Street",
-    "town": "Fall River",
-    "first_start": "2026-12-25T20:00:00-05:00",
-    "rows": 12
-   },
-   {
-    "title": "Sketchbook Club",
-    "venue": "New Bedford Art Museum",
-    "town": "New Bedford",
-    "first_start": "2026-12-25T18:00:00-05:00",
-    "rows": 12
-   },
-   {
     "title": "Planetarium Show: Moons Worlds of Mystery",
     "venue": "BMC Durfee High School",
     "town": "Fall River",
@@ -265,6 +257,13 @@
     "venue": "The Belmont Club",
     "town": "Fall River",
     "first_start": "2027-01-07T19:00:00-05:00",
+    "rows": 3
+   },
+   {
+    "title": "Rhythm Is Going To Ge You",
+    "venue": "Fort Taber Community Center",
+    "town": "New Bedford",
+    "first_start": "2027-01-15T19:00:00-05:00",
     "rows": 3
    },
    {
@@ -307,13 +306,6 @@
     "venue": "The Tipsy Toboggan",
     "town": "Fall River",
     "first_start": "2026-12-21T18:30:00-05:00",
-    "rows": 2
-   },
-   {
-    "title": "Rhythm Is Going To Ge You",
-    "venue": "Fort Taber Community Center",
-    "town": "New Bedford",
-    "first_start": "2027-01-15T19:00:00-05:00",
     "rows": 2
    },
    {
@@ -574,8 +566,8 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 94,
-  "primary_only_series": 36,
+  "primary_only_count": 92,
+  "primary_only_series": 34,
   "coverage_ratio": 0.038
  },
  "tide_error": null
