@@ -1,8 +1,111 @@
 {
- "generated_at": "2026-12-20T01:01:05.853968+00:00",
- "pending_count": 0,
- "soon_count": 0,
- "approved_count": 48,
+ "generated_at": "2026-12-20T15:42:36.534187+00:00",
+ "pending_count": 3,
+ "soon_count": 1,
+ "approved_count": 57,
  "rejected_count": 0,
- "series": []
+ "series": [
+  {
+   "id": "dcdb7e0fd094",
+   "title": "Renew and Reset",
+   "venue": "",
+   "town": "",
+   "category": "Active",
+   "source_id": "south-coast-girls-walk",
+   "url": "https://www.southcoastgirlswalk.com/our-schedule/9nyj1suwcgttoqd1v7qoqjadtmml5h",
+   "cost": "",
+   "first_start": "2026-12-27T09:00:00-05:00",
+   "last_start": "2026-12-27T09:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-27T09:00:00-05:00",
+     "end": "2026-12-27T11:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Where has the time gone?! Somehow, we have already made it to our last walk of 2026! Join us this week for a Renew & Reset as we prepare for the year ahead by releasing what no longer serves us and welcoming fresh plans for 2027. We're kicking things off with an extended 1.5-hour social hour with th",
+   "categories": [
+    "Active"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2026-12-27T09:00:00-05:00",
+   "soon": true
+  },
+  {
+   "id": "7aa915ca2c21",
+   "title": "BREAK",
+   "venue": "",
+   "town": "",
+   "category": "Active",
+   "source_id": "south-coast-girls-walk",
+   "url": "https://www.southcoastgirlswalk.com/our-schedule/break",
+   "cost": "",
+   "first_start": "2026-12-28T08:00:00-05:00",
+   "last_start": "2026-12-28T08:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2026-12-28T08:00:00-05:00",
+     "end": "2027-01-16T17:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "What a season! After months of new experiences, friendships, fun events, and countless miles together, Erica, Sam, and the Ambassador team are taking a well-earned break to rest, reset, and plan for the 2027 walking season. We can't wait to kick things off with you soon! ✨",
+   "categories": [
+    "Active"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2026-12-28T08:00:00-05:00",
+   "soon": false
+  },
+  {
+   "id": "539f20f14322",
+   "title": "Woodcocks & Wine - Members Only!",
+   "venue": "DNRT Center @ Helfand Farm",
+   "town": "Dartmouth",
+   "category": "Nightlife",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/woodcocks-wine-members-only/",
+   "cost": "Free",
+   "first_start": "2027-03-05T17:00:00-05:00",
+   "last_start": "2027-03-05T17:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-03-05T17:00:00-05:00",
+     "end": "2027-03-05T19:00:00-05:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Join us at Helfand Farm for a fun members only event! We'll start off the evening indoors with a presentation about the American Woodcock, while guests enjoy a glass of wine. After the presentation, we'll head to the fields outside in hopes of viewing the unique mating ritual of these special birds.",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-03-05T17:00:00-05:00",
+   "soon": false
+  }
+ ]
 }
