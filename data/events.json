@@ -1,72 +1,8 @@
 {
- "generated_at": "2026-12-20T15:42:36.534187+00:00",
- "series_count": 60,
- "occurrence_count": 118,
+ "generated_at": "2026-12-21T01:18:13.908187+00:00",
+ "series_count": 46,
+ "occurrence_count": 104,
  "series": [
-  {
-   "id": "2f0ae701d40c",
-   "title": "Live Music: Ric Allendorf",
-   "venue": "Sakonnet Vineyard",
-   "town": "Little Compton",
-   "category": "Nightlife",
-   "source_id": "sakonnet-vineyard",
-   "url": "https://www.sakonnetwine.com/events/live-music-ric-allendorf-1",
-   "cost": "",
-   "first_start": "2026-12-19T13:00:00-05:00",
-   "last_start": "2026-12-19T13:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-19T13:00:00-05:00",
-     "end": "2026-12-19T16:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Sip, savor, and unwind with live music at Sakonnet Vineyard. Enjoy performances by talented local musicians while sipping your favorite estate-grown wines and taking in the beauty of the vineyard. Gather your friends and spend the afternoon with us!",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "5c6ba09dc6bc",
-   "title": "Jon Tyler",
-   "venue": "Cisco Brewers Kitchen & Bar",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "cisco-live-music",
-   "url": "https://www.ciscokitchenbar.com/live-music/",
-   "cost": "",
-   "first_start": "2026-12-19T19:00:00-05:00",
-   "last_start": "2026-12-19T19:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-19T19:00:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
   {
    "id": "74c627ad4d7a",
    "title": "Brunch: Bob Jennings from the legendary band Beatlejuice featuring Ed Grenga",
@@ -236,38 +172,6 @@
    ],
    "approval": "approved",
    "decided_by": "source trust",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "c3aa825f1b94",
-   "title": "Solstice Stroll",
-   "venue": "Destruction Brook Woods",
-   "town": "Dartmouth",
-   "category": "Active",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/solstice-stroll/",
-   "cost": "Free",
-   "first_start": "2026-12-21T10:00:00-05:00",
-   "last_start": "2026-12-21T10:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-21T10:00:00-05:00",
-     "end": "2026-12-21T11:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Happy Solstice! It's officially winter. Join Linda Vanderveer on a chilly hike through DNRT's largest property. Register here!",
-   "categories": [
-    "Active"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -806,38 +710,6 @@
    "edited_on": ""
   },
   {
-   "id": "4edf208dd814",
-   "title": "New Year's Day Hike",
-   "venue": "Dike Creek Reserve",
-   "town": "Dartmouth",
-   "category": "Seasonal",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/new-years-day-hike/",
-   "cost": "Free",
-   "first_start": "2027-01-01T10:00:00-05:00",
-   "last_start": "2027-01-01T10:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2027-01-01T10:00:00-05:00",
-     "end": "2027-01-01T11:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Happy New Year! Start 2027 on the right foot, with a hike through the beautiful Dike Creek Reserve. Led by Kathryn & Brian Gollub. Register here!",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
    "id": "b9f1f8ea5eff",
    "title": "Onset Bay New Year's Plunge!",
    "venue": "Onset Bay Center",
@@ -1215,38 +1087,6 @@
    "edited_on": ""
   },
   {
-   "id": "3c50cef38c67",
-   "title": "Long Dam Walk",
-   "venue": "Copicut Reservoir",
-   "town": "Fall River",
-   "category": "Active",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/long-dam-walk/",
-   "cost": "Free – $5",
-   "first_start": "2027-01-18T10:00:00-05:00",
-   "last_start": "2027-01-18T10:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2027-01-18T10:00:00-05:00",
-     "end": "2027-01-18T13:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "A group of DNRT volunteers and staff will lead you on a lengthy hike across the Copicut Dam and through various Reserves. This walk is approximately 6.5 miles and will take 2.5 - 3 hours. Free for DNRT members, $5 for general public. Sorry, no dogs allowed on this hike. Register here!",
-   "categories": [
-    "Active"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
    "id": "32167176f284",
    "title": "Chef Hiroki's omakase dinner",
    "venue": "Cisco Brewers Kitchen & Bar",
@@ -1283,38 +1123,6 @@
    ],
    "approval": "approved",
    "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "cb55ef4bccfc",
-   "title": "Winter Bird Walk",
-   "venue": "Ocean View Farm",
-   "town": "Dartmouth",
-   "category": "Active",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/winter-bird-walk/",
-   "cost": "Free",
-   "first_start": "2027-01-23T09:00:00-05:00",
-   "last_start": "2027-01-23T09:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2027-01-23T09:00:00-05:00",
-     "end": "2027-01-23T11:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Not all birds have gone south for winter (and some come to Massachusetts from further north!). Join us as we search for winter birds with Land Manager Linda Vanderveer. Registration opens December 23.",
-   "categories": [
-    "Active"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -1379,70 +1187,6 @@
    ],
    "approval": "approved",
    "decided_by": "source trust",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "1fb4658d47ec",
-   "title": "Wednesday Night Owl Prowl",
-   "venue": "Slocum's River Reserve",
-   "town": "Dartmouth",
-   "category": "Active",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/wednesday-night-owl-prowl/",
-   "cost": "Free",
-   "first_start": "2027-01-27T19:00:00-05:00",
-   "last_start": "2027-01-27T19:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2027-01-27T19:00:00-05:00",
-     "end": "2027-01-27T20:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Land Manager Linda Vanderveer will lead a group on a night hike through Slocum's River Reserve in search of Great Horned and Screech Owls. Registration opens December 27.",
-   "categories": [
-    "Active"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "4e90eeb75d65",
-   "title": "Thursday Night Owl Prowl",
-   "venue": "Slocum's River Reserve",
-   "town": "Dartmouth",
-   "category": "Active",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/thursday-owl-prowl/",
-   "cost": "Free",
-   "first_start": "2027-01-28T19:00:00-05:00",
-   "last_start": "2027-01-28T19:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2027-01-28T19:00:00-05:00",
-     "end": "2027-01-28T20:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Our Owl Prowls are very popular, so we are hosting two! Development & Outreach Specialist Kendra Parker will lead another group on a night hike through Slocum's River Reserve. Registration opens December 27.",
-   "categories": [
-    "Active"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -1545,38 +1289,6 @@
    "edited_on": ""
   },
   {
-   "id": "3a266f62aafe",
-   "title": "Lanterns (+Pizza!) for the Lunar New Year",
-   "venue": "DNRT Center @ Helfand Farm",
-   "town": "Dartmouth",
-   "category": "Seasonal",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/lanterns-pizza-for-the-lunar-new-year/",
-   "cost": "$10",
-   "first_start": "2027-02-05T17:30:00-05:00",
-   "last_start": "2027-02-05T17:30:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2027-02-05T17:30:00-05:00",
-     "end": "2027-02-05T19:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "We cannot wait to kick off our Year of the Goat scavenger hunt tomorrow. In preparation, we will be making paper lanterns and having a pizza dinner. This event is suitable for both children and adults. $10 per person. Registration opens January 5.",
-   "categories": [
-    "Seasonal"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
    "id": "0917615ad474",
    "title": "You've Still Got a Friend:",
    "venue": "The Zeiterion",
@@ -1603,38 +1315,6 @@
    ],
    "approval": "approved",
    "decided_by": "source trust",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "02593b07acba",
-   "title": "Year of the Goat Scavenger Hunt",
-   "venue": "Various Reserves",
-   "town": "Dartmouth",
-   "category": "Community",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/goathunt/",
-   "cost": "Free",
-   "first_start": "2027-02-06T00:00:00-05:00",
-   "last_start": "2027-02-06T00:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2027-02-06T00:00:00-05:00",
-     "end": "2027-03-31T23:59:59-04:00",
-     "all_day": true
-    }
-   ],
-   "summary": "Wooden goats have been painted by DNRT members and volunteers and can be found at different properties February 6 through March 31, 2027. Each goat has a descriptive sheet with it letting you know its name and story. Write down the name on your scavenger sheet. Find 10 goats total OR find 6 goats at",
-   "categories": [
-    "Community"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -1673,38 +1353,6 @@
    "edited_on": ""
   },
   {
-   "id": "f54e688a31cc",
-   "title": "Hikes for Tykes",
-   "venue": "",
-   "town": "Dartmouth",
-   "category": "Active",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/hikes-for-tykes/",
-   "cost": "$10",
-   "first_start": "2027-02-11T10:00:00-05:00",
-   "last_start": "2027-02-11T10:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2027-02-11T10:00:00-05:00",
-     "end": "2027-10-14T11:15:00-04:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Bring your little explorer as we journey through the woods! Each month we will visit a new property and have a new topic for your preschool aged explorer to learn about. All sessions include a take home activity (these take home packets cannot be guaranteed for those that sign up with less than 24 h",
-   "categories": [
-    "Active"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
    "id": "bad28f902f46",
    "title": "Jazz Jam",
    "venue": "The Zeiterion",
@@ -1736,38 +1384,6 @@
    ],
    "approval": "approved",
    "decided_by": "source trust",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "3d4da088d9dd",
-   "title": "Winter Walk",
-   "venue": "Frank Knowles/Little River Reserve",
-   "town": "Dartmouth",
-   "category": "Active",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/winter-walk/",
-   "cost": "Free",
-   "first_start": "2027-02-13T09:00:00-05:00",
-   "last_start": "2027-02-13T09:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2027-02-13T09:00:00-05:00",
-     "end": "2027-02-13T11:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Bundle up and let's hit the trails for a winter hike! Development & Outreach Specialist Kendra Parker will lead a group through this expansive property. This walk will be approximately 3.5 miles. Registration opens January 13.",
-   "categories": [
-    "Active"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
    "edits": {},
    "original": {},
    "edited_by": "",
@@ -1870,38 +1486,6 @@
    "edited_on": ""
   },
   {
-   "id": "e81930b80920",
-   "title": "Owl Pellet Dissection - School Vacation Activity",
-   "venue": "DNRT Center @ Helfand Farm",
-   "town": "Dartmouth",
-   "category": "Nightlife",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/owl-pellet-dissection-school-vacation-activity/",
-   "cost": "$10",
-   "first_start": "2027-02-17T10:00:00-05:00",
-   "last_start": "2027-02-17T10:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2027-02-17T10:00:00-05:00",
-     "end": "2027-02-17T11:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Owl pellets are the regurgitated remains of an owl's meal, including all the bones of the animals it ate. After eating, owls expel what cannot be digested as a pellet. Come to DNRT to pick apart a pellet and piece together what was for dinner. It might sound yucky, but it's a lot of fun! $10 per chi",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
    "id": "edf76b54b7be",
    "title": "Live Music: Dan Greaves",
    "venue": "Sakonnet Vineyard",
@@ -1996,42 +1580,6 @@
    "original": {},
    "edited_by": "",
    "edited_on": ""
-  },
-  {
-   "id": "621307b7c46f",
-   "title": "New England Ice Harvesting Talk",
-   "venue": "North Dartmouth Public Library",
-   "town": "Dartmouth",
-   "category": "Learn",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/neice/",
-   "cost": "",
-   "first_start": "2027-02-25T18:00:00-05:00",
-   "last_start": "2027-02-25T18:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2027-02-25T18:00:00-05:00",
-     "end": "2027-02-25T19:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Join DNRT and the Dartmouth Historical Society for this illustrated talk by Jane Hennedy as she provides a crystal-clear look into a process that was once commonplace for people in past centuries. The program includes examples from regional collections on food preservation methods used prior to ice",
-   "categories": [
-    "Learn"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {
-    "description": "Join DNRT and the Dartmouth Historical Society for this illustrated talk by Jane Hennedy as she provides a crystal-clear look into a process that was once commonplace for people in past centuries. The program includes examples from regional collections on food preservation methods used prior to ice"
-   },
-   "original": {
-    "description": "Join DNRT and the Dartmouth Historical Society for this illustrated talk by Jane Hennedy as she provides a crystal-clear look into a process that was once commonplace for people in past centuries. The program includes examples from regional collections on food preservation methods used prior to ice "
-   },
-   "edited_by": "cmandle015@gmail.com",
-   "edited_on": "2026-12-12"
   },
   {
    "id": "79ff41410330",
@@ -2130,38 +1678,6 @@
    "edited_on": ""
   },
   {
-   "id": "539f20f14322",
-   "title": "Woodcocks & Wine - Members Only!",
-   "venue": "DNRT Center @ Helfand Farm",
-   "town": "Dartmouth",
-   "category": "Nightlife",
-   "source_id": "dnrt",
-   "url": "https://dnrt.org/event/woodcocks-wine-members-only/",
-   "cost": "Free",
-   "first_start": "2027-03-05T17:00:00-05:00",
-   "last_start": "2027-03-05T17:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2027-03-05T17:00:00-05:00",
-     "end": "2027-03-05T19:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Join us at Helfand Farm for a fun members only event! We'll start off the evening indoors with a presentation about the American Woodcock, while guests enjoy a glass of wine. After the presentation, we'll head to the fields outside in hopes of viewing the unique mating ritual of these special birds.",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
    "id": "ea20f310458c",
    "title": "Ballet Meets the Beatles: An Afternoon of Iconic Sound and Dance",
    "venue": "The Zeiterion",
@@ -2210,6 +1726,38 @@
    "occurrences": [
     {
      "start": "2027-03-17T11:36:00-04:00",
+     "end": null,
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Arts"
+   ],
+   "approval": "approved",
+   "decided_by": "source trust",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "f55d9dbd3616",
+   "title": "Requiem for a Dream",
+   "venue": "The Zeiterion",
+   "town": "New Bedford",
+   "category": "Arts",
+   "source_id": "zeiterion",
+   "url": "https://zeiterion.org/events/requiem-for-a-dream",
+   "cost": "",
+   "first_start": "2027-03-20T19:30:00-04:00",
+   "last_start": "2027-03-20T19:30:00-04:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-03-20T19:30:00-04:00",
      "end": null,
      "all_day": false
     }
