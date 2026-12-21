@@ -1,76 +1,84 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 142,
-   "seconds": 3.75
+   "rows": 140,
+   "seconds": 8.52
   },
   "viva-fall-river": {
-   "rows": 203,
-   "seconds": 15.43
+   "rows": 202,
+   "seconds": 16.59
+  },
+  "dnrt": {
+   "rows": 17,
+   "seconds": 6.38
   },
   "zeiterion": {
-   "rows": 24,
-   "seconds": 0.35
+   "rows": 22,
+   "seconds": 0.39
   },
   "buzzards-bay-coalition": {
    "rows": 4,
-   "seconds": 9.41
+   "seconds": 9.76
+  },
+  "aha-next-aha": {
+   "rows": 0,
+   "seconds": 3.0
   },
   "cisco-live-music": {
-   "rows": 3,
-   "seconds": 0.41
+   "rows": 2,
+   "seconds": 0.23
   },
   "south-coast-places-for-people": {
    "rows": 0,
-   "seconds": 0.38
+   "seconds": 0.42
   },
   "south-coast-girls-walk": {
    "rows": 2,
-   "seconds": 0.58
+   "seconds": 0.51
   },
   "hatch-street-studios": {
-   "rows": 1,
-   "seconds": 0.38
+   "rows": 3,
+   "seconds": 0.32
   },
   "sakonnet-vineyard": {
    "rows": 9,
-   "seconds": 0.35
+   "seconds": 0.33
   },
   "standing-new-bedford": {
-   "rows": 61,
+   "rows": 62,
    "seconds": 0.0
   }
  },
- "errors": {
-  "dnrt": "JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 11 (char 12)",
-  "aha-next-aha": "ValueError: no listings found at https://ahanewbedford.org/next-aha/; the selectors are probably stale"
- },
- "primary_rows": 104,
+ "errors": {},
+ "primary_rows": 121,
  "dropped": {},
- "series": 46,
+ "series": 64,
  "approval": {
-  "approved": 44,
-  "pending": 2
+  "approved": 56,
+  "pending": 8
  },
  "by_town": {
-  "New Bedford": 31,
+  "New Bedford": 32,
+  "Dartmouth": 16,
   "Westport": 1,
   "Fairhaven": 1,
   "Little Compton": 9,
   "Acushnet": 1,
   "": 2,
-  "Wareham": 1
+  "Wareham": 1,
+  "Fall River": 1
  },
  "by_category": {
-  "Nightlife": 17,
   "Arts": 21,
-  "Seasonal": 2,
-  "Active": 5,
-  "Learn": 1
+  "Active": 15,
+  "Nightlife": 19,
+  "Seasonal": 3,
+  "Learn": 5,
+  "Community": 1
  },
  "by_cadence": {
-  "weekly": 5,
-  "once": 36,
+  "weekly": 4,
+  "once": 55,
   "monthly": 4,
   "weekends": 1
  },
@@ -85,16 +93,16 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 345,
-  "check_matched": 14,
-  "check_missed_rows": 331,
+  "check_total": 342,
+  "check_matched": 12,
+  "check_missed_rows": 330,
   "check_missed_series": 65,
   "check_missed": [
    {
     "title": "Weekend Brunch",
     "venue": "The Tipsy Toboggan",
     "town": "Fall River",
-    "first_start": "2026-12-20T10:00:00-05:00",
+    "first_start": "2026-12-26T10:00:00-05:00",
     "rows": 26
    },
    {
@@ -122,7 +130,7 @@
     "title": "KidZone",
     "venue": "New Bedford Art Museum",
     "town": "New Bedford",
-    "first_start": "2026-12-20T14:00:00-05:00",
+    "first_start": "2026-12-27T14:00:00-05:00",
     "rows": 13
    },
    {
@@ -137,13 +145,6 @@
     "venue": "New Bedford Whaling Museum",
     "town": "New Bedford",
     "first_start": "2026-12-21T14:00:00-05:00",
-    "rows": 13
-   },
-   {
-    "title": "Matt Silva Sunday Funday",
-    "venue": "The Tipsy Toboggan",
-    "town": "Fall River",
-    "first_start": "2026-12-20T16:00:00-05:00",
     "rows": 13
    },
    {
@@ -171,7 +172,7 @@
     "title": "Poppin' Prosecco with Primo! Brunch",
     "venue": "Primo on Water Street",
     "town": "Fall River",
-    "first_start": "2026-12-20T10:00:00-05:00",
+    "first_start": "2026-12-27T10:00:00-05:00",
     "rows": 13
    },
    {
@@ -192,7 +193,7 @@
     "title": "Tai Chi at Buttonwood Park",
     "venue": "Buttonwood Park 425 Hawthorn Street New Bedford, MA",
     "town": "New Bedford",
-    "first_start": "2026-12-20T09:30:00-05:00",
+    "first_start": "2026-12-27T09:30:00-05:00",
     "rows": 13
    },
    {
@@ -222,6 +223,13 @@
     "town": "Fall River",
     "first_start": "2026-12-24T18:00:00-05:00",
     "rows": 13
+   },
+   {
+    "title": "Matt Silva Sunday Funday",
+    "venue": "The Tipsy Toboggan",
+    "town": "Fall River",
+    "first_start": "2026-12-27T16:00:00-05:00",
+    "rows": 12
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
@@ -343,6 +351,13 @@
     "rows": 1
    },
    {
+    "title": "BodyBodyBody",
+    "venue": "The Launch",
+    "town": "New Bedford",
+    "first_start": "2027-01-02T20:00:00-05:00",
+    "rows": 1
+   },
+   {
     "title": "Breaking up Christmas",
     "venue": "Gallery X",
     "town": "New Bedford",
@@ -354,13 +369,6 @@
     "venue": "Bethel A.M.E. Church of Fall River",
     "town": "Fall River",
     "first_start": "2026-12-24T17:00:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "Christmas Candlelight Service",
-    "venue": "Seamen's Bethel",
-    "town": "New Bedford",
-    "first_start": "2026-12-20T16:00:00-05:00",
     "rows": 1
    },
    {
@@ -551,9 +559,9 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 90,
-  "primary_only_series": 32,
-  "coverage_ratio": 0.041
+  "primary_only_count": 91,
+  "primary_only_series": 34,
+  "coverage_ratio": 0.035
  },
  "tide_error": null
 }
