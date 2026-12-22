@@ -2,47 +2,47 @@
  "sources": {
   "explore-new-bedford": {
    "rows": 140,
-   "seconds": 8.52
+   "seconds": 3.92
   },
   "viva-fall-river": {
-   "rows": 202,
-   "seconds": 16.59
+   "rows": 203,
+   "seconds": 13.4
   },
   "dnrt": {
    "rows": 17,
-   "seconds": 6.38
+   "seconds": 0.21
   },
   "zeiterion": {
    "rows": 22,
-   "seconds": 0.39
+   "seconds": 0.32
   },
   "buzzards-bay-coalition": {
    "rows": 4,
-   "seconds": 9.76
+   "seconds": 8.04
   },
   "aha-next-aha": {
    "rows": 0,
-   "seconds": 3.0
+   "seconds": 2.86
   },
   "cisco-live-music": {
    "rows": 2,
-   "seconds": 0.23
+   "seconds": 0.14
   },
   "south-coast-places-for-people": {
    "rows": 0,
-   "seconds": 0.42
+   "seconds": 0.52
   },
   "south-coast-girls-walk": {
    "rows": 2,
-   "seconds": 0.51
+   "seconds": 0.58
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.32
+   "seconds": 0.54
   },
   "sakonnet-vineyard": {
    "rows": 9,
-   "seconds": 0.33
+   "seconds": 0.28
   },
   "standing-new-bedford": {
    "rows": 62,
@@ -93,9 +93,9 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 342,
+  "check_total": 343,
   "check_matched": 12,
-  "check_missed_rows": 330,
+  "check_missed_rows": 331,
   "check_missed_series": 65,
   "check_missed": [
    {
@@ -145,6 +145,13 @@
     "venue": "New Bedford Whaling Museum",
     "town": "New Bedford",
     "first_start": "2026-12-21T14:00:00-05:00",
+    "rows": 13
+   },
+   {
+    "title": "Matt Silva Sunday Funday",
+    "venue": "The Tipsy Toboggan",
+    "town": "Fall River",
+    "first_start": "2026-12-27T16:00:00-05:00",
     "rows": 13
    },
    {
@@ -223,13 +230,6 @@
     "town": "Fall River",
     "first_start": "2026-12-24T18:00:00-05:00",
     "rows": 13
-   },
-   {
-    "title": "Matt Silva Sunday Funday",
-    "venue": "The Tipsy Toboggan",
-    "town": "Fall River",
-    "first_start": "2026-12-27T16:00:00-05:00",
-    "rows": 12
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
