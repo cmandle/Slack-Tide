@@ -1,72 +1,8 @@
 {
- "generated_at": "2026-12-22T17:35:09.226074+00:00",
- "series_count": 63,
- "occurrence_count": 119,
+ "generated_at": "2026-12-23T02:26:35.887432+00:00",
+ "series_count": 61,
+ "occurrence_count": 117,
  "series": [
-  {
-   "id": "24ff8c41a93d",
-   "title": "Winter Solstice Sunset Stroll at Gooseberry Island",
-   "venue": "Gooseberry Island",
-   "town": "Westport",
-   "category": "Active",
-   "source_id": "buzzards-bay-coalition",
-   "url": "https://savebuzzardsbay.org/events/bay-adventures/winter-solstice-sunset-stroll-at-gooseberry-island",
-   "cost": "",
-   "first_start": "2026-12-21T15:00:00-05:00",
-   "last_start": "2026-12-21T15:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-21T15:00:00-05:00",
-     "end": "2026-12-21T16:30:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Celebrate the Winter Solstice with a Sunset Stroll at Gooseberry Island!",
-   "categories": [
-    "Active"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "7af003d72a33",
-   "title": "Winter Solstice Sunset Stroll at West Island",
-   "venue": "West Island Town Beach",
-   "town": "Fairhaven",
-   "category": "Active",
-   "source_id": "buzzards-bay-coalition",
-   "url": "https://savebuzzardsbay.org/events/bay-adventures/winter-solstice-sunset-stroll-at-west-island",
-   "cost": "",
-   "first_start": "2026-12-21T15:15:00-05:00",
-   "last_start": "2026-12-21T15:15:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-21T15:15:00-05:00",
-     "end": "2026-12-21T16:15:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Celebrate the Winter Solstice with a Sunset Stroll at West Island Town Beach.",
-   "categories": [
-    "Active"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
   {
    "id": "59a471eb1d08",
    "title": "Trivia night",
@@ -1363,7 +1299,7 @@
      "all_day": false
     }
    ],
-   "summary": "Land Manager Linda Vanderveer will lead a group on a night hike through Slocum's River Reserve in search of Great Horned and Screech Owls. Registration opens December 27.",
+   "summary": "Land Manager Linda Vanderveer will lead a group on a night hike through Slocum's River Reserve in search of Great Horned and Screech Owls. Register here!",
    "categories": [
     "Active"
    ],
@@ -1395,7 +1331,7 @@
      "all_day": false
     }
    ],
-   "summary": "Our Owl Prowls are very popular, so we are hosting two! Development & Outreach Specialist Kendra Parker will lead another group on a night hike through Slocum's River Reserve. Registration opens December 27.",
+   "summary": "Our Owl Prowls are very popular, so we are hosting two! Development & Outreach Specialist Kendra Parker will lead another group on a night hike through Slocum's River Reserve. Register here!",
    "categories": [
     "Active"
    ],
