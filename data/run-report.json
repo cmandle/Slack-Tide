@@ -1,20 +1,28 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 142,
-   "seconds": 3.89
+   "rows": 143,
+   "seconds": 2.89
   },
   "viva-fall-river": {
-   "rows": 199,
-   "seconds": 12.77
+   "rows": 200,
+   "seconds": 13.01
+  },
+  "dnrt": {
+   "rows": 16,
+   "seconds": 3.56
   },
   "zeiterion": {
    "rows": 22,
-   "seconds": 0.29
+   "seconds": 0.43
   },
   "buzzards-bay-coalition": {
    "rows": 2,
-   "seconds": 6.98
+   "seconds": 4.57
+  },
+  "aha-next-aha": {
+   "rows": 0,
+   "seconds": 3.19
   },
   "cisco-live-music": {
    "rows": 2,
@@ -26,49 +34,49 @@
   },
   "south-coast-girls-walk": {
    "rows": 2,
-   "seconds": 1.06
+   "seconds": 0.38
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.42
+   "seconds": 0.14
   },
   "sakonnet-vineyard": {
    "rows": 9,
-   "seconds": 0.28
+   "seconds": 0.13
   },
   "standing-new-bedford": {
    "rows": 61,
    "seconds": 0.0
   }
  },
- "errors": {
-  "dnrt": "JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 11 (char 12)",
-  "aha-next-aha": "ValueError: no listings found at https://ahanewbedford.org/next-aha/; the selectors are probably stale"
- },
- "primary_rows": 101,
+ "errors": {},
+ "primary_rows": 117,
  "dropped": {},
- "series": 45,
+ "series": 61,
  "approval": {
-  "approved": 41,
-  "pending": 4
+  "approved": 53,
+  "pending": 8
  },
  "by_town": {
   "New Bedford": 32,
   "Little Compton": 9,
   "Acushnet": 1,
   "": 2,
-  "Wareham": 1
+  "Dartmouth": 15,
+  "Wareham": 1,
+  "Fall River": 1
  },
  "by_category": {
-  "Nightlife": 17,
-  "Active": 3,
+  "Nightlife": 19,
+  "Active": 12,
   "Arts": 21,
-  "Seasonal": 1,
-  "Learn": 3
+  "Seasonal": 3,
+  "Learn": 5,
+  "Community": 1
  },
  "by_cadence": {
   "weekly": 4,
-  "once": 36,
+  "once": 52,
   "monthly": 4,
   "weekends": 1
  },
@@ -83,9 +91,9 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 341,
+  "check_total": 343,
   "check_matched": 17,
-  "check_missed_rows": 324,
+  "check_missed_rows": 326,
   "check_missed_series": 63,
   "check_missed": [
    {
@@ -159,6 +167,13 @@
     "rows": 13
    },
    {
+    "title": "Open Mic",
+    "venue": "The Vault Performing Arts Center & Pub",
+    "town": "New Bedford",
+    "first_start": "2026-12-29T20:00:00-05:00",
+    "rows": 13
+   },
+   {
     "title": "Poppin' Prosecco with Primo! Brunch",
     "venue": "Primo on Water Street",
     "town": "Fall River",
@@ -187,6 +202,13 @@
     "rows": 13
    },
    {
+    "title": "The Waiting Room - Comedy Open Mic",
+    "venue": "",
+    "town": "Fall River",
+    "first_start": "2026-12-29T19:30:00-05:00",
+    "rows": 13
+   },
+   {
     "title": "Thursday Night Trivia",
     "venue": "Saint James Irish Pub",
     "town": "Fall River",
@@ -206,20 +228,6 @@
     "town": "Fall River",
     "first_start": "2026-12-24T18:00:00-05:00",
     "rows": 13
-   },
-   {
-    "title": "Open Mic",
-    "venue": "The Vault Performing Arts Center & Pub",
-    "town": "New Bedford",
-    "first_start": "2026-12-29T20:00:00-05:00",
-    "rows": 12
-   },
-   {
-    "title": "The Waiting Room - Comedy Open Mic",
-    "venue": "",
-    "town": "Fall River",
-    "first_start": "2026-12-29T19:30:00-05:00",
-    "rows": 12
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
@@ -535,8 +543,8 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 89,
-  "primary_only_series": 33,
+  "primary_only_count": 90,
+  "primary_only_series": 34,
   "coverage_ratio": 0.05
  },
  "tide_error": null
