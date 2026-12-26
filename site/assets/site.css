@@ -612,6 +612,7 @@ a.cal-step:focus-visible { outline: 2px solid var(--st-ink); outline-offset: 2px
 .gate .who { font: 400 11px/16px var(--st-font-mono); }
 .gate .who b { font-weight: 500; }
 .gate .who a { text-decoration: underline; }
+.gate-link { font: 400 11px/16px var(--st-font-mono); text-decoration: underline; white-space: nowrap; }
 .adm-tabs { display: flex; gap: 6px; flex-wrap: wrap; border-bottom: 2px solid var(--st-ink); }
 .adm-tab { padding: 8px 12px; border: 1px solid var(--st-ink); border-bottom: 0; background: var(--st-paper); color: var(--st-ink); font: 700 12px/1 var(--st-font-sans); }
 .adm-tab[aria-current] { background: var(--st-yellow); }

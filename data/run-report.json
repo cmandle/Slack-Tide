@@ -2,80 +2,72 @@
  "sources": {
   "explore-new-bedford": {
    "rows": 141,
-   "seconds": 3.36
+   "seconds": 3.2
   },
   "viva-fall-river": {
    "rows": 199,
-   "seconds": 10.45
-  },
-  "dnrt": {
-   "rows": 16,
-   "seconds": 5.53
+   "seconds": 11.28
   },
   "zeiterion": {
    "rows": 22,
-   "seconds": 0.34
+   "seconds": 0.37
   },
   "buzzards-bay-coalition": {
    "rows": 2,
-   "seconds": 4.9
-  },
-  "aha-next-aha": {
-   "rows": 0,
-   "seconds": 0.33
+   "seconds": 4.95
   },
   "cisco-live-music": {
    "rows": 2,
-   "seconds": 0.12
+   "seconds": 0.52
   },
   "south-coast-places-for-people": {
    "rows": 0,
-   "seconds": 0.44
+   "seconds": 1.77
   },
   "south-coast-girls-walk": {
    "rows": 2,
-   "seconds": 0.55
+   "seconds": 0.21
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.23
+   "seconds": 0.2
   },
   "sakonnet-vineyard": {
    "rows": 9,
-   "seconds": 0.22
+   "seconds": 0.14
   },
   "standing-new-bedford": {
    "rows": 61,
    "seconds": 0.0
   }
  },
- "errors": {},
- "primary_rows": 117,
+ "errors": {
+  "dnrt": "JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 11 (char 12)",
+  "aha-next-aha": "ValueError: no listings found at https://ahanewbedford.org/next-aha/; the selectors are probably stale"
+ },
+ "primary_rows": 101,
  "dropped": {},
- "series": 61,
+ "series": 45,
  "approval": {
-  "approved": 53,
-  "pending": 8
+  "approved": 41,
+  "pending": 4
  },
  "by_town": {
   "Little Compton": 9,
   "Acushnet": 1,
   "New Bedford": 32,
   "": 2,
-  "Dartmouth": 15,
-  "Wareham": 1,
-  "Fall River": 1
+  "Wareham": 1
  },
  "by_category": {
-  "Nightlife": 19,
-  "Active": 12,
+  "Nightlife": 17,
+  "Active": 3,
   "Arts": 21,
-  "Seasonal": 3,
-  "Learn": 5,
-  "Community": 1
+  "Seasonal": 1,
+  "Learn": 3
  },
  "by_cadence": {
-  "once": 52,
+  "once": 36,
   "weekly": 4,
   "monthly": 4,
   "weekends": 1
@@ -543,8 +535,8 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 90,
-  "primary_only_series": 34,
+  "primary_only_count": 89,
+  "primary_only_series": 33,
   "coverage_ratio": 0.05
  },
  "tide_error": null
