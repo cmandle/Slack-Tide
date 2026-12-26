@@ -6,9 +6,12 @@ from pathlib import Path
 from .models import Series
 from .approval import pending_payload
 
-def write(series: list[Series], report: dict, out_dir: Path) -> Path:
+def write(series: list[Series], report: dict, out_dir: Path, now: datetime | None = None) -> Path:
+    """`now` is the run's own time when the caller has one. `generated_at` is what the next run
+    takes as the time of the last good read if a source fails in it (carryover.py), so it and
+    the report's `failing` entries are dated by the one clock."""
     out_dir.mkdir(parents=True, exist_ok=True)
-    now = datetime.now(timezone.utc)
+    now = now or datetime.now(timezone.utc)
     payload = {
         "generated_at": now.isoformat(),
         "series_count": len(series),
