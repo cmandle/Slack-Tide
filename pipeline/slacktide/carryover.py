@@ -30,13 +30,18 @@ What the run report records is `failing`, one entry per source in `errors`:
     carried_approved  how many of those are published
     carried_until  when the limit runs out
     not_carried    why nothing was kept, when nothing was: one of the reasons below
+
+The Runs tab shows an entry beside the source's error, and the Sunday review issue lists the
+failing sources under its count; `stamp`, `note` and `digest_lines` at the foot of this file
+write the sentences both use.
 """
 from __future__ import annotations
 import json
 from dataclasses import fields
 from datetime import datetime, timedelta
 from pathlib import Path
-from .config import CARRY_OVER_DAYS
+from zoneinfo import ZoneInfo
+from .config import CARRY_OVER_DAYS, TZ
 from .models import Occurrence, Series
 from .series import _cadence
 
@@ -171,3 +176,72 @@ def as_rows(carried: list[Series]) -> list[Occurrence]:
                 start=datetime.fromisoformat(o["start"]), end=None, all_day=bool(o.get("all_day")),
                 venue_raw=venue, town=town, url=s.url, venue=venue, category=s.category))
     return rows
+
+
+# ---------------------------------------------------------------- saying it
+# The Runs tab (build.admin_runs) and the Sunday review issue (digest_lines, below) say the
+# same things about a failing source, so the sentences are written once, here.
+
+def stamp(iso) -> str:
+    """'Sat Dec 26, 11:55 AM' in the site's time zone for one of the run report's timestamps;
+    '' for a missing or unreadable one."""
+    try:
+        d = datetime.fromisoformat(str(iso)).astimezone(ZoneInfo(TZ))
+    except ValueError:
+        return ""
+    return f'{d.strftime("%a %b")} {d.day}, {d.hour % 12 or 12}:{d.minute:02d} {"PM" if d.hour >= 12 else "AM"}'
+
+
+def note(entry: dict) -> str:
+    """What became of a failing source's listings: one of the report's `failing` entries as a
+    sentence. '' for a report from before the carry-over, which has none."""
+    if not entry:
+        return ""
+    good = stamp(entry.get("last_good"))
+    n = entry.get("carried_over") or 0
+    if n:
+        live = entry.get("carried_approved") or 0
+        until = stamp(entry.get("carried_until"))
+        return (f'{n} series carried over from the last good run{", " + good if good else ""}; {live} of them published.'
+                + (f' Kept until {until} if it keeps failing.' if until else ""))
+    why = str(entry.get("not_carried") or "")
+    if why == CHECK:
+        return ("A check source, so nothing to carry over: its rows are never published. "
+                "The coverage check covers only the check sources that answered.")
+    if why == EXPIRED:
+        return (f'Not carried over: last read {good or "too long ago"}, more than {CARRY_OVER_DAYS} days ago. '
+                'Its listings are off the site.')
+    if why == NOTHING:
+        return "Nothing to carry over: it had no listings in the last good run."
+    if why == ALL_PAST:
+        return "Nothing to carry over: every date it had has passed."
+    return f"Not carried over: {why}." if why else ""
+
+
+def digest_lines(report: dict, sources: dict[str, dict], runs_url: str) -> list[str]:
+    """The Sunday review issue's section on failing sources, as markdown lines for
+    approval.digest; [] when the last run had no errors. The limit leans on the weekly review
+    (config.CARRY_OVER_DAYS), so the review issue is where the approver is told: which sources,
+    since when, what was kept and until when, and what each one said."""
+    errors = report.get("errors") or {}
+    if not errors:
+        return []
+    failing = report.get("failing") or {}
+    n = len(errors)
+    lines = ["## Failing sources", "",
+             f"{n} source{'' if n == 1 else 's'} failed in the last run. A failing source keeps its last good listings "
+             f"for up to {CARRY_OVER_DAYS} days after it was last read, then they come down. "
+             f"Details on the Runs tab: {runs_url}", ""]
+    for sid, said in errors.items():
+        entry = failing.get(sid) if isinstance(failing.get(sid), dict) else {}
+        name = (sources.get(sid) or {}).get("name") or sid
+        parts = [f"**{name}** (`{sid}`)" if name != sid else f"**{sid}**"]
+        since = stamp(entry.get("since"))
+        if since:
+            runs = entry.get("runs") if isinstance(entry.get("runs"), int) else 0
+            parts.append(f"failing since {since}" + (f", {runs} failed runs in a row" if runs > 1 else ""))
+        if note(entry):
+            parts.append(note(entry))
+        parts.append("it said `" + " ".join(str(said).replace("`", "'").split())[:200] + "`")
+        lines.append("- " + " · ".join(parts))
+    return lines

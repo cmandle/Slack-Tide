@@ -236,7 +236,11 @@ def cmd_apply(args):
 def cmd_digest(args):
     p = DATA / "pending.json"
     pend = json.loads(p.read_text(encoding="utf-8")) if p.exists() else approval.pending_payload(_events()["series"])
-    print(approval.digest(pend, args.review_url))
+    # The sources failing in the last run, with what was carried over and until when (decision
+    # 19): the limit leans on the weekly review, so the review issue says it.
+    _, report = carryover.previous(DATA)
+    failing = carryover.digest_lines(report, _sources_by_id(), args.review_url.split("#")[0] + "#runs")
+    print(approval.digest(pend, args.review_url, failing))
     return 0
 
 def main(argv=None):

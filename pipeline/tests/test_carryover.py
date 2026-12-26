@@ -1,6 +1,7 @@
 """Decision 19: a source that fails in a run keeps the series the last good run read from it,
 with their approval state, for config.CARRY_OVER_DAYS after that last good read; the run report
-says so and the Runs tab shows it; and a source that raises gets one more try in the same run."""
+says so, and the Runs tab and the Sunday review issue show it; and a source that raises gets one
+more try in the same run."""
 import json
 from datetime import datetime, timedelta, timezone
 from types import SimpleNamespace
@@ -344,4 +345,59 @@ def test_runs_tab_reads_a_report_from_before_the_carry_over():
     """The report committed before this change has `errors` and nothing else about a failure."""
     runs = build.admin_runs({"errors": {"dnrt": "JSONDecodeError: boom"}, "primary_rows": 101, "series": 45})
     assert '<td class="note">JSONDecodeError: boom</td><td>·</td><td class="note">·</td>' in runs
-    assert build.run_stamp(None) == "" and build.run_stamp("soon") == "" and build.carried_note({}) == ""
+    assert carryover.stamp(None) == "" and carryover.stamp("soon") == "" and carryover.note({}) == ""
+
+
+# ---------------------------------------------------------------- the Sunday review issue
+
+def test_the_sunday_issue_lists_failing_sources(monkeypatch, tmp_path, capsys):
+    """The limit leans on the weekly review, so the review issue tells the approver which sources
+    are failing, since when, what was kept and until when."""
+    good = NOW - timedelta(days=3)   # Sunday noon Eastern
+    report = {"errors": {"dnrt": "JSONDecodeError: Expecting `property` name\n enclosed in double quotes", "explore": "ConnectionError: reset"},
+              "failing": {"dnrt": {"since": (good + timedelta(hours=12)).isoformat(), "runs": 6, "last_good": good.isoformat(),
+                                   "carried_over": 16, "carried_approved": 12, "carried_until": (good + WEEK).isoformat()},
+                          "explore": {"since": NOW.isoformat(), "runs": 1, "last_good": LAST_RUN.isoformat(), "carried_over": 0,
+                                      "not_carried": carryover.CHECK}}}
+    names = {"dnrt": {"id": "dnrt", "name": "Dartmouth Natural Resources Trust"}, "explore": {"id": "explore"}}
+    lines = carryover.digest_lines(report, names, "https://example.org/admin/#runs")
+    assert lines[:2] == ["## Failing sources", ""]
+    assert lines[2] == (f"2 sources failed in the last run. A failing source keeps its last good listings for up to "
+                        f"{config.CARRY_OVER_DAYS} days after it was last read, then they come down. "
+                        "Details on the Runs tab: https://example.org/admin/#runs")
+    assert lines[4:] == [
+        "- **Dartmouth Natural Resources Trust** (`dnrt`) · failing since Mon Dec 29, 12:00 AM, 6 failed runs in a row · "
+        "16 series carried over from the last good run, Sun Dec 28, 12:00 PM; 12 of them published. "
+        "Kept until Sun Jan 4, 12:00 PM if it keeps failing. · "
+        "it said `JSONDecodeError: Expecting 'property' name enclosed in double quotes`",
+        "- **explore** · failing since Wed Dec 31, 12:00 PM · A check source, so nothing to carry over: its rows are never "
+        "published. The coverage check covers only the check sources that answered. · it said `ConnectionError: reset`"]
+
+    # In the issue the section sits under the count, which stays the first line (review.yml
+    # echoes it), and ahead of the queue.
+    url = "https://www.slack-tide.org/admin/#queue"
+    pend = approval.pending_payload([record("queued", [2], status="pending")], now=NOW)
+    md = approval.digest(pend, url, lines)
+    assert md.splitlines()[0].startswith("**1 series waiting**")
+    assert md.index("**1 series waiting**") < md.index("## Failing sources") < md.index("## Starting within")
+    # A week with nothing waiting still says it; a run with no errors adds nothing.
+    quiet = approval.digest({"series": [], "pending_count": 0, "soon_count": 0}, url, lines)
+    assert "## Failing sources" in quiet and quiet.endswith("Nothing is waiting. Enjoy the evening.")
+    assert carryover.digest_lines({"errors": {}, "failing": {}}, names, "x") == [] and carryover.digest_lines({}, names, "x") == []
+    assert approval.digest(pend, url, []) == approval.digest(pend, url) and "Failing" not in approval.digest(pend, url)
+    # A report from before the carry-over has the error and nothing else to say.
+    old = carryover.digest_lines({"errors": {"dnrt": "JSONDecodeError: boom"}}, {}, "x")
+    assert old[2].startswith("1 source failed in the last run.") and old[4:] == ["- **dnrt** · it said `JSONDecodeError: boom`"]
+
+    # `slacktide digest`, as review.yml runs it, reads the last run's report beside the queue.
+    (tmp_path / "pending.json").write_text(json.dumps(pend), encoding="utf-8")
+    (tmp_path / "run-report.json").write_text(json.dumps(report), encoding="utf-8")
+    monkeypatch.setattr(cli, "DATA", tmp_path)
+    monkeypatch.setattr(cli, "_sources_by_id", lambda: names)
+    assert cli.cmd_digest(SimpleNamespace(review_url=url)) == 0
+    out = capsys.readouterr().out
+    assert out.splitlines()[0].startswith("**1 series waiting**")
+    assert "Details on the Runs tab: https://www.slack-tide.org/admin/#runs" in out and "(`dnrt`)" in out and "—" not in out
+    (tmp_path / "run-report.json").unlink()   # no report yet: the digest is the queue alone
+    assert cli.cmd_digest(SimpleNamespace(review_url=url)) == 0
+    assert "Failing sources" not in capsys.readouterr().out

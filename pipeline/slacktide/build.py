@@ -991,41 +991,9 @@ def admin_sources(report: dict, sources: dict[str, dict], tracker: list[dict]) -
             '<button type="button" class="submit" id="trk-save" disabled>Save the tracker</button>'
             '<span class="form-status" data-status role="status" aria-live="polite"></span></div></section>')
 
-def run_stamp(iso) -> str:
-    """'Sat Dec 26, 11:55 AM' in the site's time zone for one of the run report's timestamps;
-    '' for a missing or unreadable one."""
-    try:
-        d = datetime.fromisoformat(str(iso)).astimezone(ZoneInfo(config.TZ))
-    except ValueError:
-        return ""
-    return f'{d.strftime("%a %b")} {d.day}, {fmt_time(d)}'
-
-def carried_note(f: dict) -> str:
-    """What became of a failing source's listings, for the Runs tab: one of the report's
-    `failing` entries (carryover.py) as a sentence. '' for a report from before the carry-over."""
-    if not f:
-        return ""
-    good = run_stamp(f.get("last_good"))
-    n = f.get("carried_over") or 0
-    if n:
-        live = f.get("carried_approved") or 0
-        until = run_stamp(f.get("carried_until"))
-        return (f'{n} series carried over from the last good run{", " + good if good else ""}; {live} of them published. '
-                + (f'Kept until {until} if it keeps failing.' if until else ""))
-    why = str(f.get("not_carried") or "")
-    if why == carryover.CHECK:
-        return ("A check source, so nothing to carry over: its rows are never published. "
-                "The coverage check below covers only the check sources that answered.")
-    if why == carryover.EXPIRED:
-        return (f'Not carried over: last read {good or "too long ago"}, more than {config.CARRY_OVER_DAYS} days ago. '
-                'Its listings are off the site.')
-    if why == carryover.NOTHING:
-        return "Nothing to carry over: it had no listings in the last good run."
-    if why == carryover.ALL_PAST:
-        return "Nothing to carry over: every date it had has passed."
-    return f"Not carried over: {why}." if why else ""
-
 def admin_runs(report: dict) -> str:
+    """The Runs tab. Beside each source's error: since when it has been failing and what became
+    of its listings (decision 19), in the sentences carryover.py also gives the Sunday issue."""
     g = report.get("weekend_gate") or {}
     ap = report.get("approval") or {}
     rc = report.get("reconcile") or {}
@@ -1043,10 +1011,10 @@ def admin_runs(report: dict) -> str:
     for k, v in errors.items():
         f = failing.get(k) or {}
         runs = f.get("runs") or 0
-        since = run_stamp(f.get("since")) or "·"
+        since = carryover.stamp(f.get("since")) or "·"
         streak = f'<span class="sub">{runs} failed runs in a row</span>' if runs > 1 else ""
         err_rows += (f'<tr><td class="t">{esc(k)}</td><td class="note">{esc(v)}</td><td>{esc(since)}{streak}</td>'
-                     f'<td class="note">{esc(carried_note(f)) or "·"}</td></tr>')
+                     f'<td class="note">{esc(carryover.note(f)) or "·"}</td></tr>')
     second = ("" if not retried else
               '<p class="add-intro">Answered on the second try this run, so nothing of theirs was lost: '
               + esc("; ".join(f"{k} (the first try said {v})" for k, v in retried.items())) + '.</p>')
