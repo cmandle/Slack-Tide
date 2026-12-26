@@ -261,12 +261,17 @@ def reapply(data_dir: Path, sources: dict[str, dict], decisions: dict[str, dict]
     return counts
 
 
-def digest(pending: dict, review_url: str) -> str:
-    """Markdown for the Sunday review issue: counts, the soon list, then the rest by town."""
+def digest(pending: dict, review_url: str, notes: list[str] | None = None) -> str:
+    """Markdown for the Sunday review issue: counts, the soon list, then the rest by town.
+    `notes` are markdown lines that go under the count and ahead of the queue: what the approver
+    should know that is not a decision of theirs, which today is the sources that are failing
+    (carryover.digest_lines). The count stays the first line; review.yml echoes it."""
     rows = pending.get("series", [])
     lines = [f"**{pending.get('pending_count', len(rows))} series waiting**, "
              f"{pending.get('soon_count', 0)} of them starting within {SOON_DAYS} days. "
              f"Review and decide at {review_url}", ""]
+    if notes:
+        lines += [*notes, ""]
     if not rows:
         lines.append("Nothing is waiting. Enjoy the evening.")
         return "\n".join(lines)

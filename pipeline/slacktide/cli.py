@@ -2,16 +2,16 @@
 from __future__ import annotations
 import argparse, json, sys, time
 from collections import Counter
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
-from .config import TZ, CATEGORIES, EDITABLE_FIELDS, load_sources, load_venues
+from .config import TZ, CATEGORIES, EDITABLE_FIELDS, RETRY_PAUSE_SECONDS, load_sources, load_venues
 from .connectors import for_source
 from .normalize import normalize, venue_aliases
 from .series import collapse
 from .reconcile import reconcile
 from .export import write
-from . import approval
+from . import approval, carryover
 from . import tide as tide_mod
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -32,26 +32,50 @@ def fetch_tide(quiet=False) -> str | None:
         print(f"tide: {err} (keeping the previous tide.json, if any)", file=sys.stderr)
         return err
 
-def _ingest(sources, no_cache=False):
-    primary, check, errors, timings = [], [], {}, {}
-    for s in sources:
-        if not s.get("enabled", True):
-            continue
+def _ingest(sources, no_cache=False, pause=RETRY_PAUSE_SECONDS, sleep=time.sleep):
+    """Fetch every enabled source. A source that raises gets one more try: after every source
+    has had its first, the run waits once (`pause` seconds) and asks each failed one again,
+    never from the cache, where the first bad answer may be sitting. Returns the primary rows,
+    the check rows, `errors` (id to message, for the sources that failed twice), the timings and
+    `retried` (id to the first try's message, for the sources that answered on the second)."""
+    rows, errors, timings, retried = {}, {}, {}, {}
+    enabled = [s for s in sources if s.get("enabled", True)]
+
+    def attempt(s, cache):
         t0 = time.time()
         try:
-            occs = for_source(s).fetch() if not no_cache else for_source(s, cache=False).fetch()
+            occs = for_source(s).fetch() if cache else for_source(s, cache=False).fetch()
         except Exception as e:
-            errors[s["id"]] = f"{type(e).__name__}: {e}"
-            continue
+            return f"{type(e).__name__}: {e}"
+        rows[s["id"]] = occs
         timings[s["id"]] = {"rows": len(occs), "seconds": round(time.time() - t0, 2)}
-        (check if s.get("role") == "check" else primary).extend(occs)
+        return None
+
+    for s in enabled:
+        err = attempt(s, not no_cache)
+        if err:
+            errors[s["id"]] = err
+    if errors:
+        print(f"{', '.join(errors)}: failed; trying once more in {pause} s", file=sys.stderr)
+        sleep(pause)
+        for s in enabled:
+            if s["id"] not in errors:
+                continue
+            first, err = errors.pop(s["id"]), attempt(s, False)
+            if err:
+                errors[s["id"]] = err
+            else:
+                retried[s["id"]] = first
+    primary, check = [], []
+    for s in enabled:   # in registry order, whichever try answered
+        (check if s.get("role") == "check" else primary).extend(rows.get(s["id"], []))
     towns = {s["id"]: s.get("town", "") for s in sources}
     venues = {s["id"]: s.get("venue", "") for s in sources}
     categories = {s["id"]: s.get("default_category", "") for s in sources}
     aliases = venue_aliases(load_venues())
     normalize(primary, towns, venues, categories, aliases)
     normalize(check, towns, venues, categories, aliases)
-    return primary, check, errors, timings
+    return primary, check, errors, timings, retried
 
 def weekend_gate(series, now: datetime | None = None) -> dict:
     """Architecture decision 8: fifty distinct series on a typical weekend across at least five
@@ -67,14 +91,24 @@ def weekend_gate(series, now: datetime | None = None) -> dict:
             "passes": len(on) >= GATE_SERIES and len(towns) >= GATE_TOWNS}
 
 def cmd_run(args):
+    now = datetime.now(timezone.utc)
     sources = load_sources()
-    primary, check, errors, timings = _ingest(sources, args.no_cache)
+    by_id = {s["id"]: s for s in sources}
+    primary, check, errors, timings, retried = _ingest(sources, args.no_cache)
     series = collapse(primary)
-    decided = approval.apply(series, approval.load(), {s["id"]: s for s in sources})
+    # A source that failed keeps what the last run read from it (decision 19): read the last
+    # run's files before this one overwrites them.
+    carried, failing = carryover.carry(errors, by_id, *carryover.previous(DATA), now)
+    series = sorted(series + carried, key=lambda s: s.first_start)
+    decided = approval.apply(series, approval.load(), by_id)
+    carryover.count_approved(failing, carried)
     dropped = Counter(o.dropped for o in primary if o.dropped)
     gate = weekend_gate(series)
     report = {
         "sources": timings, "errors": errors,
+        # `retried` answered on the second try; `failing` is every source in `errors` with since
+        # when and what was kept for it; `carried_series` of `series` were kept, not read.
+        "retried": retried, "failing": failing, "carried_series": len(carried),
         "primary_rows": len(primary), "dropped": dict(dropped),
         "series": len(series),
         "approval": dict(decided),
@@ -82,11 +116,19 @@ def cmd_run(args):
         "by_category": dict(Counter(s.category or "(unclassified)" for s in series)),
         "by_cadence": dict(Counter(s.cadence for s in series)),
         "weekend_gate": gate,
-        "reconcile": reconcile(primary, check) if check else None,
+        "reconcile": reconcile(primary + carryover.as_rows(carried), check) if check else None,
         "tide_error": fetch_tide(quiet=True),
     }
-    p = write(series, report, DATA)
+    p = write(series, report, DATA, now)
     print(f"wrote {p}: {len(series)} series from {len(primary)} rows; dropped {dict(dropped)}; errors {errors}")
+    for sid, first in retried.items():
+        print(f"{sid}: answered on the second try (the first said {first})")
+    for sid, f in failing.items():
+        if f["carried_over"]:
+            print(f"{sid}: failing since {f['since']}; {f['carried_over']} series carried over from the last "
+                  f"good run ({f['last_good']}), kept until {f['carried_until']}")
+        else:
+            print(f"{sid}: failing since {f['since']}; nothing carried over ({f['not_carried']})")
     print(f"approval: {decided.get('approved', 0)} approved, {decided.get('pending', 0)} pending, "
           f"{decided.get('rejected', 0)} rejected; queue at data/pending.json")
     print(f"weekend gate ({gate['saturday']}): {gate['series']} series across {len(gate['towns'])} towns, "
@@ -194,7 +236,11 @@ def cmd_apply(args):
 def cmd_digest(args):
     p = DATA / "pending.json"
     pend = json.loads(p.read_text(encoding="utf-8")) if p.exists() else approval.pending_payload(_events()["series"])
-    print(approval.digest(pend, args.review_url))
+    # The sources failing in the last run, with what was carried over and until when (decision
+    # 19): the limit leans on the weekly review, so the review issue says it.
+    _, report = carryover.previous(DATA)
+    failing = carryover.digest_lines(report, _sources_by_id(), args.review_url.split("#")[0] + "#runs")
+    print(approval.digest(pend, args.review_url, failing))
     return 0
 
 def main(argv=None):
