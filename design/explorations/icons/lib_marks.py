@@ -1,4 +1,4 @@
-"""South Coast library: the marks (26 December 2026).
+"""Slack Tide library: the marks (26 December 2026).
 
 The first contact sheet's 24 marks stay where they were drawn, in make_icons.py. This
 file adds the rest in the same hand: the 24 unit grid, flat palette fills, ink outlines

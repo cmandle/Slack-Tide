@@ -1,4 +1,4 @@
-"""South Coast library (26 December 2026): icons, symbols and artwork to choose from.
+"""Slack Tide library (26 December 2026): icons, symbols and artwork to choose from.
 
 Writes library/index.html (one self-contained page), library/catalog.json and a standalone
 SVG for every piece under library/icons, library/symbols and library/art. Nothing here is
@@ -124,7 +124,7 @@ def use_options():
 def page(icons, syms, arts):
     total = len(icons) + len(syms) + len(arts)
     fresh = sum(1 for it in icons + syms + arts if it["new"])
-    h = ['<h1>South Coast library</h1>',
+    h = ['<h1>Slack Tide library</h1>',
          '<p class="intro">Icons, symbols and artwork to choose from, 26 December 2026. It starts '
          'from the 24 marks of the first contact sheet of 29 November and adds to them '
          'in the same hand. Choose a piece to see it large and in use, add it to the shortlist '
@@ -205,7 +205,7 @@ def page(icons, syms, arts):
     js = (HERE / "library.js").read_text("utf-8")
     # what the page is, for the search of the place it is published to; it names only what
     # the page itself shows
-    about = (f"The South Coast library: a browsable set of {len(icons)} icons, {len(syms)} line "
+    about = (f"The Slack Tide library: a browsable set of {len(icons)} icons, {len(syms)} line "
              f"symbols and {len(arts)} pieces of artwork such as stickers, seals, town stamps, "
              "map pins, scenes and patterns. Search or filter the pieces, recolour the icons, "
              "open one to see it large and in use, and build a shortlist to copy as text. Flat "
@@ -213,7 +213,7 @@ def page(icons, syms, arts):
              "sheet or an asset picker.")
     return ("<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'>"
             "<meta name='viewport' content='width=device-width,initial-scale=1'>"
-            "<meta name='robots' content='noindex'><title>South Coast library</title>"
+            "<meta name='robots' content='noindex'><title>Slack Tide library</title>"
             f'<meta name="claude:search" content="{esc(about)}">'
             f"<link rel='stylesheet' href='{FONTS}'><style>{css}</style></head>"
             f"<body><div class='frame'>{''.join(h)}</div><script>{js}</script></body></html>")

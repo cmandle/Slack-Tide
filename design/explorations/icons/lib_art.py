@@ -1,4 +1,4 @@
-"""South Coast library: the artwork (26 December 2026).
+"""Slack Tide library: the artwork (26 December 2026).
 
 Larger pieces composed from the marks in lib_marks.py: stickers, seals, town stamps, map
 pins, scenes, roundels, friezes, dividers and repeat patterns. Nothing here is drawn by

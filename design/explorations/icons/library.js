@@ -1,4 +1,4 @@
-/* South Coast library page. Inlined into library/index.html by make_library.py.
+/* Slack Tide library page. Inlined into library/index.html by make_library.py.
    Filters the cells, shows the chosen piece large and in use, and keeps a shortlist in
    this browser's local storage. No framework and no network. The page is also published
    as a private Claude artifact for the editors, which is why it starts no download, opens

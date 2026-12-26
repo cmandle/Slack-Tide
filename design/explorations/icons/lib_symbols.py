@@ -1,4 +1,4 @@
-"""South Coast library: the symbols (26 December 2026).
+"""Slack Tide library: the symbols (26 December 2026).
 
 Line glyphs for controls and listing details, one weight, no fill, drawn in the text
 colour. They extend the three the site already draws in build.py (calendar, pin, list:

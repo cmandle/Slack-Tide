@@ -1,4 +1,4 @@
-/* South Coast library page. Inlined into library/index.html by make_library.py.
+/* Slack Tide library page. Inlined into library/index.html by make_library.py.
    Values follow design/tokens.css: paper and grid, ink outlines, yellow for what is chosen. */
 :root{--ink:#1A1A1A;--paper:#F6F1EE;--canvas:#ECE6E0;--yellow:#FFEF6B;--coral:#FF6B6C;
 --grid:#C7D6DE;--rule:#A9C1CF;--sans:'Bricolage Grotesque',system-ui,sans-serif;
