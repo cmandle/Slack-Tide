@@ -240,6 +240,36 @@ def test_repository_art_and_icons_cover_every_category():
     for base in (build.DESIGN / "reference" / "icons", build.ASSETS / "icons"):
         assert {p.stem for p in base.glob("*.svg")} == {c.lower() for c in config.CATEGORIES} | {"all"}
 
+def test_admin_carries_the_library_when_the_design_folder_has_it(data, tmp_path, monkeypatch):
+    """The Slack Tide library is copied to admin/library/ as it is, behind the admin page's gate,
+    and linked from the sign-in strip. Without the file there is no link and no folder, and a copy
+    an earlier build left is removed."""
+    page = tmp_path / "library.html"
+    page.write_text("<!DOCTYPE html><title>Slack Tide library</title>", encoding="utf-8")
+    monkeypatch.setattr(build, "LIBRARY", page)
+    out = tmp_path / "site"
+    build.build(data, out, now=NOW)
+    admin = (out / "admin" / "index.html").read_text(encoding="utf-8")
+    gate = admin.split('id="gate"')[1].split("</div>")[0]
+    assert 'id="who"' in gate and '<a class="gate-link" href="library/">Icon and artwork library →</a>' in gate
+    assert (out / "admin" / "library" / "index.html").read_bytes() == page.read_bytes()
+    assert ".gate-link" in (out / "assets" / "site.css").read_text(encoding="utf-8")
+    monkeypatch.setattr(build, "LIBRARY", tmp_path / "missing.html")
+    build.build(data, out, now=NOW)
+    admin = (out / "admin" / "index.html").read_text(encoding="utf-8")
+    assert "gate-link" not in admin and 'href="library/"' not in admin and 'id="who"' in admin
+    assert not (out / "admin" / "library").exists()
+
+def test_repository_library_is_one_page_that_carries_what_it_shows():
+    """The build copies the one file, so the page must not reach for anything beside it: its
+    fonts apart, every address in it is a data: URI or a #name inside the page."""
+    import re
+    html = build.LIBRARY.read_text(encoding="utf-8")
+    assert "<title>Slack Tide library</title>" in html and "name='robots' content='noindex'" in html
+    outside = [r for r in re.findall(r"""(?:src|href)=["']([^"'#][^"']*)""", html)
+               if not r.startswith(("https://fonts.googleapis.com/", "data:"))]
+    assert outside == []
+
 def test_logo_crossbar_rides_low_water_then_rests():
     lo, hi = config.TIDE_LOGO_RANGE
     rest = build.LOGO_BAR_REST

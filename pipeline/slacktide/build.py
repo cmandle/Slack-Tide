@@ -30,6 +30,11 @@ ASSETS = Path(__file__).with_name("site_assets")
 # design/* branch before it is merged. Default: the design/ folder of this repository.
 DESIGN = Path(os.environ.get("SLACKTIDE_DESIGN") or ROOT / "design")
 ART = DESIGN / "art"
+# The Slack Tide library: icons, symbols and artwork for the editors to choose from, one page that
+# carries everything it shows, written by design/explorations/icons/make_library.py. The build
+# copies it as it is to admin/library/, behind the same sign-in as the admin page, whose sign-in
+# strip links to it (2026-12-26). Where the file is missing the link and the folder are left out.
+LIBRARY = DESIGN / "explorations" / "icons" / "library" / "index.html"
 SITE_NAME = "Slack Tide"
 REGION = "Swansea to Little Compton"
 UPCOMING_LIMIT = 60   # cards on the home page; the calendar carries the rest
@@ -1042,7 +1047,7 @@ def admin_people(approvers: list[dict]) -> str:
             f'<a href="https://one.dash.cloudflare.com/" target="_blank" rel="noopener">Open Cloudflare ↗</a></span></div></section>')
 
 def admin_page(now: datetime, pending: dict, report: dict, sources: dict[str, dict], tracker: list[dict], approvers: list[dict],
-               live: list[dict] | None = None) -> str:
+               live: list[dict] | None = None, library: bool = False) -> str:
     rel = "../"
     live = live or []
     gen = pending.get("generated_at", "")
@@ -1055,7 +1060,10 @@ def admin_page(now: datetime, pending: dict, report: dict, sources: dict[str, di
             f'<a class="adm-tab" href="#people">People<span class="n">{len(approvers)}</span></a></nav>')
     # Who is signed in, from Cloudflare Access. Saves go to the admin service on /admin/api/ (worker/),
     # which takes the approver's name from the same sign-in; there is nothing to set up on the page.
-    gate = '<div class="gate" id="gate"><span class="who" id="who">Checking who is signed in…</span></div>'
+    # The strip also carries the way to the library (LIBRARY above) when the build copied it:
+    # admin.js rewrites the who span only, so the link stands whatever the sign-in says.
+    lib = '<a class="gate-link" href="library/">Icon and artwork library →</a>' if library else ""
+    gate = f'<div class="gate" id="gate"><span class="who" id="who">Checking who is signed in…</span>{lib}</div>'
     body = (head("events", rel) +
             f'<main class="content admin" id="main" data-repo="{REPO}" data-approvals="{APPROVALS_PATH}" data-tracker="{TRACKER_PATH}" '
             f'data-approvers="{APPROVERS_PATH}" data-workflow="{INGEST_WORKFLOW}">'
@@ -1361,8 +1369,17 @@ def build(data_dir: Path, out: Path, now: datetime | None = None) -> dict:
     report_path = data_dir / "run-report.json"
     report = json.loads(report_path.read_text(encoding="utf-8")) if report_path.exists() else {}
     (out / "admin").mkdir(parents=True, exist_ok=True)
+    # The library rides along under admin/, so the Access gate on /admin/* covers it too.
+    lib_dir = out / "admin" / "library"
+    has_library = LIBRARY.is_file()
+    if has_library:
+        lib_dir.mkdir(exist_ok=True)
+        shutil.copyfile(LIBRARY, lib_dir / "index.html")
+    elif lib_dir.is_dir():
+        shutil.rmtree(lib_dir)
     (out / "admin" / "index.html").write_text(
-        admin_page(now, pending, report, sources, load_tracker(), load_approvers(), published(events["series"])), encoding="utf-8")
+        admin_page(now, pending, report, sources, load_tracker(), load_approvers(), published(events["series"]),
+                   library=has_library), encoding="utf-8")
     (out / "review").mkdir(parents=True, exist_ok=True)
     (out / "review" / "index.html").write_text(review_redirect(now), encoding="utf-8")
     live = published(events["series"])

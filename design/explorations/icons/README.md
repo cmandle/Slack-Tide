@@ -1,6 +1,6 @@
 # South Coast icons
 
-Two things live here: the first contact sheet of 29 November 2026 and the library of 26 December 2026 that grew out of it. Nothing in this folder is read by the site build.
+Two things live here: the first contact sheet of 29 November 2026 and the library of 26 December 2026 that grew out of it. The site build takes one file from this folder, `library/index.html`, and copies it to `/admin/library/` for the editors; nothing else here is read by it, and none of the drawings is in use on the site.
 
 ## The first contact sheet, 29 November 2026
 
@@ -36,7 +36,7 @@ Files:
 
 Run `python design/explorations/icons/make_library.py` after changing any of them. It needs nothing beyond Python.
 
-The editors' copy: the page is one file and loads nothing but its fonts, so it can be opened from disk, sent, or hosted as it is. Since 26 December 2026 a copy of `library/index.html` is a private Claude artifact, made from Luke's account and visible to him alone until he shares it from the artifact's own page. To bring it up to date, run the generator and publish the file to the same artifact again. Being hosted there is why the page starts no download and opens no dialog, keeps the chosen piece in the address as a plain `#name`, falls back to a text box when the clipboard is refused, and names the first contact sheet without linking to it.
+The editors' copy: the page is one file and loads nothing but its fonts, so it can be opened from disk, sent, or hosted as it is. The site build copies it as it is to `/admin/library/` (`LIBRARY` in `build.py`), behind the sign-in the approvers already use, and the admin page's sign-in strip links to it; that copy follows the repository, so a regenerated page is live after the next ingest run. A test in `pipeline/tests/test_build.py` holds the page to being one file. Also since 26 December 2026 a copy of `library/index.html` is a private Claude artifact, made from Luke's account and visible to him alone until he shares it from the artifact's own page. To bring it up to date, run the generator and publish the file to the same artifact again. Being hosted there is why the page starts no download and opens no dialog, keeps the chosen piece in the address as a plain `#name`, falls back to a text box when the clipboard is refused, and names the first contact sheet without linking to it.
 
 Things to know:
 
