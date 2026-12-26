@@ -1,48 +1,48 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 142,
-   "seconds": 2.77
+   "rows": 143,
+   "seconds": 4.16
   },
   "viva-fall-river": {
-   "rows": 197,
-   "seconds": 10.6
+   "rows": 201,
+   "seconds": 14.27
   },
   "dnrt": {
    "rows": 16,
-   "seconds": 2.96
+   "seconds": 0.39
   },
   "zeiterion": {
    "rows": 22,
-   "seconds": 0.37
+   "seconds": 0.3
   },
   "buzzards-bay-coalition": {
    "rows": 2,
-   "seconds": 5.81
+   "seconds": 7.66
   },
   "aha-next-aha": {
    "rows": 0,
-   "seconds": 3.06
+   "seconds": 2.66
   },
   "cisco-live-music": {
    "rows": 2,
-   "seconds": 0.15
+   "seconds": 0.25
   },
   "south-coast-places-for-people": {
    "rows": 0,
-   "seconds": 0.37
+   "seconds": 0.38
   },
   "south-coast-girls-walk": {
    "rows": 2,
-   "seconds": 0.34
+   "seconds": 0.68
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.16
+   "seconds": 0.58
   },
   "sakonnet-vineyard": {
    "rows": 9,
-   "seconds": 0.35
+   "seconds": 0.66
   },
   "standing-new-bedford": {
    "rows": 62,
@@ -91,10 +91,10 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 339,
+  "check_total": 344,
   "check_matched": 17,
-  "check_missed_rows": 322,
-  "check_missed_series": 62,
+  "check_missed_rows": 327,
+  "check_missed_series": 63,
   "check_missed": [
    {
     "title": "Weekend Brunch",
@@ -153,6 +153,13 @@
     "rows": 13
    },
    {
+    "title": "Musical Bingo",
+    "venue": "The Vault Performing Arts Center & Pub",
+    "town": "New Bedford",
+    "first_start": "2026-12-31T18:30:00-05:00",
+    "rows": 13
+   },
+   {
     "title": "Musical Bingo (weekly)",
     "venue": "The Liberal Club",
     "town": "Fall River",
@@ -202,6 +209,13 @@
     "rows": 13
    },
    {
+    "title": "Thursday Night Trivia",
+    "venue": "Saint James Irish Pub",
+    "town": "Fall River",
+    "first_start": "2026-12-31T20:00:00-05:00",
+    "rows": 13
+   },
+   {
     "title": "Wing Wednesday!!",
     "venue": "Saint James Irish Pub",
     "town": "Fall River",
@@ -209,25 +223,11 @@
     "rows": 13
    },
    {
-    "title": "Musical Bingo",
-    "venue": "The Vault Performing Arts Center & Pub",
-    "town": "New Bedford",
-    "first_start": "2026-12-31T18:30:00-05:00",
-    "rows": 12
-   },
-   {
-    "title": "Thursday Night Trivia",
-    "venue": "Saint James Irish Pub",
-    "town": "Fall River",
-    "first_start": "2026-12-31T20:00:00-05:00",
-    "rows": 12
-   },
-   {
     "title": "Zach Guillette Thursdays",
     "venue": "Canned Heat Craft Beer Co.",
     "town": "Fall River",
     "first_start": "2026-12-31T18:00:00-05:00",
-    "rows": 12
+    "rows": 13
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
@@ -235,6 +235,13 @@
     "town": "Fall River",
     "first_start": "2027-01-22T16:00:00-05:00",
     "rows": 5
+   },
+   {
+    "title": "Silent Book Club",
+    "venue": "Once Upon a Bookstore",
+    "town": "Fall River",
+    "first_start": "2026-12-31T18:30:00-05:00",
+    "rows": 4
    },
    {
     "title": "Aging Well: Senior LGBTQ+ Breakfast Club",
@@ -276,13 +283,6 @@
     "venue": "Fort Taber Community Center",
     "town": "New Bedford",
     "first_start": "2027-01-15T19:00:00-05:00",
-    "rows": 3
-   },
-   {
-    "title": "Silent Book Club",
-    "venue": "Once Upon a Bookstore",
-    "town": "Fall River",
-    "first_start": "2026-12-31T18:30:00-05:00",
     "rows": 3
    },
    {
@@ -346,6 +346,13 @@
     "venue": "Downtown New Bedford",
     "town": "New Bedford",
     "first_start": "2026-12-31T17:00:00-05:00",
+    "rows": 1
+   },
+   {
+    "title": "Cliff Cash live at the Narrows",
+    "venue": "Narrows Center for the Arts",
+    "town": "Fall River",
+    "first_start": "2027-03-25T20:00:00-04:00",
     "rows": 1
    },
    {
@@ -538,7 +545,7 @@
   ],
   "primary_only_count": 91,
   "primary_only_series": 34,
-  "coverage_ratio": 0.05
+  "coverage_ratio": 0.049
  },
  "tide_error": null
 }
