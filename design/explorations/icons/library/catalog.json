@@ -1,0 +1,2473 @@
+[
+ {
+  "id": "icon-whale",
+  "kind": "icon",
+  "group": "The sea",
+  "label": "Sperm whale",
+  "tags": "sea whaling new bedford moby museum",
+  "file": "icons/whale.svg",
+  "new": false,
+  "colour": "#86B2CB"
+ },
+ {
+  "id": "icon-fluke",
+  "kind": "icon",
+  "group": "The sea",
+  "label": "Whale's tail",
+  "tags": "sea whale tail watch",
+  "file": "icons/fluke.svg",
+  "new": false,
+  "colour": "#86B2CB"
+ },
+ {
+  "id": "icon-schooner",
+  "kind": "icon",
+  "group": "The sea",
+  "label": "Schooner",
+  "tags": "sea tall ship sail ernestina",
+  "file": "icons/schooner.svg",
+  "new": false,
+  "colour": "#86B2CB"
+ },
+ {
+  "id": "icon-sailboat",
+  "kind": "icon",
+  "group": "The sea",
+  "label": "Sailboat",
+  "tags": "sea sail regatta marion active",
+  "file": "icons/sailboat.svg",
+  "new": false,
+  "colour": "#6CCB77"
+ },
+ {
+  "id": "icon-dragger",
+  "kind": "icon",
+  "group": "The sea",
+  "label": "Fishing dragger",
+  "tags": "sea fishing boat scalloper fleet new bedford working waterfront",
+  "file": "icons/dragger.svg",
+  "new": true,
+  "colour": "#6CCB77"
+ },
+ {
+  "id": "icon-anchor",
+  "kind": "icon",
+  "group": "The sea",
+  "label": "Anchor",
+  "tags": "sea harbor ship mooring",
+  "file": "icons/anchor.svg",
+  "new": true,
+  "colour": "#86B2CB"
+ },
+ {
+  "id": "icon-wheel",
+  "kind": "icon",
+  "group": "The sea",
+  "label": "Ship's wheel",
+  "tags": "sea ship helm steer",
+  "file": "icons/wheel.svg",
+  "new": true,
+  "colour": "#FFA657"
+ },
+ {
+  "id": "icon-buoy",
+  "kind": "icon",
+  "group": "The sea",
+  "label": "Bell buoy",
+  "tags": "sea harbor channel marker",
+  "file": "icons/buoy.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-lifering",
+  "kind": "icon",
+  "group": "The sea",
+  "label": "Life ring",
+  "tags": "sea rescue ring fundraisers",
+  "file": "icons/lifering.svg",
+  "new": false,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-wave",
+  "kind": "icon",
+  "group": "The sea",
+  "label": "Breaking wave",
+  "tags": "sea surf beach swim tide water",
+  "file": "icons/wave.svg",
+  "new": true,
+  "colour": "#86B2CB"
+ },
+ {
+  "id": "icon-scallop",
+  "kind": "icon",
+  "group": "The sea",
+  "label": "Scallop",
+  "tags": "sea shellfish new bedford seafood seasonal",
+  "file": "icons/scallop.svg",
+  "new": false,
+  "colour": "#FFA657"
+ },
+ {
+  "id": "icon-quahog",
+  "kind": "icon",
+  "group": "The sea",
+  "label": "Quahog",
+  "tags": "sea clam shellfish chowder",
+  "file": "icons/quahog.svg",
+  "new": false,
+  "colour": "#B8C7D1"
+ },
+ {
+  "id": "icon-lobster",
+  "kind": "icon",
+  "group": "The sea",
+  "label": "Lobster",
+  "tags": "sea shellfish seafood dinner bake",
+  "file": "icons/lobster.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-crab",
+  "kind": "icon",
+  "group": "The sea",
+  "label": "Crab",
+  "tags": "sea shellfish blue crab shore",
+  "file": "icons/crab.svg",
+  "new": true,
+  "colour": "#86B2CB"
+ },
+ {
+  "id": "icon-starfish",
+  "kind": "icon",
+  "group": "The sea",
+  "label": "Sea star",
+  "tags": "sea shore tide pool beach star",
+  "file": "icons/starfish.svg",
+  "new": true,
+  "colour": "#FFA657"
+ },
+ {
+  "id": "icon-horseshoecrab",
+  "kind": "icon",
+  "group": "The sea",
+  "label": "Horseshoe crab",
+  "tags": "sea shore beach wildlife spring",
+  "file": "icons/horseshoecrab.svg",
+  "new": true,
+  "colour": "#FFA657"
+ },
+ {
+  "id": "icon-herring",
+  "kind": "icon",
+  "group": "The sea",
+  "label": "River herring",
+  "tags": "sea fish river run acushnet spring",
+  "file": "icons/herring.svg",
+  "new": false,
+  "colour": "#86B2CB"
+ },
+ {
+  "id": "icon-seal",
+  "kind": "icon",
+  "group": "The sea",
+  "label": "Harbor seal",
+  "tags": "sea animal winter wildlife",
+  "file": "icons/seal.svg",
+  "new": true,
+  "colour": "#B8C7D1"
+ },
+ {
+  "id": "icon-gull",
+  "kind": "icon",
+  "group": "The sea",
+  "label": "Gull on a piling",
+  "tags": "sea bird seagull piling dartmouth empty",
+  "file": "icons/gull.svg",
+  "new": false,
+  "colour": "#86B2CB"
+ },
+ {
+  "id": "icon-lighthouse",
+  "kind": "icon",
+  "group": "The shore",
+  "label": "Lighthouse",
+  "tags": "shore light ned's point palmer island mattapoisett",
+  "file": "icons/lighthouse.svg",
+  "new": false,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-pier",
+  "kind": "icon",
+  "group": "The shore",
+  "label": "Pier",
+  "tags": "shore dock wharf harbor waterfront",
+  "file": "icons/pier.svg",
+  "new": true,
+  "colour": "#FFA657"
+ },
+ {
+  "id": "icon-cannon",
+  "kind": "icon",
+  "group": "The shore",
+  "label": "Fort Phoenix cannon",
+  "tags": "shore fort phoenix fairhaven history",
+  "file": "icons/cannon.svg",
+  "new": false,
+  "colour": "#B8C7D1"
+ },
+ {
+  "id": "icon-bridge",
+  "kind": "icon",
+  "group": "The shore",
+  "label": "Braga Bridge",
+  "tags": "shore braga fall river",
+  "file": "icons/bridge.svg",
+  "new": false,
+  "colour": "#6CCB77"
+ },
+ {
+  "id": "icon-turbine",
+  "kind": "icon",
+  "group": "The shore",
+  "label": "Wind turbine",
+  "tags": "shore offshore wind energy terminal new bedford",
+  "file": "icons/turbine.svg",
+  "new": true,
+  "colour": "#B8C7D1"
+ },
+ {
+  "id": "icon-compass",
+  "kind": "icon",
+  "group": "The shore",
+  "label": "Compass rose",
+  "tags": "shore rose navigation all",
+  "file": "icons/compass.svg",
+  "new": false,
+  "colour": "#FFEF6B"
+ },
+ {
+  "id": "icon-spyglass",
+  "kind": "icon",
+  "group": "The shore",
+  "label": "Spyglass",
+  "tags": "shore telescope look learn",
+  "file": "icons/spyglass.svg",
+  "new": false,
+  "colour": "#C9A7E3"
+ },
+ {
+  "id": "icon-umbrella",
+  "kind": "icon",
+  "group": "The shore",
+  "label": "Beach umbrella",
+  "tags": "shore beach summer swim horseneck",
+  "file": "icons/umbrella.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-heron",
+  "kind": "icon",
+  "group": "The shore",
+  "label": "Great blue heron",
+  "tags": "shore bird marsh wildlife river walk",
+  "file": "icons/heron.svg",
+  "new": true,
+  "colour": "#86B2CB"
+ },
+ {
+  "id": "icon-osprey",
+  "kind": "icon",
+  "group": "The shore",
+  "label": "Osprey nest",
+  "tags": "shore bird marsh wildlife westport river",
+  "file": "icons/osprey.svg",
+  "new": true,
+  "colour": "#B8C7D1"
+ },
+ {
+  "id": "icon-beachrose",
+  "kind": "icon",
+  "group": "The shore",
+  "label": "Beach rose",
+  "tags": "shore flower dune summer garden rosa rugosa",
+  "file": "icons/beachrose.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-cattails",
+  "kind": "icon",
+  "group": "The shore",
+  "label": "Cattails",
+  "tags": "shore marsh wetland reeds land trust walk",
+  "file": "icons/cattails.svg",
+  "new": true,
+  "colour": "#FFA657"
+ },
+ {
+  "id": "icon-mill",
+  "kind": "icon",
+  "group": "Town",
+  "label": "Mill and stack",
+  "tags": "town factory textile fall river new bedford",
+  "file": "icons/mill.svg",
+  "new": false,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-millnight",
+  "kind": "icon",
+  "group": "Town",
+  "label": "Mill at night",
+  "tags": "town factory moon night nightlife",
+  "file": "icons/millnight.svg",
+  "new": false,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-townhall",
+  "kind": "icon",
+  "group": "Town",
+  "label": "Town hall and cupola",
+  "tags": "town civic cupola meeting community",
+  "file": "icons/townhall.svg",
+  "new": false,
+  "colour": "#B8C7D1"
+ },
+ {
+  "id": "icon-steeple",
+  "kind": "icon",
+  "group": "Town",
+  "label": "Meetinghouse steeple",
+  "tags": "town church seamen's bethel common concert community",
+  "file": "icons/steeple.svg",
+  "new": true,
+  "colour": "#B8C7D1"
+ },
+ {
+  "id": "icon-tripledecker",
+  "kind": "icon",
+  "group": "Town",
+  "label": "Triple-decker",
+  "tags": "town house housing neighborhood fall river new bedford community",
+  "file": "icons/tripledecker.svg",
+  "new": true,
+  "colour": "#6CCB77"
+ },
+ {
+  "id": "icon-storefront",
+  "kind": "icon",
+  "group": "Town",
+  "label": "Storefront",
+  "tags": "town shop bookstore downtown main street small business",
+  "file": "icons/storefront.svg",
+  "new": true,
+  "colour": "#FFEF6B"
+ },
+ {
+  "id": "icon-marquee",
+  "kind": "icon",
+  "group": "Town",
+  "label": "Theater marquee",
+  "tags": "town theatre zeiterion show film stage nightlife arts",
+  "file": "icons/marquee.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-streetlamp",
+  "kind": "icon",
+  "group": "Town",
+  "label": "Street lamp",
+  "tags": "town gas lamp cobblestone historic district night stroll nightlife",
+  "file": "icons/streetlamp.svg",
+  "new": true,
+  "colour": "#FFEF6B"
+ },
+ {
+  "id": "icon-bandstand",
+  "kind": "icon",
+  "group": "Town",
+  "label": "Bandstand",
+  "tags": "town gazebo common park concert summer community",
+  "file": "icons/bandstand.svg",
+  "new": true,
+  "colour": "#6CCB77"
+ },
+ {
+  "id": "icon-carousel",
+  "kind": "icon",
+  "group": "Town",
+  "label": "Carousel",
+  "tags": "town fair family children battleship cove ride",
+  "file": "icons/carousel.svg",
+  "new": true,
+  "colour": "#C9A7E3"
+ },
+ {
+  "id": "icon-battleship",
+  "kind": "icon",
+  "group": "Town",
+  "label": "Battleship",
+  "tags": "town battleship cove fall river museum history",
+  "file": "icons/battleship.svg",
+  "new": true,
+  "colour": "#B8C7D1"
+ },
+ {
+  "id": "icon-train",
+  "kind": "icon",
+  "group": "Town",
+  "label": "Commuter train",
+  "tags": "town south coast rail station transit getting there",
+  "file": "icons/train.svg",
+  "new": true,
+  "colour": "#C9A7E3"
+ },
+ {
+  "id": "icon-bicycle",
+  "kind": "icon",
+  "group": "Town",
+  "label": "Bicycle",
+  "tags": "town bike ride path active rail trail",
+  "file": "icons/bicycle.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-barn",
+  "kind": "icon",
+  "group": "Farm and land",
+  "label": "Barn",
+  "tags": "farm rochester westport",
+  "file": "icons/barn.svg",
+  "new": false,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-tractor",
+  "kind": "icon",
+  "group": "Farm and land",
+  "label": "Tractor",
+  "tags": "farm field harvest westport rochester",
+  "file": "icons/tractor.svg",
+  "new": true,
+  "colour": "#6CCB77"
+ },
+ {
+  "id": "icon-farmstand",
+  "kind": "icon",
+  "group": "Farm and land",
+  "label": "Farm stand",
+  "tags": "farm market stall farmers market produce seasonal",
+  "file": "icons/farmstand.svg",
+  "new": true,
+  "colour": "#FFA657"
+ },
+ {
+  "id": "icon-stonewall",
+  "kind": "icon",
+  "group": "Farm and land",
+  "label": "Stone wall",
+  "tags": "farm wall westport",
+  "file": "icons/stonewall.svg",
+  "new": false,
+  "colour": "#B8C7D1"
+ },
+ {
+  "id": "icon-hen",
+  "kind": "icon",
+  "group": "Farm and land",
+  "label": "Rhode Island Red",
+  "tags": "farm chicken rhode island red little compton",
+  "file": "icons/hen.svg",
+  "new": false,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-cow",
+  "kind": "icon",
+  "group": "Farm and land",
+  "label": "Dairy cow",
+  "tags": "farm dairy animal fair westport",
+  "file": "icons/cow.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-beehive",
+  "kind": "icon",
+  "group": "Farm and land",
+  "label": "Beehive",
+  "tags": "farm honey bees garden pollinator",
+  "file": "icons/beehive.svg",
+  "new": true,
+  "colour": "#FFEF6B"
+ },
+ {
+  "id": "icon-cranberry",
+  "kind": "icon",
+  "group": "Farm and land",
+  "label": "Cranberries",
+  "tags": "farm bog wareham harvest seasonal",
+  "file": "icons/cranberry.svg",
+  "new": false,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-pumpkin",
+  "kind": "icon",
+  "group": "Farm and land",
+  "label": "Pumpkin",
+  "tags": "farm fall autumn halloween harvest seasonal patch",
+  "file": "icons/pumpkin.svg",
+  "new": true,
+  "colour": "#FFA657"
+ },
+ {
+  "id": "icon-apple",
+  "kind": "icon",
+  "group": "Farm and land",
+  "label": "Apple",
+  "tags": "farm orchard fall picking school learn seasonal",
+  "file": "icons/apple.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-corn",
+  "kind": "icon",
+  "group": "Farm and land",
+  "label": "Sweet corn",
+  "tags": "farm summer harvest farm stand",
+  "file": "icons/corn.svg",
+  "new": true,
+  "colour": "#FFEF6B"
+ },
+ {
+  "id": "icon-grapes",
+  "kind": "icon",
+  "group": "Farm and land",
+  "label": "Grapes",
+  "tags": "farm vineyard wine westport rivers sakonnet tasting",
+  "file": "icons/grapes.svg",
+  "new": true,
+  "colour": "#C9A7E3"
+ },
+ {
+  "id": "icon-sunflower",
+  "kind": "icon",
+  "group": "Farm and land",
+  "label": "Sunflower",
+  "tags": "farm flower summer garden field",
+  "file": "icons/sunflower.svg",
+  "new": true,
+  "colour": "#FFEF6B"
+ },
+ {
+  "id": "icon-pine",
+  "kind": "icon",
+  "group": "Farm and land",
+  "label": "Pine",
+  "tags": "land tree forest freetown active",
+  "file": "icons/pine.svg",
+  "new": false,
+  "colour": "#6CCB77"
+ },
+ {
+  "id": "icon-leaf",
+  "kind": "icon",
+  "group": "Farm and land",
+  "label": "Maple leaf",
+  "tags": "land fall autumn foliage walk seasonal",
+  "file": "icons/leaf.svg",
+  "new": true,
+  "colour": "#FFA657"
+ },
+ {
+  "id": "icon-azulejo",
+  "kind": "icon",
+  "group": "Culture and table",
+  "label": "Azulejo tile",
+  "tags": "culture portuguese tile arts",
+  "file": "icons/azulejo.svg",
+  "new": false,
+  "colour": "#86B2CB"
+ },
+ {
+  "id": "icon-bunting",
+  "kind": "icon",
+  "group": "Culture and table",
+  "label": "Feast bunting",
+  "tags": "culture feast festival flags seasonal",
+  "file": "icons/bunting.svg",
+  "new": false,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-galo",
+  "kind": "icon",
+  "group": "Culture and table",
+  "label": "Barcelos rooster",
+  "tags": "culture portuguese folk feast luck rooster",
+  "file": "icons/galo.svg",
+  "new": true,
+  "colour": "#1A1A1A"
+ },
+ {
+  "id": "icon-guitarra",
+  "kind": "icon",
+  "group": "Culture and table",
+  "label": "Portuguese guitar",
+  "tags": "culture portuguese fado music strings nightlife",
+  "file": "icons/guitarra.svg",
+  "new": true,
+  "colour": "#FFA657"
+ },
+ {
+  "id": "icon-accordion",
+  "kind": "icon",
+  "group": "Culture and table",
+  "label": "Accordion",
+  "tags": "culture music folk feast dance nightlife",
+  "file": "icons/accordion.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-drum",
+  "kind": "icon",
+  "group": "Culture and table",
+  "label": "Drum",
+  "tags": "culture music parade band rhythm nightlife",
+  "file": "icons/drum.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-chowder",
+  "kind": "icon",
+  "group": "Culture and table",
+  "label": "Chowder",
+  "tags": "table food soup clam supper dinner",
+  "file": "icons/chowder.svg",
+  "new": true,
+  "colour": "#86B2CB"
+ },
+ {
+  "id": "icon-pint",
+  "kind": "icon",
+  "group": "Culture and table",
+  "label": "Pint",
+  "tags": "table beer brewery taproom nightlife",
+  "file": "icons/pint.svg",
+  "new": true,
+  "colour": "#FFEF6B"
+ },
+ {
+  "id": "icon-wineglass",
+  "kind": "icon",
+  "group": "Culture and table",
+  "label": "Wine glass",
+  "tags": "table wine vineyard tasting nightlife",
+  "file": "icons/wineglass.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-coffee",
+  "kind": "icon",
+  "group": "Culture and table",
+  "label": "Coffee",
+  "tags": "table cafe morning meetup community",
+  "file": "icons/coffee.svg",
+  "new": true,
+  "colour": "#86B2CB"
+ },
+ {
+  "id": "icon-icecream",
+  "kind": "icon",
+  "group": "Culture and table",
+  "label": "Ice cream",
+  "tags": "table summer dessert family treat",
+  "file": "icons/icecream.svg",
+  "new": true,
+  "colour": "#C9A7E3"
+ },
+ {
+  "id": "icon-microphone",
+  "kind": "icon",
+  "group": "Nightlife",
+  "label": "Microphone",
+  "tags": "nightlife open mic comedy karaoke singing music",
+  "file": "icons/microphone.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-record",
+  "kind": "icon",
+  "group": "Nightlife",
+  "label": "Record",
+  "tags": "nightlife vinyl dj music dance",
+  "file": "icons/record.svg",
+  "new": true,
+  "colour": "#B8C7D1"
+ },
+ {
+  "id": "icon-discoball",
+  "kind": "icon",
+  "group": "Nightlife",
+  "label": "Disco ball",
+  "tags": "nightlife dance party dj club",
+  "file": "icons/discoball.svg",
+  "new": true,
+  "colour": "#B8C7D1"
+ },
+ {
+  "id": "icon-cocktail",
+  "kind": "icon",
+  "group": "Nightlife",
+  "label": "Cocktail",
+  "tags": "nightlife bar drinks happy hour",
+  "file": "icons/cocktail.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-boot",
+  "kind": "icon",
+  "group": "Active",
+  "label": "Hiking boot",
+  "tags": "active hike walk trail land trust outdoors",
+  "file": "icons/boot.svg",
+  "new": true,
+  "colour": "#FFA657"
+ },
+ {
+  "id": "icon-sneaker",
+  "kind": "icon",
+  "group": "Active",
+  "label": "Running shoe",
+  "tags": "active run 5k race road walk fitness",
+  "file": "icons/sneaker.svg",
+  "new": true,
+  "colour": "#6CCB77"
+ },
+ {
+  "id": "icon-kayak",
+  "kind": "icon",
+  "group": "Active",
+  "label": "Kayak",
+  "tags": "active paddle river bay outdoors water",
+  "file": "icons/kayak.svg",
+  "new": true,
+  "colour": "#FFEF6B"
+ },
+ {
+  "id": "icon-binoculars",
+  "kind": "icon",
+  "group": "Active",
+  "label": "Binoculars",
+  "tags": "active birding bird walk wildlife watch",
+  "file": "icons/binoculars.svg",
+  "new": true,
+  "colour": "#B8C7D1"
+ },
+ {
+  "id": "icon-dog",
+  "kind": "icon",
+  "group": "Active",
+  "label": "Dog",
+  "tags": "active dog walk pets adoption shelter community",
+  "file": "icons/dog.svg",
+  "new": true,
+  "colour": "#FFA657"
+ },
+ {
+  "id": "icon-kite",
+  "kind": "icon",
+  "group": "Active",
+  "label": "Kite",
+  "tags": "active beach wind family spring",
+  "file": "icons/kite.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-masks",
+  "kind": "icon",
+  "group": "Arts",
+  "label": "Stage masks",
+  "tags": "arts theatre theater play drama stage",
+  "file": "icons/masks.svg",
+  "new": true,
+  "colour": "#FFEF6B"
+ },
+ {
+  "id": "icon-brush",
+  "kind": "icon",
+  "group": "Arts",
+  "label": "Paintbrush",
+  "tags": "arts painting class studio gallery",
+  "file": "icons/brush.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-camera",
+  "kind": "icon",
+  "group": "Arts",
+  "label": "Camera",
+  "tags": "arts photography photo exhibit walk",
+  "file": "icons/camera.svg",
+  "new": true,
+  "colour": "#B8C7D1"
+ },
+ {
+  "id": "icon-clapper",
+  "kind": "icon",
+  "group": "Arts",
+  "label": "Clapperboard",
+  "tags": "arts film movie screening cinema",
+  "file": "icons/clapper.svg",
+  "new": true,
+  "colour": "#B8C7D1"
+ },
+ {
+  "id": "icon-yarn",
+  "kind": "icon",
+  "group": "Arts",
+  "label": "Yarn and needles",
+  "tags": "arts craft knitting fiber makers circle",
+  "file": "icons/yarn.svg",
+  "new": true,
+  "colour": "#C9A7E3"
+ },
+ {
+  "id": "icon-pencil",
+  "kind": "icon",
+  "group": "Learn",
+  "label": "Pencil",
+  "tags": "learn write workshop class school",
+  "file": "icons/pencil.svg",
+  "new": true,
+  "colour": "#FFEF6B"
+ },
+ {
+  "id": "icon-lightbulb",
+  "kind": "icon",
+  "group": "Learn",
+  "label": "Light bulb",
+  "tags": "learn idea talk lecture workshop",
+  "file": "icons/lightbulb.svg",
+  "new": true,
+  "colour": "#FFEF6B"
+ },
+ {
+  "id": "icon-mortarboard",
+  "kind": "icon",
+  "group": "Learn",
+  "label": "Mortarboard",
+  "tags": "learn school college class graduation umass",
+  "file": "icons/mortarboard.svg",
+  "new": true,
+  "colour": "#C9A7E3"
+ },
+ {
+  "id": "icon-magnifier",
+  "kind": "icon",
+  "group": "Learn",
+  "label": "Magnifying glass",
+  "tags": "learn history research genealogy library look",
+  "file": "icons/magnifier.svg",
+  "new": true,
+  "colour": "#86B2CB"
+ },
+ {
+  "id": "icon-sun",
+  "kind": "icon",
+  "group": "Seasonal",
+  "label": "Sun",
+  "tags": "seasonal summer day beach weather",
+  "file": "icons/sun.svg",
+  "new": true,
+  "colour": "#FFEF6B"
+ },
+ {
+  "id": "icon-fireworks",
+  "kind": "icon",
+  "group": "Seasonal",
+  "label": "Fireworks",
+  "tags": "seasonal fourth july summer celebration festival night",
+  "file": "icons/fireworks.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-basket",
+  "kind": "icon",
+  "group": "Seasonal",
+  "label": "Market basket",
+  "tags": "seasonal market farmers produce harvest picnic",
+  "file": "icons/basket.svg",
+  "new": true,
+  "colour": "#FFA657"
+ },
+ {
+  "id": "icon-tulip",
+  "kind": "icon",
+  "group": "Seasonal",
+  "label": "Tulip",
+  "tags": "seasonal spring flower garden easter may",
+  "file": "icons/tulip.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-snowflake",
+  "kind": "icon",
+  "group": "Seasonal",
+  "label": "Snowflake",
+  "tags": "seasonal winter holiday snow cold stroll",
+  "file": "icons/snowflake.svg",
+  "new": true,
+  "colour": "#86B2CB"
+ },
+ {
+  "id": "icon-wreath",
+  "kind": "icon",
+  "group": "Seasonal",
+  "label": "Wreath",
+  "tags": "seasonal winter holiday christmas stroll december",
+  "file": "icons/wreath.svg",
+  "new": true,
+  "colour": "#6CCB77"
+ },
+ {
+  "id": "icon-ribbon",
+  "kind": "icon",
+  "group": "Fundraisers",
+  "label": "Awareness ribbon",
+  "tags": "fundraisers cause charity walk benefit",
+  "file": "icons/ribbon.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-ticket",
+  "kind": "icon",
+  "group": "Fundraisers",
+  "label": "Raffle ticket",
+  "tags": "fundraisers raffle admission gala tickets",
+  "file": "icons/ticket.svg",
+  "new": true,
+  "colour": "#FFEF6B"
+ },
+ {
+  "id": "icon-gift",
+  "kind": "icon",
+  "group": "Fundraisers",
+  "label": "Gift",
+  "tags": "fundraisers giving donation auction holiday toy drive",
+  "file": "icons/gift.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-jar",
+  "kind": "icon",
+  "group": "Fundraisers",
+  "label": "Donation jar",
+  "tags": "fundraisers donation coins collection charity",
+  "file": "icons/jar.svg",
+  "new": true,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-cupcake",
+  "kind": "icon",
+  "group": "Fundraisers",
+  "label": "Bake sale cupcake",
+  "tags": "fundraisers bake sale dessert supper",
+  "file": "icons/cupcake.svg",
+  "new": true,
+  "colour": "#C9A7E3"
+ },
+ {
+  "id": "icon-hand",
+  "kind": "icon",
+  "group": "Community",
+  "label": "Raised hand",
+  "tags": "community volunteer help vote sign up",
+  "file": "icons/hand.svg",
+  "new": true,
+  "colour": "#FFEF6B"
+ },
+ {
+  "id": "icon-megaphone",
+  "kind": "icon",
+  "group": "Community",
+  "label": "Megaphone",
+  "tags": "community announcement rally call notice",
+  "file": "icons/megaphone.svg",
+  "new": true,
+  "colour": "#FFA657"
+ },
+ {
+  "id": "icon-ballot",
+  "kind": "icon",
+  "group": "Community",
+  "label": "Ballot box",
+  "tags": "community vote election town meeting civic",
+  "file": "icons/ballot.svg",
+  "new": true,
+  "colour": "#86B2CB"
+ },
+ {
+  "id": "icon-bubbles",
+  "kind": "icon",
+  "group": "Community",
+  "label": "Conversation",
+  "tags": "community talk forum discussion meetup language",
+  "file": "icons/bubbles.svg",
+  "new": true,
+  "colour": "#86B2CB"
+ },
+ {
+  "id": "icon-seedling",
+  "kind": "icon",
+  "group": "Community",
+  "label": "Seedling",
+  "tags": "community garden planting cleanup green spring",
+  "file": "icons/seedling.svg",
+  "new": true,
+  "colour": "#6CCB77"
+ },
+ {
+  "id": "icon-tile-all",
+  "kind": "icon",
+  "group": "On the tiles today",
+  "label": "Splat",
+  "tags": "current tile all category",
+  "file": "icons/tile-all.svg",
+  "new": false,
+  "colour": "#FFEF6B"
+ },
+ {
+  "id": "icon-tile-nightlife",
+  "kind": "icon",
+  "group": "On the tiles today",
+  "label": "Note",
+  "tags": "current tile nightlife category",
+  "file": "icons/tile-nightlife.svg",
+  "new": false,
+  "colour": "#FF6B6C"
+ },
+ {
+  "id": "icon-tile-active",
+  "kind": "icon",
+  "group": "On the tiles today",
+  "label": "Tree",
+  "tags": "current tile active category",
+  "file": "icons/tile-active.svg",
+  "new": false,
+  "colour": "#6CCB77"
+ },
+ {
+  "id": "icon-tile-arts",
+  "kind": "icon",
+  "group": "On the tiles today",
+  "label": "Palette",
+  "tags": "current tile arts category",
+  "file": "icons/tile-arts.svg",
+  "new": false,
+  "colour": "#86B2CB"
+ },
+ {
+  "id": "icon-tile-learn",
+  "kind": "icon",
+  "group": "On the tiles today",
+  "label": "Open book",
+  "tags": "current tile learn category",
+  "file": "icons/tile-learn.svg",
+  "new": false,
+  "colour": "#C9A7E3"
+ },
+ {
+  "id": "icon-tile-seasonal",
+  "kind": "icon",
+  "group": "On the tiles today",
+  "label": "Tomato",
+  "tags": "current tile seasonal category",
+  "file": "icons/tile-seasonal.svg",
+  "new": false,
+  "colour": "#FFA657"
+ },
+ {
+  "id": "icon-tile-fundraisers",
+  "kind": "icon",
+  "group": "On the tiles today",
+  "label": "Heart",
+  "tags": "current tile fundraisers category",
+  "file": "icons/tile-fundraisers.svg",
+  "new": false,
+  "colour": "#FFEF6B"
+ },
+ {
+  "id": "icon-tile-community",
+  "kind": "icon",
+  "group": "On the tiles today",
+  "label": "Town hall",
+  "tags": "current tile community category",
+  "file": "icons/tile-community.svg",
+  "new": false,
+  "colour": "#B8C7D1"
+ },
+ {
+  "id": "symbol-pin",
+  "kind": "symbol",
+  "group": "Controls",
+  "label": "Map pin",
+  "tags": "map place location venue",
+  "file": "symbols/pin.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-calendar",
+  "kind": "symbol",
+  "group": "Controls",
+  "label": "Calendar",
+  "tags": "date month view",
+  "file": "symbols/calendar.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-list",
+  "kind": "symbol",
+  "group": "Controls",
+  "label": "List",
+  "tags": "view rows menu",
+  "file": "symbols/list.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-search",
+  "kind": "symbol",
+  "group": "Controls",
+  "label": "Search",
+  "tags": "find look",
+  "file": "symbols/search.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-sliders",
+  "kind": "symbol",
+  "group": "Controls",
+  "label": "Filters",
+  "tags": "filter settings refine",
+  "file": "symbols/sliders.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-chevron-down",
+  "kind": "symbol",
+  "group": "Controls",
+  "label": "Chevron down",
+  "tags": "select open more",
+  "file": "symbols/chevron-down.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-chevron-left",
+  "kind": "symbol",
+  "group": "Controls",
+  "label": "Chevron left",
+  "tags": "previous back month",
+  "file": "symbols/chevron-left.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-chevron-right",
+  "kind": "symbol",
+  "group": "Controls",
+  "label": "Chevron right",
+  "tags": "next forward month",
+  "file": "symbols/chevron-right.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-arrow-left",
+  "kind": "symbol",
+  "group": "Controls",
+  "label": "Arrow left",
+  "tags": "back previous",
+  "file": "symbols/arrow-left.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-arrow-right",
+  "kind": "symbol",
+  "group": "Controls",
+  "label": "Arrow right",
+  "tags": "next go more",
+  "file": "symbols/arrow-right.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-plus",
+  "kind": "symbol",
+  "group": "Controls",
+  "label": "Plus",
+  "tags": "add event more",
+  "file": "symbols/plus.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-close",
+  "kind": "symbol",
+  "group": "Controls",
+  "label": "Close",
+  "tags": "dismiss remove clear",
+  "file": "symbols/close.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-check",
+  "kind": "symbol",
+  "group": "Controls",
+  "label": "Check",
+  "tags": "done approved yes",
+  "file": "symbols/check.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-external",
+  "kind": "symbol",
+  "group": "Controls",
+  "label": "Leaves the site",
+  "tags": "link external source website open",
+  "file": "symbols/external.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-link",
+  "kind": "symbol",
+  "group": "Controls",
+  "label": "Link",
+  "tags": "copy url website",
+  "file": "symbols/link.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-share",
+  "kind": "symbol",
+  "group": "Controls",
+  "label": "Share",
+  "tags": "send export",
+  "file": "symbols/share.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-download",
+  "kind": "symbol",
+  "group": "Controls",
+  "label": "Download",
+  "tags": "save file calendar ics",
+  "file": "symbols/download.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-edit",
+  "kind": "symbol",
+  "group": "Controls",
+  "label": "Edit",
+  "tags": "pencil change admin",
+  "file": "symbols/edit.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-clock",
+  "kind": "symbol",
+  "group": "Listing details",
+  "label": "Time",
+  "tags": "clock hours when",
+  "file": "symbols/clock.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-repeat",
+  "kind": "symbol",
+  "group": "Listing details",
+  "label": "Repeats",
+  "tags": "series recurring weekly",
+  "file": "symbols/repeat.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-tag",
+  "kind": "symbol",
+  "group": "Listing details",
+  "label": "Price",
+  "tags": "cost free tag",
+  "file": "symbols/tag.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-ticket",
+  "kind": "symbol",
+  "group": "Listing details",
+  "label": "Ticket",
+  "tags": "admission tickets cost",
+  "file": "symbols/ticket.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-person",
+  "kind": "symbol",
+  "group": "Listing details",
+  "label": "Organizer",
+  "tags": "person approver posted by",
+  "file": "symbols/person.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-people",
+  "kind": "symbol",
+  "group": "Listing details",
+  "label": "Group",
+  "tags": "groups meetup members",
+  "file": "symbols/people.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-globe",
+  "kind": "symbol",
+  "group": "Listing details",
+  "label": "Website",
+  "tags": "web site link organizer",
+  "file": "symbols/globe.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-mail",
+  "kind": "symbol",
+  "group": "Listing details",
+  "label": "Email",
+  "tags": "contact message report",
+  "file": "symbols/mail.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-info",
+  "kind": "symbol",
+  "group": "Listing details",
+  "label": "About",
+  "tags": "information details",
+  "file": "symbols/info.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-flag",
+  "kind": "symbol",
+  "group": "Listing details",
+  "label": "Report",
+  "tags": "wrong spotted something report",
+  "file": "symbols/flag.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-verified",
+  "kind": "symbol",
+  "group": "States and access",
+  "label": "Verified organizer",
+  "tags": "provenance trusted shield",
+  "file": "symbols/verified.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-eye",
+  "kind": "symbol",
+  "group": "States and access",
+  "label": "Read by a person",
+  "tags": "provenance reviewed approved seen",
+  "file": "symbols/eye.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-canceled",
+  "kind": "symbol",
+  "group": "States and access",
+  "label": "Canceled",
+  "tags": "cancelled off state",
+  "file": "symbols/canceled.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-rescheduled",
+  "kind": "symbol",
+  "group": "States and access",
+  "label": "Rescheduled",
+  "tags": "moved new date state",
+  "file": "symbols/rescheduled.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-accessible",
+  "kind": "symbol",
+  "group": "States and access",
+  "label": "Accessible",
+  "tags": "wheelchair access",
+  "file": "symbols/accessible.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-family",
+  "kind": "symbol",
+  "group": "States and access",
+  "label": "Family friendly",
+  "tags": "children kids all ages",
+  "file": "symbols/family.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-paw",
+  "kind": "symbol",
+  "group": "States and access",
+  "label": "Dogs welcome",
+  "tags": "pets dog friendly",
+  "file": "symbols/paw.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-parking",
+  "kind": "symbol",
+  "group": "States and access",
+  "label": "Parking",
+  "tags": "car lot getting there",
+  "file": "symbols/parking.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-tide-rising",
+  "kind": "symbol",
+  "group": "Tide and weather",
+  "label": "Tide rising",
+  "tags": "tide flood coming in up",
+  "file": "symbols/tide-rising.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-tide-falling",
+  "kind": "symbol",
+  "group": "Tide and weather",
+  "label": "Tide falling",
+  "tags": "tide ebb going out down",
+  "file": "symbols/tide-falling.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-tide-slack",
+  "kind": "symbol",
+  "group": "Tide and weather",
+  "label": "Slack tide",
+  "tags": "tide slack still turn",
+  "file": "symbols/tide-slack.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-high-water",
+  "kind": "symbol",
+  "group": "Tide and weather",
+  "label": "High water",
+  "tags": "tide high staff gauge",
+  "file": "symbols/high-water.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-low-water",
+  "kind": "symbol",
+  "group": "Tide and weather",
+  "label": "Low water",
+  "tags": "tide low staff gauge",
+  "file": "symbols/low-water.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-north",
+  "kind": "symbol",
+  "group": "Tide and weather",
+  "label": "North",
+  "tags": "compass map direction",
+  "file": "symbols/north.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-sun",
+  "kind": "symbol",
+  "group": "Tide and weather",
+  "label": "Sun",
+  "tags": "weather fair day",
+  "file": "symbols/sun.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-moon",
+  "kind": "symbol",
+  "group": "Tide and weather",
+  "label": "Moon",
+  "tags": "night evening weather",
+  "file": "symbols/moon.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-cloud",
+  "kind": "symbol",
+  "group": "Tide and weather",
+  "label": "Cloud",
+  "tags": "weather overcast",
+  "file": "symbols/cloud.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-rain",
+  "kind": "symbol",
+  "group": "Tide and weather",
+  "label": "Rain date",
+  "tags": "weather rain or shine",
+  "file": "symbols/rain.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-wind",
+  "kind": "symbol",
+  "group": "Tide and weather",
+  "label": "Wind",
+  "tags": "weather breeze",
+  "file": "symbols/wind.svg",
+  "new": true
+ },
+ {
+  "id": "symbol-snow",
+  "kind": "symbol",
+  "group": "Tide and weather",
+  "label": "Snow",
+  "tags": "weather winter cold",
+  "file": "symbols/snow.svg",
+  "new": true
+ },
+ {
+  "id": "art-sticker-whale",
+  "kind": "art",
+  "group": "Stickers",
+  "label": "Sperm whale sticker",
+  "tags": "sticker hero badge circle sea whaling new bedford moby museum",
+  "file": "art/sticker-whale.svg",
+  "new": true
+ },
+ {
+  "id": "art-sticker-scallop",
+  "kind": "art",
+  "group": "Stickers",
+  "label": "Scallop sticker",
+  "tags": "sticker hero badge rosette sea shellfish new bedford seafood seasonal",
+  "file": "art/sticker-scallop.svg",
+  "new": true
+ },
+ {
+  "id": "art-sticker-lighthouse",
+  "kind": "art",
+  "group": "Stickers",
+  "label": "Lighthouse sticker",
+  "tags": "sticker hero badge square shore light ned's point palmer island mattapoisett",
+  "file": "art/sticker-lighthouse.svg",
+  "new": true
+ },
+ {
+  "id": "art-sticker-schooner",
+  "kind": "art",
+  "group": "Stickers",
+  "label": "Schooner sticker",
+  "tags": "sticker hero badge circle sea tall ship sail ernestina",
+  "file": "art/sticker-schooner.svg",
+  "new": true
+ },
+ {
+  "id": "art-sticker-galo",
+  "kind": "art",
+  "group": "Stickers",
+  "label": "Barcelos rooster sticker",
+  "tags": "sticker hero badge burst culture portuguese folk feast luck rooster",
+  "file": "art/sticker-galo.svg",
+  "new": true
+ },
+ {
+  "id": "art-sticker-cranberry",
+  "kind": "art",
+  "group": "Stickers",
+  "label": "Cranberries sticker",
+  "tags": "sticker hero badge rosette farm bog wareham harvest seasonal",
+  "file": "art/sticker-cranberry.svg",
+  "new": true
+ },
+ {
+  "id": "art-sticker-pumpkin",
+  "kind": "art",
+  "group": "Stickers",
+  "label": "Pumpkin sticker",
+  "tags": "sticker hero badge circle farm fall autumn halloween harvest seasonal patch",
+  "file": "art/sticker-pumpkin.svg",
+  "new": true
+ },
+ {
+  "id": "art-sticker-lobster",
+  "kind": "art",
+  "group": "Stickers",
+  "label": "Lobster sticker",
+  "tags": "sticker hero badge burst sea shellfish seafood dinner bake",
+  "file": "art/sticker-lobster.svg",
+  "new": true
+ },
+ {
+  "id": "art-sticker-bandstand",
+  "kind": "art",
+  "group": "Stickers",
+  "label": "Bandstand sticker",
+  "tags": "sticker hero badge square town gazebo common park concert summer community",
+  "file": "art/sticker-bandstand.svg",
+  "new": true
+ },
+ {
+  "id": "art-sticker-snowflake",
+  "kind": "art",
+  "group": "Stickers",
+  "label": "Snowflake sticker",
+  "tags": "sticker hero badge rosette seasonal winter holiday snow cold stroll",
+  "file": "art/sticker-snowflake.svg",
+  "new": true
+ },
+ {
+  "id": "art-sticker-sun",
+  "kind": "art",
+  "group": "Stickers",
+  "label": "Sun sticker",
+  "tags": "sticker hero badge burst seasonal summer day beach weather",
+  "file": "art/sticker-sun.svg",
+  "new": true
+ },
+ {
+  "id": "art-sticker-bunting",
+  "kind": "art",
+  "group": "Stickers",
+  "label": "Feast bunting sticker",
+  "tags": "sticker hero badge circle culture feast festival flags seasonal",
+  "file": "art/sticker-bunting.svg",
+  "new": true
+ },
+ {
+  "id": "art-seal-read",
+  "kind": "art",
+  "group": "Seals",
+  "label": "Read by a person seal",
+  "tags": "seal stamp round provenance approved",
+  "file": "art/seal-read.svg",
+  "new": true
+ },
+ {
+  "id": "art-seal-venue",
+  "kind": "art",
+  "group": "Seals",
+  "label": "Posted by the venue seal",
+  "tags": "seal stamp round provenance source",
+  "file": "art/seal-venue.svg",
+  "new": true
+ },
+ {
+  "id": "art-seal-organizer",
+  "kind": "art",
+  "group": "Seals",
+  "label": "Verified organizer seal",
+  "tags": "seal stamp round provenance trusted",
+  "file": "art/seal-organizer.svg",
+  "new": true
+ },
+ {
+  "id": "art-seal-coast",
+  "kind": "art",
+  "group": "Seals",
+  "label": "South Coast seal",
+  "tags": "seal stamp round about footer region",
+  "file": "art/seal-coast.svg",
+  "new": true
+ },
+ {
+  "id": "art-seal-events",
+  "kind": "art",
+  "group": "Seals",
+  "label": "Slack Tide seal",
+  "tags": "seal stamp round about footer social",
+  "file": "art/seal-events.svg",
+  "new": true
+ },
+ {
+  "id": "art-stamp-new-bedford-whale",
+  "kind": "art",
+  "group": "Town stamps",
+  "label": "New Bedford: sperm whale",
+  "tags": "stamp town mark new bedford whaling port",
+  "file": "art/stamp-new-bedford-whale.svg",
+  "new": true
+ },
+ {
+  "id": "art-stamp-fall-river-bridge",
+  "kind": "art",
+  "group": "Town stamps",
+  "label": "Fall River: braga bridge",
+  "tags": "stamp town mark fall river Braga Bridge",
+  "file": "art/stamp-fall-river-bridge.svg",
+  "new": true
+ },
+ {
+  "id": "art-stamp-dartmouth-gull",
+  "kind": "art",
+  "group": "Town stamps",
+  "label": "Dartmouth: gull on a piling",
+  "tags": "stamp town mark dartmouth Padanaram harbor",
+  "file": "art/stamp-dartmouth-gull.svg",
+  "new": true
+ },
+ {
+  "id": "art-stamp-fairhaven-cannon",
+  "kind": "art",
+  "group": "Town stamps",
+  "label": "Fairhaven: fort phoenix cannon",
+  "tags": "stamp town mark fairhaven Fort Phoenix",
+  "file": "art/stamp-fairhaven-cannon.svg",
+  "new": true
+ },
+ {
+  "id": "art-stamp-acushnet-herring",
+  "kind": "art",
+  "group": "Town stamps",
+  "label": "Acushnet: river herring",
+  "tags": "stamp town mark acushnet the river's herring run",
+  "file": "art/stamp-acushnet-herring.svg",
+  "new": true
+ },
+ {
+  "id": "art-stamp-westport-stonewall",
+  "kind": "art",
+  "group": "Town stamps",
+  "label": "Westport: stone wall",
+  "tags": "stamp town mark westport farm walls",
+  "file": "art/stamp-westport-stonewall.svg",
+  "new": true
+ },
+ {
+  "id": "art-stamp-somerset-schooner",
+  "kind": "art",
+  "group": "Town stamps",
+  "label": "Somerset: schooner",
+  "tags": "stamp town mark somerset shipbuilding",
+  "file": "art/stamp-somerset-schooner.svg",
+  "new": true
+ },
+ {
+  "id": "art-stamp-swansea-quahog",
+  "kind": "art",
+  "group": "Town stamps",
+  "label": "Swansea: quahog",
+  "tags": "stamp town mark swansea Mount Hope Bay shellfish",
+  "file": "art/stamp-swansea-quahog.svg",
+  "new": true
+ },
+ {
+  "id": "art-stamp-freetown-pine",
+  "kind": "art",
+  "group": "Town stamps",
+  "label": "Freetown: pine",
+  "tags": "stamp town mark freetown the state forest",
+  "file": "art/stamp-freetown-pine.svg",
+  "new": true
+ },
+ {
+  "id": "art-stamp-mattapoisett-lighthouse",
+  "kind": "art",
+  "group": "Town stamps",
+  "label": "Mattapoisett: lighthouse",
+  "tags": "stamp town mark mattapoisett Ned's Point Light",
+  "file": "art/stamp-mattapoisett-lighthouse.svg",
+  "new": true
+ },
+ {
+  "id": "art-stamp-marion-sailboat",
+  "kind": "art",
+  "group": "Town stamps",
+  "label": "Marion: sailboat",
+  "tags": "stamp town mark marion Sippican Harbor",
+  "file": "art/stamp-marion-sailboat.svg",
+  "new": true
+ },
+ {
+  "id": "art-stamp-rochester-barn",
+  "kind": "art",
+  "group": "Town stamps",
+  "label": "Rochester: barn",
+  "tags": "stamp town mark rochester farms and the country fair",
+  "file": "art/stamp-rochester-barn.svg",
+  "new": true
+ },
+ {
+  "id": "art-stamp-wareham-cranberry",
+  "kind": "art",
+  "group": "Town stamps",
+  "label": "Wareham: cranberries",
+  "tags": "stamp town mark wareham the bogs",
+  "file": "art/stamp-wareham-cranberry.svg",
+  "new": true
+ },
+ {
+  "id": "art-stamp-tiverton-scallop",
+  "kind": "art",
+  "group": "Town stamps",
+  "label": "Tiverton: scallop",
+  "tags": "stamp town mark tiverton a guess; needs a better one",
+  "file": "art/stamp-tiverton-scallop.svg",
+  "new": true
+ },
+ {
+  "id": "art-stamp-little-compton-hen",
+  "kind": "art",
+  "group": "Town stamps",
+  "label": "Little Compton: rhode island red",
+  "tags": "stamp town mark little compton the Rhode Island Red",
+  "file": "art/stamp-little-compton-hen.svg",
+  "new": true
+ },
+ {
+  "id": "art-stamp-new-bedford-dragger",
+  "kind": "art",
+  "group": "Town stamps",
+  "label": "New Bedford: fishing dragger",
+  "tags": "stamp town mark new bedford the fishing fleet",
+  "file": "art/stamp-new-bedford-dragger.svg",
+  "new": true
+ },
+ {
+  "id": "art-stamp-fall-river-battleship",
+  "kind": "art",
+  "group": "Town stamps",
+  "label": "Fall River: battleship",
+  "tags": "stamp town mark fall river Battleship Cove",
+  "file": "art/stamp-fall-river-battleship.svg",
+  "new": true
+ },
+ {
+  "id": "art-stamp-westport-grapes",
+  "kind": "art",
+  "group": "Town stamps",
+  "label": "Westport: grapes",
+  "tags": "stamp town mark westport the vineyards",
+  "file": "art/stamp-westport-grapes.svg",
+  "new": true
+ },
+ {
+  "id": "art-stamp-tiverton-osprey",
+  "kind": "art",
+  "group": "Town stamps",
+  "label": "Tiverton: osprey nest",
+  "tags": "stamp town mark tiverton the Sakonnet River; still a guess",
+  "file": "art/stamp-tiverton-osprey.svg",
+  "new": true
+ },
+ {
+  "id": "art-pin-nightlife",
+  "kind": "art",
+  "group": "Map pins",
+  "label": "Nightlife pin",
+  "tags": "pin map category nightlife",
+  "file": "art/pin-nightlife.svg",
+  "new": true
+ },
+ {
+  "id": "art-pin-active",
+  "kind": "art",
+  "group": "Map pins",
+  "label": "Active pin",
+  "tags": "pin map category active",
+  "file": "art/pin-active.svg",
+  "new": true
+ },
+ {
+  "id": "art-pin-arts",
+  "kind": "art",
+  "group": "Map pins",
+  "label": "Arts pin",
+  "tags": "pin map category arts",
+  "file": "art/pin-arts.svg",
+  "new": true
+ },
+ {
+  "id": "art-pin-learn",
+  "kind": "art",
+  "group": "Map pins",
+  "label": "Learn pin",
+  "tags": "pin map category learn",
+  "file": "art/pin-learn.svg",
+  "new": true
+ },
+ {
+  "id": "art-pin-seasonal",
+  "kind": "art",
+  "group": "Map pins",
+  "label": "Seasonal pin",
+  "tags": "pin map category seasonal",
+  "file": "art/pin-seasonal.svg",
+  "new": true
+ },
+ {
+  "id": "art-pin-fundraisers",
+  "kind": "art",
+  "group": "Map pins",
+  "label": "Fundraisers pin",
+  "tags": "pin map category fundraisers",
+  "file": "art/pin-fundraisers.svg",
+  "new": true
+ },
+ {
+  "id": "art-pin-community",
+  "kind": "art",
+  "group": "Map pins",
+  "label": "Community pin",
+  "tags": "pin map category community",
+  "file": "art/pin-community.svg",
+  "new": true
+ },
+ {
+  "id": "art-pin-new-bedford",
+  "kind": "art",
+  "group": "Map pins",
+  "label": "New Bedford town pin",
+  "tags": "pin map town centre dashed new bedford",
+  "file": "art/pin-new-bedford.svg",
+  "new": true
+ },
+ {
+  "id": "art-pin-fall-river",
+  "kind": "art",
+  "group": "Map pins",
+  "label": "Fall River town pin",
+  "tags": "pin map town centre dashed fall river",
+  "file": "art/pin-fall-river.svg",
+  "new": true
+ },
+ {
+  "id": "art-pin-fairhaven",
+  "kind": "art",
+  "group": "Map pins",
+  "label": "Fairhaven town pin",
+  "tags": "pin map town centre dashed fairhaven",
+  "file": "art/pin-fairhaven.svg",
+  "new": true
+ },
+ {
+  "id": "art-pin-mattapoisett",
+  "kind": "art",
+  "group": "Map pins",
+  "label": "Mattapoisett town pin",
+  "tags": "pin map town centre dashed mattapoisett",
+  "file": "art/pin-mattapoisett.svg",
+  "new": true
+ },
+ {
+  "id": "art-pin-wareham",
+  "kind": "art",
+  "group": "Map pins",
+  "label": "Wareham town pin",
+  "tags": "pin map town centre dashed wareham",
+  "file": "art/pin-wareham.svg",
+  "new": true
+ },
+ {
+  "id": "art-pin-little-compton",
+  "kind": "art",
+  "group": "Map pins",
+  "label": "Little Compton town pin",
+  "tags": "pin map town centre dashed little compton",
+  "file": "art/pin-little-compton.svg",
+  "new": true
+ },
+ {
+  "id": "art-scene-tide",
+  "kind": "art",
+  "group": "Scenes",
+  "label": "Nothing on the tide",
+  "tags": "scene spot illustration empty state gull piling water quiet",
+  "file": "art/scene-tide.svg",
+  "new": true
+ },
+ {
+  "id": "art-scene-harbor",
+  "kind": "art",
+  "group": "Scenes",
+  "label": "Harbor",
+  "tags": "scene spot illustration harbor schooner lighthouse fleet waterfront about",
+  "file": "art/scene-harbor.svg",
+  "new": true
+ },
+ {
+  "id": "art-scene-farm",
+  "kind": "art",
+  "group": "Scenes",
+  "label": "Farm",
+  "tags": "scene spot illustration farm barn field westport rochester little compton",
+  "file": "art/scene-farm.svg",
+  "new": true
+ },
+ {
+  "id": "art-scene-milltown",
+  "kind": "art",
+  "group": "Scenes",
+  "label": "Mill town at night",
+  "tags": "scene spot illustration town mill night fall river new bedford nightlife",
+  "file": "art/scene-milltown.svg",
+  "new": true
+ },
+ {
+  "id": "art-scene-feast",
+  "kind": "art",
+  "group": "Scenes",
+  "label": "Feast on the common",
+  "tags": "scene spot illustration feast festival bandstand bunting summer music",
+  "file": "art/scene-feast.svg",
+  "new": true
+ },
+ {
+  "id": "art-scene-bog",
+  "kind": "art",
+  "group": "Scenes",
+  "label": "Bog at harvest",
+  "tags": "scene spot illustration cranberry bog fall harvest wareham seasonal",
+  "file": "art/scene-bog.svg",
+  "new": true
+ },
+ {
+  "id": "art-scene-stroll",
+  "kind": "art",
+  "group": "Scenes",
+  "label": "Winter stroll",
+  "tags": "scene spot illustration winter holiday stroll downtown december seasonal",
+  "file": "art/scene-stroll.svg",
+  "new": true
+ },
+ {
+  "id": "art-roundel-coast",
+  "kind": "art",
+  "group": "Roundels",
+  "label": "South Coast roundel",
+  "tags": "roundel collage about social image two colours",
+  "file": "art/roundel-coast.svg",
+  "new": false
+ },
+ {
+  "id": "art-roundel-harbor",
+  "kind": "art",
+  "group": "Roundels",
+  "label": "Harbor roundel",
+  "tags": "roundel collage about social image two colours",
+  "file": "art/roundel-harbor.svg",
+  "new": true
+ },
+ {
+  "id": "art-roundel-farm",
+  "kind": "art",
+  "group": "Roundels",
+  "label": "Farm roundel",
+  "tags": "roundel collage about social image two colours",
+  "file": "art/roundel-farm.svg",
+  "new": true
+ },
+ {
+  "id": "art-roundel-town",
+  "kind": "art",
+  "group": "Roundels",
+  "label": "Town roundel",
+  "tags": "roundel collage about social image two colours",
+  "file": "art/roundel-town.svg",
+  "new": true
+ },
+ {
+  "id": "art-frieze-coast",
+  "kind": "art",
+  "group": "Friezes",
+  "label": "The coverage area",
+  "tags": "frieze footer rule strip skyline",
+  "file": "art/frieze-coast.svg",
+  "new": false
+ },
+ {
+  "id": "art-frieze-harbor",
+  "kind": "art",
+  "group": "Friezes",
+  "label": "Along the harbor",
+  "tags": "frieze footer rule strip skyline",
+  "file": "art/frieze-harbor.svg",
+  "new": true
+ },
+ {
+  "id": "art-frieze-town",
+  "kind": "art",
+  "group": "Friezes",
+  "label": "Down the main street",
+  "tags": "frieze footer rule strip skyline",
+  "file": "art/frieze-town.svg",
+  "new": true
+ },
+ {
+  "id": "art-frieze-farm",
+  "kind": "art",
+  "group": "Friezes",
+  "label": "Out past the farms",
+  "tags": "frieze footer rule strip skyline",
+  "file": "art/frieze-farm.svg",
+  "new": true
+ },
+ {
+  "id": "art-divider-wave",
+  "kind": "art",
+  "group": "Dividers",
+  "label": "Wave rule",
+  "tags": "divider rule border water sea line",
+  "file": "art/divider-wave.svg",
+  "new": true
+ },
+ {
+  "id": "art-divider-rope",
+  "kind": "art",
+  "group": "Dividers",
+  "label": "Rope",
+  "tags": "divider rule border rope line dock nautical",
+  "file": "art/divider-rope.svg",
+  "new": true
+ },
+ {
+  "id": "art-divider-bunting",
+  "kind": "art",
+  "group": "Dividers",
+  "label": "Bunting",
+  "tags": "divider rule border flags feast festival",
+  "file": "art/divider-bunting.svg",
+  "new": true
+ },
+ {
+  "id": "art-divider-lights",
+  "kind": "art",
+  "group": "Dividers",
+  "label": "String lights",
+  "tags": "divider rule border lights night feast nightlife",
+  "file": "art/divider-lights.svg",
+  "new": true
+ },
+ {
+  "id": "art-divider-staff",
+  "kind": "art",
+  "group": "Dividers",
+  "label": "Tide staff",
+  "tags": "divider rule border ruler gauge ticks tide",
+  "file": "art/divider-staff.svg",
+  "new": true
+ },
+ {
+  "id": "art-pattern-waves",
+  "kind": "art",
+  "group": "Patterns",
+  "label": "Waves pattern",
+  "tags": "pattern repeat background fill water sea",
+  "file": "art/pattern-waves.svg",
+  "new": true
+ },
+ {
+  "id": "art-pattern-scales",
+  "kind": "art",
+  "group": "Patterns",
+  "label": "Scallop scales pattern",
+  "tags": "pattern repeat background fill shell fish scale",
+  "file": "art/pattern-scales.svg",
+  "new": true
+ },
+ {
+  "id": "art-pattern-azulejo",
+  "kind": "art",
+  "group": "Patterns",
+  "label": "Azulejo pattern",
+  "tags": "pattern repeat background fill portuguese tile",
+  "file": "art/pattern-azulejo.svg",
+  "new": true
+ },
+ {
+  "id": "art-pattern-net",
+  "kind": "art",
+  "group": "Patterns",
+  "label": "Net pattern",
+  "tags": "pattern repeat background fill fishing mesh",
+  "file": "art/pattern-net.svg",
+  "new": true
+ },
+ {
+  "id": "art-pattern-shingles",
+  "kind": "art",
+  "group": "Patterns",
+  "label": "Cedar shingles pattern",
+  "tags": "pattern repeat background fill house siding shakes",
+  "file": "art/pattern-shingles.svg",
+  "new": true
+ },
+ {
+  "id": "art-pattern-bog",
+  "kind": "art",
+  "group": "Patterns",
+  "label": "Cranberry bog pattern",
+  "tags": "pattern repeat background fill berries dots harvest",
+  "file": "art/pattern-bog.svg",
+  "new": true
+ },
+ {
+  "id": "art-pattern-awning",
+  "kind": "art",
+  "group": "Patterns",
+  "label": "Awning stripe pattern",
+  "tags": "pattern repeat background fill stripes market storefront",
+  "file": "art/pattern-awning.svg",
+  "new": true
+ },
+ {
+  "id": "art-pattern-gulls",
+  "kind": "art",
+  "group": "Patterns",
+  "label": "Gulls pattern",
+  "tags": "pattern repeat background fill birds sky",
+  "file": "art/pattern-gulls.svg",
+  "new": true
+ },
+ {
+  "id": "art-card-active-1",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Active 1",
+  "tags": "card scene illustration image site active",
+  "file": "../../../art/active-1.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-active-2",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Active 2",
+  "tags": "card scene illustration image site active",
+  "file": "../../../art/active-2.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-active-3",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Active 3",
+  "tags": "card scene illustration image site active",
+  "file": "../../../art/active-3.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-arts-1",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Arts 1",
+  "tags": "card scene illustration image site arts",
+  "file": "../../../art/arts-1.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-arts-2",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Arts 2",
+  "tags": "card scene illustration image site arts",
+  "file": "../../../art/arts-2.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-arts-3",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Arts 3",
+  "tags": "card scene illustration image site arts",
+  "file": "../../../art/arts-3.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-community-1",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Community 1",
+  "tags": "card scene illustration image site community",
+  "file": "../../../art/community-1.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-community-2",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Community 2",
+  "tags": "card scene illustration image site community",
+  "file": "../../../art/community-2.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-community-3",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Community 3",
+  "tags": "card scene illustration image site community",
+  "file": "../../../art/community-3.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-fundraisers-1",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Fundraisers 1",
+  "tags": "card scene illustration image site fundraisers",
+  "file": "../../../art/fundraisers-1.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-fundraisers-2",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Fundraisers 2",
+  "tags": "card scene illustration image site fundraisers",
+  "file": "../../../art/fundraisers-2.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-fundraisers-3",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Fundraisers 3",
+  "tags": "card scene illustration image site fundraisers",
+  "file": "../../../art/fundraisers-3.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-general-1",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "General 1",
+  "tags": "card scene illustration image site general",
+  "file": "../../../art/general-1.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-general-2",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "General 2",
+  "tags": "card scene illustration image site general",
+  "file": "../../../art/general-2.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-general-3",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "General 3",
+  "tags": "card scene illustration image site general",
+  "file": "../../../art/general-3.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-learn-1",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Learn 1",
+  "tags": "card scene illustration image site learn",
+  "file": "../../../art/learn-1.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-learn-2",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Learn 2",
+  "tags": "card scene illustration image site learn",
+  "file": "../../../art/learn-2.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-learn-3",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Learn 3",
+  "tags": "card scene illustration image site learn",
+  "file": "../../../art/learn-3.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-nightlife-1",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Nightlife 1",
+  "tags": "card scene illustration image site nightlife",
+  "file": "../../../art/nightlife-1.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-nightlife-2",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Nightlife 2",
+  "tags": "card scene illustration image site nightlife",
+  "file": "../../../art/nightlife-2.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-nightlife-3",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Nightlife 3",
+  "tags": "card scene illustration image site nightlife",
+  "file": "../../../art/nightlife-3.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-seasonal-1",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Seasonal 1",
+  "tags": "card scene illustration image site seasonal",
+  "file": "../../../art/seasonal-1.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-seasonal-2",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Seasonal 2",
+  "tags": "card scene illustration image site seasonal",
+  "file": "../../../art/seasonal-2.svg",
+  "new": false
+ },
+ {
+  "id": "art-card-seasonal-3",
+  "kind": "art",
+  "group": "Card scenes",
+  "label": "Seasonal 3",
+  "tags": "card scene illustration image site seasonal",
+  "file": "../../../art/seasonal-3.svg",
+  "new": false
+ }
+]
