@@ -1,48 +1,48 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 141,
-   "seconds": 3.68
+   "rows": 143,
+   "seconds": 4.67
   },
   "viva-fall-river": {
-   "rows": 199,
-   "seconds": 10.89
+   "rows": 202,
+   "seconds": 13.28
   },
   "dnrt": {
    "rows": 16,
-   "seconds": 0.29
+   "seconds": 0.23
   },
   "zeiterion": {
    "rows": 22,
-   "seconds": 0.33
+   "seconds": 0.28
   },
   "buzzards-bay-coalition": {
    "rows": 2,
-   "seconds": 7.0
+   "seconds": 4.87
   },
   "aha-next-aha": {
    "rows": 0,
-   "seconds": 0.42
+   "seconds": 3.23
   },
   "cisco-live-music": {
    "rows": 2,
-   "seconds": 0.23
+   "seconds": 0.2
   },
   "south-coast-places-for-people": {
    "rows": 0,
-   "seconds": 0.29
+   "seconds": 0.58
   },
   "south-coast-girls-walk": {
    "rows": 2,
-   "seconds": 0.28
+   "seconds": 0.48
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.28
+   "seconds": 0.44
   },
   "sakonnet-vineyard": {
    "rows": 9,
-   "seconds": 0.29
+   "seconds": 0.48
   },
   "standing-new-bedford": {
    "rows": 61,
@@ -91,10 +91,10 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 340,
+  "check_total": 345,
   "check_matched": 17,
-  "check_missed_rows": 323,
-  "check_missed_series": 63,
+  "check_missed_rows": 328,
+  "check_missed_series": 64,
   "check_missed": [
    {
     "title": "Weekend Brunch",
@@ -109,6 +109,20 @@
     "town": "New Bedford",
     "first_start": "2026-12-30T18:30:00-05:00",
     "rows": 16
+   },
+   {
+    "title": "Figure Drawing Open Studio",
+    "venue": "New Bedford Art Museum",
+    "town": "New Bedford",
+    "first_start": "2027-01-01T17:30:00-05:00",
+    "rows": 13
+   },
+   {
+    "title": "Friday Night Volleyball (weekly)",
+    "venue": "Greater Fall River Re-CREATION",
+    "town": "Fall River",
+    "first_start": "2027-01-01T17:00:00-05:00",
+    "rows": 13
    },
    {
     "title": "KidZone",
@@ -167,6 +181,20 @@
     "rows": 13
    },
    {
+    "title": "Primo After Dark - Weekly DJ Sets",
+    "venue": "Primo on Water Street",
+    "town": "Fall River",
+    "first_start": "2027-01-01T20:00:00-05:00",
+    "rows": 13
+   },
+   {
+    "title": "Sketchbook Club",
+    "venue": "New Bedford Art Museum",
+    "town": "New Bedford",
+    "first_start": "2027-01-01T18:00:00-05:00",
+    "rows": 13
+   },
+   {
     "title": "Tai Chi at Buttonwood Park",
     "venue": "Buttonwood Park 425 Hawthorn Street New Bedford, MA",
     "town": "New Bedford",
@@ -200,34 +228,6 @@
     "town": "Fall River",
     "first_start": "2026-12-31T18:00:00-05:00",
     "rows": 13
-   },
-   {
-    "title": "Figure Drawing Open Studio",
-    "venue": "New Bedford Art Museum",
-    "town": "New Bedford",
-    "first_start": "2027-01-01T17:30:00-05:00",
-    "rows": 12
-   },
-   {
-    "title": "Friday Night Volleyball (weekly)",
-    "venue": "Greater Fall River Re-CREATION",
-    "town": "Fall River",
-    "first_start": "2027-01-01T17:00:00-05:00",
-    "rows": 12
-   },
-   {
-    "title": "Primo After Dark - Weekly DJ Sets",
-    "venue": "Primo on Water Street",
-    "town": "Fall River",
-    "first_start": "2027-01-01T20:00:00-05:00",
-    "rows": 12
-   },
-   {
-    "title": "Sketchbook Club",
-    "venue": "New Bedford Art Museum",
-    "town": "New Bedford",
-    "first_start": "2027-01-01T18:00:00-05:00",
-    "rows": 12
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
@@ -318,6 +318,13 @@
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
     "first_start": "2027-03-11T20:00:00-05:00",
+    "rows": 1
+   },
+   {
+    "title": "Avi Kaplan",
+    "venue": "Narrows Center for the Arts",
+    "town": "Fall River",
+    "first_start": "2027-03-26T19:00:00-04:00",
     "rows": 1
    },
    {
@@ -545,7 +552,7 @@
   ],
   "primary_only_count": 90,
   "primary_only_series": 34,
-  "coverage_ratio": 0.05
+  "coverage_ratio": 0.049
  },
  "tide_error": null
 }
