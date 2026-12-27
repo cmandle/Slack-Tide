@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T01:33:37.379238+00:00",
- "series_count": 61,
- "occurrence_count": 117,
+ "generated_at": "2026-12-27T16:59:23.151261+00:00",
+ "series_count": 62,
+ "occurrence_count": 118,
  "series": [
   {
    "id": "d36010159f29",
@@ -2242,6 +2242,38 @@
    ],
    "approval": "approved",
    "decided_by": "source trust",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": ""
+  },
+  {
+   "id": "ffe22edabe82",
+   "title": "Vernal Pool Walk",
+   "venue": "Parsons Reserve",
+   "town": "Dartmouth",
+   "category": "Active",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/vernal-pool-walk/",
+   "cost": "Free",
+   "first_start": "2027-03-27T10:00:00-04:00",
+   "last_start": "2027-03-27T10:00:00-04:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-03-27T10:00:00-04:00",
+     "end": "2027-03-27T12:00:00-04:00",
+     "all_day": false
+    }
+   ],
+   "summary": "There is more to Parsons Reserve than just daffodils! Join Linda Vanderveer for an exciting look into the large vernal pool at Parsons Reserve. This time of year we can expect to find frog and salamander egg masses and other creatures like fairy shrimp. Registration opens on February 27.",
+   "categories": [
+    "Active"
+   ],
+   "approval": "pending",
+   "decided_by": "",
    "edits": {},
    "original": {},
    "edited_by": "",
