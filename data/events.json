@@ -1,72 +1,8 @@
 {
- "generated_at": "2026-12-28T02:11:27.260158+00:00",
- "series_count": 59,
- "occurrence_count": 115,
+ "generated_at": "2026-12-28T20:51:07.254994+00:00",
+ "series_count": 57,
+ "occurrence_count": 114,
  "series": [
-  {
-   "id": "dcdb7e0fd094",
-   "title": "Renew and Reset",
-   "venue": "",
-   "town": "",
-   "category": "Active",
-   "source_id": "south-coast-girls-walk",
-   "url": "https://www.southcoastgirlswalk.com/our-schedule/9nyj1suwcgttoqd1v7qoqjadtmml5h",
-   "cost": "",
-   "first_start": "2026-12-27T09:00:00-05:00",
-   "last_start": "2026-12-27T09:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-27T09:00:00-05:00",
-     "end": "2026-12-27T11:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Where has the time gone?! Somehow, we have already made it to our last walk of 2026! Join us this week for a Renew & Reset as we prepare for the year ahead by releasing what no longer serves us and welcoming fresh plans for 2027. We're kicking things off with an extended 1.5-hour social hour with th",
-   "categories": [
-    "Active"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "74c627ad4d7a",
-   "title": "Brunch: Bob Jennings from the legendary band Beatlejuice featuring Ed Grenga",
-   "venue": "Cisco Brewers Kitchen & Bar",
-   "town": "New Bedford",
-   "category": "Nightlife",
-   "source_id": "cisco-live-music",
-   "url": "https://www.ciscokitchenbar.com/live-music/",
-   "cost": "",
-   "first_start": "2026-12-27T10:00:00-05:00",
-   "last_start": "2026-12-27T10:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-27T10:00:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Nightlife"
-   ],
-   "approval": "approved",
-   "decided_by": "cmandle015@gmail.com",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
   {
    "id": "e2ba4aa4ad25",
    "title": "Live Music Beatles Brunch",
@@ -77,8 +13,8 @@
    "url": "https://www.ciscokitchenbar.com/happenings/",
    "cost": "",
    "first_start": "2026-12-27T10:00:00-05:00",
-   "last_start": "2027-03-21T10:00:00-04:00",
-   "count": 13,
+   "last_start": "2027-03-28T10:00:00-04:00",
+   "count": 14,
    "cadence": "weekly",
    "weekday": 6,
    "occurrences": [
@@ -145,6 +81,11 @@
     {
      "start": "2027-03-21T10:00:00-04:00",
      "end": "2027-03-21T14:00:00-04:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-03-28T10:00:00-04:00",
+     "end": "2027-03-28T14:00:00-04:00",
      "all_day": false
     }
    ],

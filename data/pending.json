@@ -1,44 +1,10 @@
 {
- "generated_at": "2026-12-28T02:11:27.260158+00:00",
- "pending_count": 9,
+ "generated_at": "2026-12-28T20:51:07.254994+00:00",
+ "pending_count": 8,
  "soon_count": 2,
- "approved_count": 50,
+ "approved_count": 49,
  "rejected_count": 0,
  "series": [
-  {
-   "id": "dcdb7e0fd094",
-   "title": "Renew and Reset",
-   "venue": "",
-   "town": "",
-   "category": "Active",
-   "source_id": "south-coast-girls-walk",
-   "url": "https://www.southcoastgirlswalk.com/our-schedule/9nyj1suwcgttoqd1v7qoqjadtmml5h",
-   "cost": "",
-   "first_start": "2026-12-27T09:00:00-05:00",
-   "last_start": "2026-12-27T09:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-27T09:00:00-05:00",
-     "end": "2026-12-27T11:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "Where has the time gone?! Somehow, we have already made it to our last walk of 2026! Join us this week for a Renew & Reset as we prepare for the year ahead by releasing what no longer serves us and welcoming fresh plans for 2027. We're kicking things off with an extended 1.5-hour social hour with th",
-   "categories": [
-    "Active"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-27T09:00:00-05:00",
-   "soon": true
-  },
   {
    "id": "7aa915ca2c21",
    "title": "BREAK",
@@ -105,7 +71,7 @@
    "edited_by": "",
    "edited_on": "",
    "next_start": "2027-01-04T09:00:00-05:00",
-   "soon": false
+   "soon": true
   },
   {
    "id": "b16f20bec005",
