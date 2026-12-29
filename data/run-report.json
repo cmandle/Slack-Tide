@@ -2,54 +2,52 @@
  "sources": {
   "explore-new-bedford": {
    "rows": 144,
-   "seconds": 4.14
+   "seconds": 3.12
   },
   "viva-fall-river": {
-   "rows": 202,
-   "seconds": 15.15
+   "rows": 203,
+   "seconds": 14.03
   },
   "dnrt": {
    "rows": 17,
-   "seconds": 3.83
+   "seconds": 0.16
   },
   "zeiterion": {
    "rows": 22,
-   "seconds": 0.42
+   "seconds": 0.39
   },
   "buzzards-bay-coalition": {
    "rows": 1,
-   "seconds": 6.58
+   "seconds": 5.58
   },
   "aha-next-aha": {
    "rows": 0,
-   "seconds": 3.93
-  },
-  "cisco-live-music": {
-   "rows": 0,
-   "seconds": 0.23
+   "seconds": 2.45
   },
   "south-coast-places-for-people": {
    "rows": 0,
-   "seconds": 0.53
+   "seconds": 1.29
   },
   "south-coast-girls-walk": {
    "rows": 1,
-   "seconds": 0.47
+   "seconds": 0.5
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.31
+   "seconds": 0.11
   },
   "sakonnet-vineyard": {
    "rows": 8,
-   "seconds": 0.37
+   "seconds": 0.18
   },
   "standing-new-bedford": {
    "rows": 62,
    "seconds": 0.0
   }
  },
- "errors": {},
+ "errors": {
+  "cisco-live-music": "ValueError: no listings found at https://www.ciscokitchenbar.com/live-music/; the selectors are probably stale"
+ },
  "primary_rows": 114,
  "dropped": {},
  "series": 57,
@@ -89,9 +87,9 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 346,
+  "check_total": 347,
   "check_matched": 17,
-  "check_missed_rows": 329,
+  "check_missed_rows": 330,
   "check_missed_series": 66,
   "check_missed": [
    {
@@ -141,6 +139,13 @@
     "venue": "New Bedford Whaling Museum",
     "town": "New Bedford",
     "first_start": "2026-12-28T14:00:00-05:00",
+    "rows": 13
+   },
+   {
+    "title": "Matt Silva Sunday Funday",
+    "venue": "The Tipsy Toboggan",
+    "town": "Fall River",
+    "first_start": "2027-01-03T16:00:00-05:00",
     "rows": 13
    },
    {
@@ -219,13 +224,6 @@
     "town": "Fall River",
     "first_start": "2026-12-31T18:00:00-05:00",
     "rows": 13
-   },
-   {
-    "title": "Matt Silva Sunday Funday",
-    "venue": "The Tipsy Toboggan",
-    "town": "Fall River",
-    "first_start": "2027-01-03T16:00:00-05:00",
-    "rows": 12
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
