@@ -1,177 +1,8 @@
 {
- "generated_at": "2026-12-29T04:14:31.471795+00:00",
- "series_count": 57,
- "occurrence_count": 114,
+ "generated_at": "2026-12-29T18:04:58.923059+00:00",
+ "series_count": 55,
+ "occurrence_count": 111,
  "series": [
-  {
-   "id": "e2ba4aa4ad25",
-   "title": "Live Music Beatles Brunch",
-   "venue": "Cisco Brewers Kitchen & Bar",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "standing-new-bedford",
-   "url": "https://www.ciscokitchenbar.com/happenings/",
-   "cost": "",
-   "first_start": "2026-12-27T10:00:00-05:00",
-   "last_start": "2027-03-28T10:00:00-04:00",
-   "count": 14,
-   "cadence": "weekly",
-   "weekday": 6,
-   "occurrences": [
-    {
-     "start": "2026-12-27T10:00:00-05:00",
-     "end": "2026-12-27T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-03T10:00:00-05:00",
-     "end": "2027-01-03T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-10T10:00:00-05:00",
-     "end": "2027-01-10T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-17T10:00:00-05:00",
-     "end": "2027-01-17T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-24T10:00:00-05:00",
-     "end": "2027-01-24T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-01-31T10:00:00-05:00",
-     "end": "2027-01-31T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-07T10:00:00-05:00",
-     "end": "2027-02-07T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-14T10:00:00-05:00",
-     "end": "2027-02-14T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-21T10:00:00-05:00",
-     "end": "2027-02-21T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-02-28T10:00:00-05:00",
-     "end": "2027-02-28T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-03-07T10:00:00-05:00",
-     "end": "2027-03-07T14:00:00-05:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-03-14T10:00:00-04:00",
-     "end": "2027-03-14T14:00:00-04:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-03-21T10:00:00-04:00",
-     "end": "2027-03-21T14:00:00-04:00",
-     "all_day": false
-    },
-    {
-     "start": "2027-03-28T10:00:00-04:00",
-     "end": "2027-03-28T14:00:00-04:00",
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "approved",
-   "decided_by": "mail@l3l.us",
-   "edits": {
-    "categories": [
-     "Arts"
-    ]
-   },
-   "original": {
-    "categories": [
-     "Nightlife"
-    ]
-   },
-   "edited_by": "mail@l3l.us",
-   "edited_on": "2026-11-22"
-  },
-  {
-   "id": "8124908266fb",
-   "title": "Gift cards make great gifts!",
-   "venue": "The Zeiterion",
-   "town": "New Bedford",
-   "category": "Arts",
-   "source_id": "zeiterion",
-   "url": "https://zeiterion.org/events/giftcards-ad",
-   "cost": "",
-   "first_start": "2026-12-28T00:00:00-05:00",
-   "last_start": "2026-12-28T00:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-28T00:00:00-05:00",
-     "end": null,
-     "all_day": false
-    }
-   ],
-   "summary": "",
-   "categories": [
-    "Arts"
-   ],
-   "approval": "approved",
-   "decided_by": "source trust",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
-  {
-   "id": "7aa915ca2c21",
-   "title": "BREAK",
-   "venue": "",
-   "town": "",
-   "category": "Active",
-   "source_id": "south-coast-girls-walk",
-   "url": "https://www.southcoastgirlswalk.com/our-schedule/break",
-   "cost": "",
-   "first_start": "2026-12-28T08:00:00-05:00",
-   "last_start": "2026-12-28T08:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-28T08:00:00-05:00",
-     "end": "2027-01-16T17:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "What a season! After months of new experiences, friendships, fun events, and countless miles together, Erica, Sam, and the Ambassador team are taking a well-earned break to rest, reset, and plan for the 2027 walking season. We can't wait to kick things off with you soon! ✨",
-   "categories": [
-    "Active"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": ""
-  },
   {
    "id": "59a471eb1d08",
    "title": "Trivia night",
@@ -543,6 +374,106 @@
    "original": {},
    "edited_by": "",
    "edited_on": ""
+  },
+  {
+   "id": "e2ba4aa4ad25",
+   "title": "Live Music Beatles Brunch",
+   "venue": "Cisco Brewers Kitchen & Bar",
+   "town": "New Bedford",
+   "category": "Arts",
+   "source_id": "standing-new-bedford",
+   "url": "https://www.ciscokitchenbar.com/happenings/",
+   "cost": "",
+   "first_start": "2027-01-03T10:00:00-05:00",
+   "last_start": "2027-03-28T10:00:00-04:00",
+   "count": 13,
+   "cadence": "weekly",
+   "weekday": 6,
+   "occurrences": [
+    {
+     "start": "2027-01-03T10:00:00-05:00",
+     "end": "2027-01-03T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-10T10:00:00-05:00",
+     "end": "2027-01-10T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-17T10:00:00-05:00",
+     "end": "2027-01-17T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-24T10:00:00-05:00",
+     "end": "2027-01-24T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-01-31T10:00:00-05:00",
+     "end": "2027-01-31T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-07T10:00:00-05:00",
+     "end": "2027-02-07T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-14T10:00:00-05:00",
+     "end": "2027-02-14T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-21T10:00:00-05:00",
+     "end": "2027-02-21T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-02-28T10:00:00-05:00",
+     "end": "2027-02-28T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-03-07T10:00:00-05:00",
+     "end": "2027-03-07T14:00:00-05:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-03-14T10:00:00-04:00",
+     "end": "2027-03-14T14:00:00-04:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-03-21T10:00:00-04:00",
+     "end": "2027-03-21T14:00:00-04:00",
+     "all_day": false
+    },
+    {
+     "start": "2027-03-28T10:00:00-04:00",
+     "end": "2027-03-28T14:00:00-04:00",
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Arts"
+   ],
+   "approval": "approved",
+   "decided_by": "mail@l3l.us",
+   "edits": {
+    "categories": [
+     "Arts"
+    ]
+   },
+   "original": {
+    "categories": [
+     "Nightlife"
+    ]
+   },
+   "edited_by": "mail@l3l.us",
+   "edited_on": "2026-11-22"
   },
   {
    "id": "22745e72c92b",

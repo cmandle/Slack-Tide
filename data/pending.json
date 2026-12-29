@@ -1,44 +1,10 @@
 {
- "generated_at": "2026-12-29T04:14:31.471795+00:00",
- "pending_count": 8,
- "soon_count": 2,
- "approved_count": 49,
+ "generated_at": "2026-12-29T18:04:58.923059+00:00",
+ "pending_count": 7,
+ "soon_count": 1,
+ "approved_count": 48,
  "rejected_count": 0,
  "series": [
-  {
-   "id": "7aa915ca2c21",
-   "title": "BREAK",
-   "venue": "",
-   "town": "",
-   "category": "Active",
-   "source_id": "south-coast-girls-walk",
-   "url": "https://www.southcoastgirlswalk.com/our-schedule/break",
-   "cost": "",
-   "first_start": "2026-12-28T08:00:00-05:00",
-   "last_start": "2026-12-28T08:00:00-05:00",
-   "count": 1,
-   "cadence": "once",
-   "weekday": null,
-   "occurrences": [
-    {
-     "start": "2026-12-28T08:00:00-05:00",
-     "end": "2027-01-16T17:00:00-05:00",
-     "all_day": false
-    }
-   ],
-   "summary": "What a season! After months of new experiences, friendships, fun events, and countless miles together, Erica, Sam, and the Ambassador team are taking a well-earned break to rest, reset, and plan for the 2027 walking season. We can't wait to kick things off with you soon! ✨",
-   "categories": [
-    "Active"
-   ],
-   "approval": "pending",
-   "decided_by": "",
-   "edits": {},
-   "original": {},
-   "edited_by": "",
-   "edited_on": "",
-   "next_start": "2026-12-28T08:00:00-05:00",
-   "soon": true
-  },
   {
    "id": "22745e72c92b",
    "title": "Pop-up Women's Walk",

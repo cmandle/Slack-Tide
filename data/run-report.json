@@ -1,79 +1,78 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 144,
-   "seconds": 3.12
+   "rows": 142,
+   "seconds": 2.91
   },
   "viva-fall-river": {
-   "rows": 203,
-   "seconds": 14.03
+   "rows": 202,
+   "seconds": 12.54
   },
   "dnrt": {
    "rows": 17,
-   "seconds": 0.16
+   "seconds": 4.78
   },
   "zeiterion": {
-   "rows": 22,
-   "seconds": 0.39
+   "rows": 21,
+   "seconds": 0.63
   },
   "buzzards-bay-coalition": {
    "rows": 1,
-   "seconds": 5.58
+   "seconds": 4.53
   },
   "aha-next-aha": {
    "rows": 0,
-   "seconds": 2.45
+   "seconds": 0.26
   },
   "south-coast-places-for-people": {
    "rows": 0,
-   "seconds": 1.29
+   "seconds": 0.38
   },
   "south-coast-girls-walk": {
-   "rows": 1,
-   "seconds": 0.5
+   "rows": 0,
+   "seconds": 0.4
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.11
+   "seconds": 0.37
   },
   "sakonnet-vineyard": {
    "rows": 8,
-   "seconds": 0.18
+   "seconds": 0.32
   },
   "standing-new-bedford": {
-   "rows": 62,
+   "rows": 61,
    "seconds": 0.0
   }
  },
  "errors": {
   "cisco-live-music": "ValueError: no listings found at https://www.ciscokitchenbar.com/live-music/; the selectors are probably stale"
  },
- "primary_rows": 114,
+ "primary_rows": 111,
  "dropped": {},
- "series": 57,
+ "series": 55,
  "approval": {
-  "approved": 49,
-  "pending": 8
+  "approved": 48,
+  "pending": 7
  },
  "by_town": {
-  "New Bedford": 30,
-  "": 1,
+  "New Bedford": 29,
   "Dartmouth": 16,
   "Wareham": 1,
   "Little Compton": 8,
   "Fall River": 1
  },
  "by_category": {
-  "Arts": 21,
-  "Active": 11,
   "Nightlife": 16,
   "Seasonal": 3,
+  "Arts": 20,
+  "Active": 10,
   "Learn": 5,
   "Community": 1
  },
  "by_cadence": {
   "weekly": 4,
-  "once": 48,
+  "once": 46,
   "monthly": 4,
   "weekends": 1
  },
@@ -81,16 +80,16 @@
   "saturday": "2027-01-02",
   "series": 2,
   "towns": {
-   "New Bedford": 1,
-   "Little Compton": 1
+   "Little Compton": 1,
+   "New Bedford": 1
   },
   "passes": false
  },
  "reconcile": {
-  "check_total": 347,
+  "check_total": 344,
   "check_matched": 17,
-  "check_missed_rows": 330,
-  "check_missed_series": 66,
+  "check_missed_rows": 327,
+  "check_missed_series": 64,
   "check_missed": [
    {
     "title": "Weekend Brunch",
@@ -132,13 +131,6 @@
     "venue": "Primo on Water Street",
     "town": "Fall River",
     "first_start": "2026-12-30T07:00:00-05:00",
-    "rows": 13
-   },
-   {
-    "title": "LIFELONG LEARNING: Short-course in the History of Photography, 1839-1900",
-    "venue": "New Bedford Whaling Museum",
-    "town": "New Bedford",
-    "first_start": "2026-12-28T14:00:00-05:00",
     "rows": 13
    },
    {
@@ -224,6 +216,13 @@
     "town": "Fall River",
     "first_start": "2026-12-31T18:00:00-05:00",
     "rows": 13
+   },
+   {
+    "title": "LIFELONG LEARNING: Short-course in the History of Photography, 1839-1900",
+    "venue": "New Bedford Whaling Museum",
+    "town": "New Bedford",
+    "first_start": "2027-01-04T14:00:00-05:00",
+    "rows": 12
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
@@ -457,13 +456,6 @@
     "rows": 1
    },
    {
-    "title": "Nick Sanfilippo",
-    "venue": "The Tipsy Toboggan",
-    "town": "Fall River",
-    "first_start": "2026-12-28T18:30:00-05:00",
-    "rows": 1
-   },
-   {
     "title": "Not Your Grandma's Comedy Bingo Night",
     "venue": "The Liberal Club",
     "town": "Fall River",
@@ -482,13 +474,6 @@
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
     "first_start": "2027-01-09T20:00:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "Season of Making Winter Art Program",
-    "venue": "New Bedford Art Museum",
-    "town": "New Bedford",
-    "first_start": "2026-12-28T09:00:00-05:00",
     "rows": 1
    },
    {
@@ -560,8 +545,8 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 88,
-  "primary_only_series": 31,
+  "primary_only_count": 86,
+  "primary_only_series": 30,
   "coverage_ratio": 0.049
  },
  "tide_error": null
