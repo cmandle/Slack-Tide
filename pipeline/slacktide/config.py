@@ -6,6 +6,18 @@ import yaml
 TZ = "America/New_York"
 WINDOW_DAYS = 90   # was 60 until 2026-11-08; venues such as the Zeiterion list a season ahead
 
+# A source that raises in a run keeps the series the last good run read from it (carryover.py),
+# for this many days after that last good read. Then its listings leave the site, as they did
+# at once before 2026-12-26, so a source that is really gone does not publish what nobody has
+# checked against it. Days, not failed runs: the runs are not evenly spaced (a save from the
+# admin page starts two at once). Seven because approval is weekly (decision 11): a failure
+# is on the Runs tab at one Sunday review, at least, before anything it carries comes down.
+CARRY_OVER_DAYS = 7
+# A source that raises is tried once more before the run gives up on it: one pause for the whole
+# run, after every source has had its first try, then one second try each. The two failures of
+# 2026-12-26 had cleared by the next run three minutes later.
+RETRY_PAUSE_SECONDS = 30
+
 # Canonical town list. Order is presentation order.
 TOWNS = [
     "New Bedford", "Fall River", "Dartmouth", "Fairhaven", "Acushnet", "Westport",

@@ -51,6 +51,9 @@ class Series:
     original: dict = field(default_factory=dict)
     edited_by: str = ""
     edited_on: str = ""
+    # "" when this run read the series from its source. When the source failed and the series was
+    # kept from an earlier run (carryover.py), the time of the last run that did read it.
+    carried_from: str = ""
 
     def to_dict(self) -> dict:
         d = asdict(self)

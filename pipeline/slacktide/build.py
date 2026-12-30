@@ -21,7 +21,7 @@ from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
-from . import config, tide as tide_mod
+from . import carryover, config, tide as tide_mod
 from .normalize import venue_key
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -992,10 +992,14 @@ def admin_sources(report: dict, sources: dict[str, dict], tracker: list[dict]) -
             '<span class="form-status" data-status role="status" aria-live="polite"></span></div></section>')
 
 def admin_runs(report: dict) -> str:
+    """The Runs tab. Beside each source's error: since when it has been failing and what became
+    of its listings (decision 19), in the sentences carryover.py also gives the Sunday issue."""
     g = report.get("weekend_gate") or {}
     ap = report.get("approval") or {}
     rc = report.get("reconcile") or {}
     errors = report.get("errors") or {}
+    failing = report.get("failing") or {}
+    retried = report.get("retried") or {}
     missed = rc.get("check_missed") or []
     by_venue: Counter = Counter()
     for m in missed:
@@ -1003,7 +1007,17 @@ def admin_runs(report: dict) -> str:
     top = ", ".join(f"{v} ({n})" for v, n in by_venue.most_common(5))
     def stat(value, label, cls=""):
         return f'<div class="stat {cls}"><b>{esc(value)}</b><span>{esc(label)}</span></div>'
-    err_rows = "".join(f'<tr><td class="t">{esc(k)}</td><td class="note">{esc(v)}</td></tr>' for k, v in errors.items())
+    err_rows = ""
+    for k, v in errors.items():
+        f = failing.get(k) or {}
+        runs = f.get("runs") or 0
+        since = carryover.stamp(f.get("since")) or "·"
+        streak = f'<span class="sub">{runs} failed runs in a row</span>' if runs > 1 else ""
+        err_rows += (f'<tr><td class="t">{esc(k)}</td><td class="note">{esc(v)}</td><td>{esc(since)}{streak}</td>'
+                     f'<td class="note">{esc(carryover.note(f)) or "·"}</td></tr>')
+    second = ("" if not retried else
+              '<p class="add-intro">Answered on the second try this run, so nothing of theirs was lost: '
+              + esc("; ".join(f"{k} (the first try said {v})" for k, v in retried.items())) + '.</p>')
     return ('<section class="adm-section" id="runs" hidden><h2><span>Last run</span><span>twice daily · 10:17 and 22:17 UTC</span></h2>'
             '<div class="stat-row">'
             + stat(report.get("primary_rows", 0), "rows read") + stat(report.get("series", 0), "series")
@@ -1011,7 +1025,9 @@ def admin_runs(report: dict) -> str:
             + stat(len(errors), "source errors", "bad" if errors else "ok")
             + stat(f'{g.get("series", 0)} / {len(g.get("towns") or {})}', "weekend gate: series / towns (50 / 5)", "ok" if g.get("passes") else "bad")
             + '</div>'
-            + (f'<table class="tbl"><thead><tr><th>Source with an error</th><th>What it said</th></tr></thead><tbody>{err_rows}</tbody></table>' if errors else "")
+            + ('<table class="tbl"><thead><tr><th>Source with an error</th><th>What it said</th><th>Failing since</th>'
+               f'<th>Its listings</th></tr></thead><tbody>{err_rows}</tbody></table>' if errors else "")
+            + second
             + '<table class="tbl"><thead><tr><th>Check sources</th><th>Rows matched</th><th>Series we miss</th><th>Top missed venues</th></tr></thead><tbody>'
             f'<tr><td class="t">{esc(", ".join(rc.get("check_towns") or []))}</td><td>{rc.get("check_matched", 0)} of {rc.get("check_total", 0)}</td>'
             f'<td>{rc.get("check_missed_series", 0)}</td><td class="note">{esc(top)}</td></tr></tbody></table>'
