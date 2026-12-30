@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T02:44:03.027737+00:00",
- "pending_count": 7,
+ "generated_at": "2026-12-30T17:42:17.529376+00:00",
+ "pending_count": 8,
  "soon_count": 1,
- "approved_count": 48,
+ "approved_count": 47,
  "rejected_count": 0,
  "series": [
   {
@@ -74,23 +74,23 @@
    "soon": false
   },
   {
-   "id": "1a3391847fee",
-   "title": "Pop-up Women's Walk",
+   "id": "74f46667c0d1",
+   "title": "DATE CHANGE - Pop-up Women's Walk",
    "venue": "Ridge Hill Reserve",
    "town": "Dartmouth",
    "category": "Active",
    "source_id": "dnrt",
    "url": "https://dnrt.org/event/pop-up-womens-walk/",
    "cost": "Free",
-   "first_start": "2027-01-18T09:00:00-05:00",
-   "last_start": "2027-01-18T09:00:00-05:00",
+   "first_start": "2027-01-15T09:00:00-05:00",
+   "last_start": "2027-01-15T09:00:00-05:00",
    "count": 1,
    "cadence": "once",
    "weekday": null,
    "occurrences": [
     {
-     "start": "2027-01-18T09:00:00-05:00",
-     "end": "2027-01-18T10:00:00-05:00",
+     "start": "2027-01-15T09:00:00-05:00",
+     "end": "2027-01-15T10:00:00-05:00",
      "all_day": false
     }
    ],
@@ -104,7 +104,7 @@
    "original": {},
    "edited_by": "",
    "edited_on": "",
-   "next_start": "2027-01-18T09:00:00-05:00",
+   "next_start": "2027-01-15T09:00:00-05:00",
    "soon": false
   },
   {
@@ -139,6 +139,40 @@
    "edited_by": "",
    "edited_on": "",
    "next_start": "2027-02-07T14:00:00-05:00",
+   "soon": false
+  },
+  {
+   "id": "b6ac9dcc6a5a",
+   "title": "Valentines Day Brunch",
+   "venue": "Cisco Brewers Kitchen & Bar",
+   "town": "New Bedford",
+   "category": "Nightlife",
+   "source_id": "cisco-live-music",
+   "url": "https://www.ciscokitchenbar.com/live-music/",
+   "cost": "",
+   "first_start": "2027-02-14T18:00:00-05:00",
+   "last_start": "2027-02-14T18:00:00-05:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-02-14T18:00:00-05:00",
+     "end": null,
+     "all_day": false
+    }
+   ],
+   "summary": "",
+   "categories": [
+    "Nightlife"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-02-14T18:00:00-05:00",
    "soon": false
   },
   {

@@ -1,65 +1,67 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 143,
-   "seconds": 4.37
+   "rows": 144,
+   "seconds": 3.9
   },
   "viva-fall-river": {
-   "rows": 202,
-   "seconds": 12.36
+   "rows": 199,
+   "seconds": 10.66
   },
   "dnrt": {
    "rows": 17,
-   "seconds": 0.26
+   "seconds": 4.55
   },
   "zeiterion": {
    "rows": 21,
-   "seconds": 0.35
+   "seconds": 0.37
   },
   "buzzards-bay-coalition": {
    "rows": 1,
-   "seconds": 5.23
+   "seconds": 7.01
   },
   "aha-next-aha": {
    "rows": 0,
-   "seconds": 2.9
+   "seconds": 2.76
+  },
+  "cisco-live-music": {
+   "rows": 1,
+   "seconds": 0.24
   },
   "south-coast-places-for-people": {
    "rows": 0,
-   "seconds": 0.39
+   "seconds": 0.42
   },
   "south-coast-girls-walk": {
    "rows": 0,
-   "seconds": 0.57
+   "seconds": 0.54
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.49
+   "seconds": 0.31
   },
   "sakonnet-vineyard": {
    "rows": 8,
-   "seconds": 0.2
+   "seconds": 0.33
   },
   "standing-new-bedford": {
    "rows": 61,
    "seconds": 0.0
   }
  },
- "errors": {
-  "cisco-live-music": "ValueError: no listings found at https://www.ciscokitchenbar.com/live-music/; the selectors are probably stale"
- },
- "primary_rows": 111,
+ "errors": {},
+ "primary_rows": 112,
  "dropped": {},
  "series": 55,
  "approval": {
-  "approved": 48,
-  "pending": 7
+  "approved": 47,
+  "pending": 8
  },
  "by_town": {
-  "New Bedford": 29,
+  "New Bedford": 30,
   "Dartmouth": 16,
   "Wareham": 1,
-  "Little Compton": 8,
+  "Little Compton": 7,
   "Fall River": 1
  },
  "by_category": {
@@ -72,8 +74,8 @@
  },
  "by_cadence": {
   "weekly": 4,
-  "once": 46,
-  "monthly": 4,
+  "once": 45,
+  "monthly": 5,
   "weekends": 1
  },
  "weekend_gate": {
@@ -86,9 +88,9 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 345,
+  "check_total": 343,
   "check_matched": 17,
-  "check_missed_rows": 328,
+  "check_missed_rows": 326,
   "check_missed_series": 64,
   "check_missed": [
    {
@@ -162,13 +164,6 @@
     "rows": 13
    },
    {
-    "title": "Open Mic",
-    "venue": "The Vault Performing Arts Center & Pub",
-    "town": "New Bedford",
-    "first_start": "2026-12-29T20:00:00-05:00",
-    "rows": 13
-   },
-   {
     "title": "Poppin' Prosecco with Primo! Brunch",
     "venue": "Primo on Water Street",
     "town": "Fall River",
@@ -197,13 +192,6 @@
     "rows": 13
    },
    {
-    "title": "The Waiting Room - Comedy Open Mic",
-    "venue": "",
-    "town": "Fall River",
-    "first_start": "2026-12-29T19:30:00-05:00",
-    "rows": 13
-   },
-   {
     "title": "Thursday Night Trivia",
     "venue": "Saint James Irish Pub",
     "town": "Fall River",
@@ -223,6 +211,20 @@
     "town": "Fall River",
     "first_start": "2026-12-31T18:00:00-05:00",
     "rows": 13
+   },
+   {
+    "title": "Open Mic",
+    "venue": "The Vault Performing Arts Center & Pub",
+    "town": "New Bedford",
+    "first_start": "2027-01-05T20:00:00-05:00",
+    "rows": 12
+   },
+   {
+    "title": "The Waiting Room - Comedy Open Mic",
+    "venue": "",
+    "town": "Fall River",
+    "first_start": "2027-01-05T19:30:00-05:00",
+    "rows": 12
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
@@ -365,13 +367,6 @@
     "rows": 1
    },
    {
-    "title": "Free All Levels Yoga (Tuesdays & Thursdays)",
-    "venue": "First Congregational Church of Fall River",
-    "town": "Fall River",
-    "first_start": "2026-12-29T18:00:00-05:00",
-    "rows": 1
-   },
-   {
     "title": "Gabe Dixon",
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
@@ -383,13 +378,6 @@
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
     "first_start": "2027-02-20T20:00:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "Half Priced Food (weekly)",
-    "venue": "Canned Heat Craft Beer Co.",
-    "town": "Fall River",
-    "first_start": "2026-12-29T16:00:00-05:00",
     "rows": 1
    },
    {
@@ -460,6 +448,20 @@
     "venue": "The Liberal Club",
     "town": "Fall River",
     "first_start": "2027-01-16T16:30:00-05:00",
+    "rows": 1
+   },
+   {
+    "title": "Online Estate Auction from a New Bedford Home (bidding ends Jan 7)",
+    "venue": "Online",
+    "town": "New Bedford",
+    "first_start": "2026-12-30T09:00:00-05:00",
+    "rows": 1
+   },
+   {
+    "title": "Pancakes and Penalty Shots",
+    "venue": "Gallery X",
+    "town": "New Bedford",
+    "first_start": "2027-01-31T10:00:00-05:00",
     "rows": 1
    },
    {
@@ -545,9 +547,9 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 86,
-  "primary_only_series": 30,
-  "coverage_ratio": 0.049
+  "primary_only_count": 87,
+  "primary_only_series": 31,
+  "coverage_ratio": 0.05
  },
  "tide_error": null
 }
