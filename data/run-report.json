@@ -1,44 +1,44 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 142,
-   "seconds": 2.91
+   "rows": 143,
+   "seconds": 4.37
   },
   "viva-fall-river": {
    "rows": 202,
-   "seconds": 12.54
+   "seconds": 12.36
   },
   "dnrt": {
    "rows": 17,
-   "seconds": 4.78
+   "seconds": 0.26
   },
   "zeiterion": {
    "rows": 21,
-   "seconds": 0.63
+   "seconds": 0.35
   },
   "buzzards-bay-coalition": {
    "rows": 1,
-   "seconds": 4.53
+   "seconds": 5.23
   },
   "aha-next-aha": {
    "rows": 0,
-   "seconds": 0.26
+   "seconds": 2.9
   },
   "south-coast-places-for-people": {
    "rows": 0,
-   "seconds": 0.38
+   "seconds": 0.39
   },
   "south-coast-girls-walk": {
    "rows": 0,
-   "seconds": 0.4
+   "seconds": 0.57
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.37
+   "seconds": 0.49
   },
   "sakonnet-vineyard": {
    "rows": 8,
-   "seconds": 0.32
+   "seconds": 0.2
   },
   "standing-new-bedford": {
    "rows": 61,
@@ -86,9 +86,9 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 344,
+  "check_total": 345,
   "check_matched": 17,
-  "check_missed_rows": 327,
+  "check_missed_rows": 328,
   "check_missed_series": 64,
   "check_missed": [
    {
@@ -131,6 +131,13 @@
     "venue": "Primo on Water Street",
     "town": "Fall River",
     "first_start": "2026-12-30T07:00:00-05:00",
+    "rows": 13
+   },
+   {
+    "title": "LIFELONG LEARNING: Short-course in the History of Photography, 1839-1900",
+    "venue": "New Bedford Whaling Museum",
+    "town": "New Bedford",
+    "first_start": "2027-01-04T14:00:00-05:00",
     "rows": 13
    },
    {
@@ -216,13 +223,6 @@
     "town": "Fall River",
     "first_start": "2026-12-31T18:00:00-05:00",
     "rows": 13
-   },
-   {
-    "title": "LIFELONG LEARNING: Short-course in the History of Photography, 1839-1900",
-    "venue": "New Bedford Whaling Museum",
-    "town": "New Bedford",
-    "first_start": "2027-01-04T14:00:00-05:00",
-    "rows": 12
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
