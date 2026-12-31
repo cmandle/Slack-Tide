@@ -1,48 +1,48 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 144,
-   "seconds": 3.9
+   "rows": 155,
+   "seconds": 4.24
   },
   "viva-fall-river": {
-   "rows": 199,
-   "seconds": 10.66
+   "rows": 200,
+   "seconds": 15.86
   },
   "dnrt": {
    "rows": 17,
-   "seconds": 4.55
+   "seconds": 4.06
   },
   "zeiterion": {
    "rows": 21,
-   "seconds": 0.37
+   "seconds": 0.27
   },
   "buzzards-bay-coalition": {
    "rows": 1,
-   "seconds": 7.01
+   "seconds": 5.11
   },
   "aha-next-aha": {
    "rows": 0,
-   "seconds": 2.76
+   "seconds": 2.78
   },
   "cisco-live-music": {
    "rows": 1,
-   "seconds": 0.24
+   "seconds": 0.28
   },
   "south-coast-places-for-people": {
    "rows": 0,
-   "seconds": 0.42
+   "seconds": 0.38
   },
   "south-coast-girls-walk": {
    "rows": 0,
-   "seconds": 0.54
+   "seconds": 0.53
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.31
+   "seconds": 0.46
   },
   "sakonnet-vineyard": {
    "rows": 8,
-   "seconds": 0.33
+   "seconds": 0.21
   },
   "standing-new-bedford": {
    "rows": 61,
@@ -88,10 +88,10 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 343,
+  "check_total": 355,
   "check_matched": 17,
-  "check_missed_rows": 326,
-  "check_missed_series": 64,
+  "check_missed_rows": 338,
+  "check_missed_series": 68,
   "check_missed": [
    {
     "title": "Weekend Brunch",
@@ -164,6 +164,13 @@
     "rows": 13
    },
    {
+    "title": "Open Mic",
+    "venue": "The Vault Performing Arts Center & Pub",
+    "town": "New Bedford",
+    "first_start": "2027-01-05T20:00:00-05:00",
+    "rows": 13
+   },
+   {
     "title": "Poppin' Prosecco with Primo! Brunch",
     "venue": "Primo on Water Street",
     "town": "Fall River",
@@ -192,6 +199,13 @@
     "rows": 13
    },
    {
+    "title": "The Waiting Room - Comedy Open Mic",
+    "venue": "",
+    "town": "Fall River",
+    "first_start": "2027-01-05T19:30:00-05:00",
+    "rows": 13
+   },
+   {
     "title": "Thursday Night Trivia",
     "venue": "Saint James Irish Pub",
     "town": "Fall River",
@@ -213,20 +227,6 @@
     "rows": 13
    },
    {
-    "title": "Open Mic",
-    "venue": "The Vault Performing Arts Center & Pub",
-    "town": "New Bedford",
-    "first_start": "2027-01-05T20:00:00-05:00",
-    "rows": 12
-   },
-   {
-    "title": "The Waiting Room - Comedy Open Mic",
-    "venue": "",
-    "town": "Fall River",
-    "first_start": "2027-01-05T19:30:00-05:00",
-    "rows": 12
-   },
-   {
     "title": "Planetarium Show: Moons Worlds of Mystery",
     "venue": "BMC Durfee High School",
     "town": "Fall River",
@@ -234,10 +234,24 @@
     "rows": 5
    },
    {
+    "title": "Hand Building with Clay: Beyond the Wheel",
+    "venue": "New Bedford Art Museum",
+    "town": "New Bedford",
+    "first_start": "2027-01-05T17:30:00-05:00",
+    "rows": 4
+   },
+   {
     "title": "Silent Book Club",
     "venue": "Once Upon a Bookstore",
     "town": "Fall River",
     "first_start": "2026-12-31T18:30:00-05:00",
+    "rows": 4
+   },
+   {
+    "title": "Wheel-Throwing for Everyone",
+    "venue": "New Bedford Art Museum",
+    "town": "New Bedford",
+    "first_start": "2027-01-04T17:30:00-05:00",
     "rows": 4
    },
    {
@@ -367,6 +381,13 @@
     "rows": 1
    },
    {
+    "title": "February Vacation Art Program: Makers Playground",
+    "venue": "New Bedford Art Museum",
+    "town": "New Bedford",
+    "first_start": "2027-02-15T09:00:00-05:00",
+    "rows": 1
+   },
+   {
     "title": "Gabe Dixon",
     "venue": "Narrows Center for the Arts",
     "town": "Fall River",
@@ -455,6 +476,13 @@
     "venue": "Online",
     "town": "New Bedford",
     "first_start": "2026-12-30T09:00:00-05:00",
+    "rows": 1
+   },
+   {
+    "title": "Paint Your Favorite Face: Guided Portrait Painting",
+    "venue": "New Bedford Art Museum",
+    "town": "New Bedford",
+    "first_start": "2027-02-13T16:00:00-05:00",
     "rows": 1
    },
    {
@@ -549,7 +577,7 @@
   ],
   "primary_only_count": 87,
   "primary_only_series": 31,
-  "coverage_ratio": 0.05
+  "coverage_ratio": 0.048
  },
- "tide_error": null
+ "tide_error": "HTTPError: 400 Client Error: Bad Request for url: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8447636&product=predictions&datum=MLLW&units=english&time_zone=lst_ldt&format=json&interval=30&begin_date=20261230&range=48&application=slack-tide.org"
 }
