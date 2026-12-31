@@ -1,80 +1,71 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 155,
-   "seconds": 4.24
+   "rows": 153,
+   "seconds": 4.95
   },
   "viva-fall-river": {
-   "rows": 200,
-   "seconds": 15.86
-  },
-  "dnrt": {
-   "rows": 17,
-   "seconds": 4.06
+   "rows": 198,
+   "seconds": 11.65
   },
   "zeiterion": {
    "rows": 21,
-   "seconds": 0.27
+   "seconds": 0.28
   },
   "buzzards-bay-coalition": {
    "rows": 1,
-   "seconds": 5.11
-  },
-  "aha-next-aha": {
-   "rows": 0,
-   "seconds": 2.78
+   "seconds": 7.02
   },
   "cisco-live-music": {
    "rows": 1,
-   "seconds": 0.28
+   "seconds": 0.21
   },
   "south-coast-places-for-people": {
    "rows": 0,
-   "seconds": 0.38
+   "seconds": 0.37
   },
   "south-coast-girls-walk": {
    "rows": 0,
-   "seconds": 0.53
+   "seconds": 0.62
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.46
+   "seconds": 0.53
   },
   "sakonnet-vineyard": {
    "rows": 8,
-   "seconds": 0.21
+   "seconds": 0.84
   },
   "standing-new-bedford": {
-   "rows": 61,
+   "rows": 63,
    "seconds": 0.0
   }
  },
- "errors": {},
- "primary_rows": 112,
+ "errors": {
+  "dnrt": "JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 11 (char 12)",
+  "aha-next-aha": "ValueError: no listings found at https://ahanewbedford.org/next-aha/; the selectors are probably stale"
+ },
+ "primary_rows": 97,
  "dropped": {},
- "series": 55,
+ "series": 38,
  "approval": {
-  "approved": 47,
-  "pending": 8
+  "approved": 35,
+  "pending": 3
  },
  "by_town": {
   "New Bedford": 30,
-  "Dartmouth": 16,
   "Wareham": 1,
-  "Little Compton": 7,
-  "Fall River": 1
+  "Little Compton": 7
  },
  "by_category": {
-  "Nightlife": 16,
-  "Seasonal": 3,
+  "Nightlife": 14,
+  "Seasonal": 1,
   "Arts": 20,
-  "Active": 10,
-  "Learn": 5,
-  "Community": 1
+  "Learn": 3
  },
  "by_cadence": {
   "weekly": 4,
-  "once": 45,
+  "once": 28,
   "monthly": 5,
   "weekends": 1
  },
@@ -88,10 +79,10 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 355,
+  "check_total": 351,
   "check_matched": 17,
-  "check_missed_rows": 338,
-  "check_missed_series": 68,
+  "check_missed_rows": 334,
+  "check_missed_series": 67,
   "check_missed": [
    {
     "title": "Weekend Brunch",
@@ -102,10 +93,10 @@
    },
    {
     "title": "COME JOIN THE CHORUS! Greater New Bedford Choral Society Open Rehearsals Begin September 9th, 2026",
-    "venue": "First Unitarian Church in New Bedford - Parish Hall",
+    "venue": "The First Unitarian Church in New Bedford",
     "town": "New Bedford",
-    "first_start": "2026-12-30T18:30:00-05:00",
-    "rows": 16
+    "first_start": "2027-01-06T18:30:00-05:00",
+    "rows": 15
    },
    {
     "title": "Figure Drawing Open Studio",
@@ -132,7 +123,7 @@
     "title": "Kids eat FREE on Wednesdays",
     "venue": "Primo on Water Street",
     "town": "Fall River",
-    "first_start": "2026-12-30T07:00:00-05:00",
+    "first_start": "2027-01-06T07:00:00-05:00",
     "rows": 13
    },
    {
@@ -154,13 +145,6 @@
     "venue": "The Vault Performing Arts Center & Pub",
     "town": "New Bedford",
     "first_start": "2026-12-31T18:30:00-05:00",
-    "rows": 13
-   },
-   {
-    "title": "Musical Bingo (weekly)",
-    "venue": "The Liberal Club",
-    "town": "Fall River",
-    "first_start": "2026-12-30T19:00:00-05:00",
     "rows": 13
    },
    {
@@ -207,16 +191,9 @@
    },
    {
     "title": "Thursday Night Trivia",
-    "venue": "Saint James Irish Pub",
+    "venue": "St James Irish Pub",
     "town": "Fall River",
     "first_start": "2026-12-31T20:00:00-05:00",
-    "rows": 13
-   },
-   {
-    "title": "Wing Wednesday!!",
-    "venue": "Saint James Irish Pub",
-    "town": "Fall River",
-    "first_start": "2026-12-30T18:00:00-05:00",
     "rows": 13
    },
    {
@@ -225,6 +202,20 @@
     "town": "Fall River",
     "first_start": "2026-12-31T18:00:00-05:00",
     "rows": 13
+   },
+   {
+    "title": "Musical Bingo (weekly)",
+    "venue": "The Liberal Club",
+    "town": "Fall River",
+    "first_start": "2027-01-06T19:00:00-05:00",
+    "rows": 12
+   },
+   {
+    "title": "Wing Wednesday!!",
+    "venue": "St James Irish Pub",
+    "town": "Fall River",
+    "first_start": "2027-01-06T18:00:00-05:00",
+    "rows": 12
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
@@ -277,7 +268,7 @@
    },
    {
     "title": "Octave Avenue Open Mic",
-    "venue": "First Unitarian Church in New Bedford - Parish Hall",
+    "venue": "The First Unitarian Church in New Bedford",
     "town": "New Bedford",
     "first_start": "2027-01-03T15:30:00-05:00",
     "rows": 3
@@ -472,13 +463,6 @@
     "rows": 1
    },
    {
-    "title": "Online Estate Auction from a New Bedford Home (bidding ends Jan 7)",
-    "venue": "Online",
-    "town": "New Bedford",
-    "first_start": "2026-12-30T09:00:00-05:00",
-    "rows": 1
-   },
-   {
     "title": "Paint Your Favorite Face: Guided Portrait Painting",
     "venue": "New Bedford Art Museum",
     "town": "New Bedford",
@@ -575,9 +559,9 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 87,
-  "primary_only_series": 31,
+  "primary_only_count": 88,
+  "primary_only_series": 30,
   "coverage_ratio": 0.048
  },
- "tide_error": "HTTPError: 400 Client Error: Bad Request for url: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8447636&product=predictions&datum=MLLW&units=english&time_zone=lst_ldt&format=json&interval=30&begin_date=20261230&range=48&application=slack-tide.org"
+ "tide_error": null
 }
