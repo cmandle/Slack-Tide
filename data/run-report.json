@@ -1,71 +1,80 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 154,
-   "seconds": 4.8
+   "rows": 151,
+   "seconds": 6.46
   },
   "viva-fall-river": {
-   "rows": 200,
-   "seconds": 14.75
+   "rows": 197,
+   "seconds": 10.51
+  },
+  "dnrt": {
+   "rows": 18,
+   "seconds": 4.02
   },
   "zeiterion": {
    "rows": 21,
-   "seconds": 0.23
+   "seconds": 0.31
   },
   "buzzards-bay-coalition": {
    "rows": 1,
-   "seconds": 4.33
+   "seconds": 4.51
+  },
+  "aha-next-aha": {
+   "rows": 0,
+   "seconds": 2.66
   },
   "cisco-live-music": {
    "rows": 1,
-   "seconds": 0.06
+   "seconds": 0.24
   },
   "south-coast-places-for-people": {
    "rows": 0,
-   "seconds": 0.21
+   "seconds": 0.41
   },
   "south-coast-girls-walk": {
    "rows": 0,
-   "seconds": 0.35
+   "seconds": 0.59
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.07
+   "seconds": 0.38
   },
   "sakonnet-vineyard": {
    "rows": 8,
-   "seconds": 0.47
+   "seconds": 0.25
   },
   "standing-new-bedford": {
-   "rows": 63,
+   "rows": 62,
    "seconds": 0.0
   }
  },
- "errors": {
-  "dnrt": "JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 11 (char 12)",
-  "aha-next-aha": "ValueError: no listings found at https://ahanewbedford.org/next-aha/; the selectors are probably stale"
- },
- "primary_rows": 97,
+ "errors": {},
+ "primary_rows": 114,
  "dropped": {},
- "series": 38,
+ "series": 56,
  "approval": {
-  "approved": 35,
-  "pending": 3
+  "approved": 50,
+  "pending": 6
  },
  "by_town": {
   "New Bedford": 30,
+  "Dartmouth": 17,
   "Wareham": 1,
-  "Little Compton": 7
+  "Little Compton": 7,
+  "Fall River": 1
  },
  "by_category": {
-  "Nightlife": 14,
-  "Seasonal": 1,
+  "Nightlife": 16,
+  "Seasonal": 3,
   "Arts": 20,
-  "Learn": 3
+  "Active": 10,
+  "Learn": 5,
+  "Community": 2
  },
  "by_cadence": {
   "weekly": 4,
-  "once": 28,
+  "once": 46,
   "monthly": 5,
   "weekends": 1
  },
@@ -79,10 +88,10 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 354,
+  "check_total": 348,
   "check_matched": 17,
-  "check_missed_rows": 337,
-  "check_missed_series": 67,
+  "check_missed_rows": 331,
+  "check_missed_series": 65,
   "check_missed": [
    {
     "title": "Weekend Brunch",
@@ -141,13 +150,6 @@
     "rows": 13
    },
    {
-    "title": "Musical Bingo",
-    "venue": "The Vault Performing Arts Center & Pub",
-    "town": "New Bedford",
-    "first_start": "2026-12-31T18:30:00-05:00",
-    "rows": 13
-   },
-   {
     "title": "Musical Bingo (weekly)",
     "venue": "The Liberal Club",
     "town": "Fall River",
@@ -197,25 +199,32 @@
     "rows": 13
    },
    {
-    "title": "Thursday Night Trivia",
-    "venue": "St James Irish Pub",
-    "town": "Fall River",
-    "first_start": "2026-12-31T20:00:00-05:00",
-    "rows": 13
-   },
-   {
     "title": "Wing Wednesday!!",
-    "venue": "St James Irish Pub",
+    "venue": "Saint James Irish Pub",
     "town": "Fall River",
     "first_start": "2027-01-06T18:00:00-05:00",
     "rows": 13
    },
    {
+    "title": "Musical Bingo",
+    "venue": "The Vault Performing Arts Center & Pub",
+    "town": "New Bedford",
+    "first_start": "2027-01-07T18:30:00-05:00",
+    "rows": 12
+   },
+   {
+    "title": "Thursday Night Trivia",
+    "venue": "Saint James Irish Pub",
+    "town": "Fall River",
+    "first_start": "2027-01-07T20:00:00-05:00",
+    "rows": 12
+   },
+   {
     "title": "Zach Guillette Thursdays",
     "venue": "Canned Heat Craft Beer Co.",
     "town": "Fall River",
-    "first_start": "2026-12-31T18:00:00-05:00",
-    "rows": 13
+    "first_start": "2027-01-07T18:00:00-05:00",
+    "rows": 12
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
@@ -229,13 +238,6 @@
     "venue": "New Bedford Art Museum",
     "town": "New Bedford",
     "first_start": "2027-01-05T17:30:00-05:00",
-    "rows": 4
-   },
-   {
-    "title": "Silent Book Club",
-    "venue": "Once Upon a Bookstore",
-    "town": "Fall River",
-    "first_start": "2026-12-31T18:30:00-05:00",
     "rows": 4
    },
    {
@@ -285,6 +287,13 @@
     "venue": "Fort Taber Community Center",
     "town": "New Bedford",
     "first_start": "2027-01-15T19:00:00-05:00",
+    "rows": 3
+   },
+   {
+    "title": "Silent Book Club",
+    "venue": "Once Upon a Bookstore",
+    "town": "Fall River",
+    "first_start": "2027-01-28T18:30:00-05:00",
     "rows": 3
    },
    {
@@ -341,13 +350,6 @@
     "venue": "Coastal Bubbles + Wine Bar",
     "town": "New Bedford",
     "first_start": "2027-02-07T13:00:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "City Celebrates New Year's Eve",
-    "venue": "Downtown New Bedford",
-    "town": "New Bedford",
-    "first_start": "2026-12-31T17:00:00-05:00",
     "rows": 1
    },
    {
@@ -439,13 +441,6 @@
     "venue": "Bethel A.M.E. Church of Fall River",
     "town": "Fall River",
     "first_start": "2027-01-18T11:30:00-05:00",
-    "rows": 1
-   },
-   {
-    "title": "Midnight in Paris at Coastal Bubbles + Wine Bar",
-    "venue": "Coastal Bubbles + Wine Bar",
-    "town": "New Bedford",
-    "first_start": "2026-12-31T17:00:00-05:00",
     "rows": 1
    },
    {
@@ -560,8 +555,8 @@
    "New Bedford"
   ],
   "primary_only_count": 88,
-  "primary_only_series": 30,
-  "coverage_ratio": 0.048
+  "primary_only_series": 31,
+  "coverage_ratio": 0.049
  },
  "tide_error": null
 }

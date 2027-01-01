@@ -1,34 +1,34 @@
 {
- "generated_at": "2027-01-01T02:46:14.516995+00:00",
- "pending_count": 3,
- "soon_count": 0,
- "approved_count": 35,
+ "generated_at": "2027-01-01T16:23:34.862650+00:00",
+ "pending_count": 6,
+ "soon_count": 1,
+ "approved_count": 50,
  "rejected_count": 0,
  "series": [
   {
-   "id": "b16f20bec005",
-   "title": "Fantasy Floral Collage Workshop",
-   "venue": "Catherine Carter Art School",
-   "town": "New Bedford",
-   "category": "Learn",
-   "source_id": "hatch-street-studios",
-   "url": "https://www.hatchstreetstudios.com/events/fantasy-floral-collage-workshop",
-   "cost": "",
-   "first_start": "2027-01-10T14:00:00-05:00",
-   "last_start": "2027-01-10T14:00:00-05:00",
+   "id": "22745e72c92b",
+   "title": "Pop-up Women's Walk",
+   "venue": "Parsons Reserve",
+   "town": "Dartmouth",
+   "category": "Active",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/womens-walk/",
+   "cost": "Free",
+   "first_start": "2027-01-04T09:00:00-05:00",
+   "last_start": "2027-01-04T09:00:00-05:00",
    "count": 1,
    "cadence": "once",
    "weekday": null,
    "occurrences": [
     {
-     "start": "2027-01-10T14:00:00-05:00",
-     "end": "2027-01-10T17:00:00-05:00",
+     "start": "2027-01-04T09:00:00-05:00",
+     "end": "2027-01-04T10:00:00-05:00",
      "all_day": false
     }
    ],
-   "summary": "Enjoy a playful collage experience! We will work with watercolor paints, gel medium, colored markers and stretched canvas to illustrate unique flower arrangements that can be as realistic or fantastical as you choose. Adults of all levels of experience are welcome. Tuition is $75 for the three-hour ",
+   "summary": "Join us for a fun pop-up walk at Parsons Reserve. This walk is led by volunteer Kathryn Gollub. Women's walks are typically held rain or shine, but please check our website and social media before the walk for any weather related cancellations. Please meet us at the Town Landing at 50 Horseneck Road",
    "categories": [
-    "Learn"
+    "Active"
    ],
    "approval": "pending",
    "decided_by": "",
@@ -36,33 +36,33 @@
    "original": {},
    "edited_by": "",
    "edited_on": "",
-   "next_start": "2027-01-10T14:00:00-05:00",
-   "soon": false
+   "next_start": "2027-01-04T09:00:00-05:00",
+   "soon": true
   },
   {
-   "id": "4c7e4e23d4b9",
-   "title": "Bluejay in Colored Pencil Workshop",
-   "venue": "Catherine Carter Art School, 210",
-   "town": "New Bedford",
-   "category": "Learn",
-   "source_id": "hatch-street-studios",
-   "url": "https://www.hatchstreetstudios.com/events/bluejay-in-colored-pencil-workshop",
-   "cost": "",
-   "first_start": "2027-02-07T14:00:00-05:00",
-   "last_start": "2027-02-07T14:00:00-05:00",
+   "id": "74f46667c0d1",
+   "title": "DATE CHANGE - Pop-up Women's Walk",
+   "venue": "Ridge Hill Reserve",
+   "town": "Dartmouth",
+   "category": "Active",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/pop-up-womens-walk/",
+   "cost": "Free",
+   "first_start": "2027-01-15T09:00:00-05:00",
+   "last_start": "2027-01-15T09:00:00-05:00",
    "count": 1,
    "cadence": "once",
    "weekday": null,
    "occurrences": [
     {
-     "start": "2027-02-07T14:00:00-05:00",
-     "end": "2027-02-07T17:00:00-05:00",
+     "start": "2027-01-15T09:00:00-05:00",
+     "end": "2027-01-15T10:00:00-05:00",
      "all_day": false
     }
    ],
-   "summary": "Do you love Nature and drawing? Join Catherine for a colored pencil workshop, where we will practice layering techniques to capture the textures in this beautiful drawing of a bluejay perched in a pine tree. Adults of all levels of experience are welcome. Tuition is $85 for the three-hour workshop, ",
+   "summary": "Join us for a fun pop-up walk at Ridge Hill Reserve Reserve. This walk is led by volunteer Kathryn Gollub. Women's walks are typically held rain or shine, but please check our website and social media before the walk for any weather related cancellations. We don't have an official address, but we ar",
    "categories": [
-    "Learn"
+    "Active"
    ],
    "approval": "pending",
    "decided_by": "",
@@ -70,31 +70,31 @@
    "original": {},
    "edited_by": "",
    "edited_on": "",
-   "next_start": "2027-02-07T14:00:00-05:00",
+   "next_start": "2027-01-15T09:00:00-05:00",
    "soon": false
   },
   {
-   "id": "b6ac9dcc6a5a",
-   "title": "Valentines Day Brunch",
-   "venue": "Cisco Brewers Kitchen & Bar",
-   "town": "New Bedford",
+   "id": "539f20f14322",
+   "title": "Woodcocks & Wine - Members Only!",
+   "venue": "DNRT Center @ Helfand Farm",
+   "town": "Dartmouth",
    "category": "Nightlife",
-   "source_id": "cisco-live-music",
-   "url": "https://www.ciscokitchenbar.com/live-music/",
-   "cost": "",
-   "first_start": "2027-02-14T18:00:00-05:00",
-   "last_start": "2027-02-14T18:00:00-05:00",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/woodcocks-wine-members-only/",
+   "cost": "Free",
+   "first_start": "2027-03-05T17:00:00-05:00",
+   "last_start": "2027-03-05T17:00:00-05:00",
    "count": 1,
    "cadence": "once",
    "weekday": null,
    "occurrences": [
     {
-     "start": "2027-02-14T18:00:00-05:00",
-     "end": null,
+     "start": "2027-03-05T17:00:00-05:00",
+     "end": "2027-03-05T19:00:00-05:00",
      "all_day": false
     }
    ],
-   "summary": "",
+   "summary": "Join us at Helfand Farm for a fun members only event! We'll start off the evening indoors with a presentation about the American Woodcock, while guests enjoy a glass of wine. After the presentation, we'll head to the fields outside in hopes of viewing the unique mating ritual of these special birds.",
    "categories": [
     "Nightlife"
    ],
@@ -104,7 +104,109 @@
    "original": {},
    "edited_by": "",
    "edited_on": "",
-   "next_start": "2027-02-14T18:00:00-05:00",
+   "next_start": "2027-03-05T17:00:00-05:00",
+   "soon": false
+  },
+  {
+   "id": "055c347e6c07",
+   "title": "Seal Walk",
+   "venue": "Meet at Salter's Point",
+   "town": "Dartmouth",
+   "category": "Active",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/seal-walk/",
+   "cost": "Free",
+   "first_start": "2027-03-20T12:00:00-04:00",
+   "last_start": "2027-03-20T12:00:00-04:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-03-20T12:00:00-04:00",
+     "end": "2027-03-20T14:00:00-04:00",
+     "all_day": false
+    }
+   ],
+   "summary": "Join DNRT and Jamie Bogart from the Lloyd Center as we walk from Salter's Point to Mishaum Point in hopes of catching seals basking in the sun on the rocks off shore. This walk takes place primarily on pavement and is approximately 3 miles. Registration opens February 20.",
+   "categories": [
+    "Active"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-03-20T12:00:00-04:00",
+   "soon": false
+  },
+  {
+   "id": "ffe22edabe82",
+   "title": "Vernal Pool Walk",
+   "venue": "Parsons Reserve",
+   "town": "Dartmouth",
+   "category": "Active",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/vernal-pool-walk/",
+   "cost": "Free",
+   "first_start": "2027-03-27T10:00:00-04:00",
+   "last_start": "2027-03-27T10:00:00-04:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-03-27T10:00:00-04:00",
+     "end": "2027-03-27T12:00:00-04:00",
+     "all_day": false
+    }
+   ],
+   "summary": "There is more to Parsons Reserve than just daffodils! Join Linda Vanderveer for an exciting look into the large vernal pool at Parsons Reserve. This time of year we can expect to find frog and salamander egg masses and other creatures like fairy shrimp. Registration opens on February 27.",
+   "categories": [
+    "Active"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-03-27T10:00:00-04:00",
+   "soon": false
+  },
+  {
+   "id": "d147548eea2e",
+   "title": "Upcycled Book Craft",
+   "venue": "DNRT Center @ Helfand Farm",
+   "town": "Dartmouth",
+   "category": "Community",
+   "source_id": "dnrt",
+   "url": "https://dnrt.org/event/upcycled-book-craft/",
+   "cost": "$20",
+   "first_start": "2027-03-31T18:00:00-04:00",
+   "last_start": "2027-03-31T18:00:00-04:00",
+   "count": 1,
+   "cadence": "once",
+   "weekday": null,
+   "occurrences": [
+    {
+     "start": "2027-03-31T18:00:00-04:00",
+     "end": "2027-03-31T19:30:00-04:00",
+     "all_day": false
+    }
+   ],
+   "summary": "We love reusing and upcycling things here at DNRT! Join us as we make little woodland creatures out of old books. All supplies provided. Led by volunteer Leslie Haaland. $20 per person. Registration opens February 28.",
+   "categories": [
+    "Community"
+   ],
+   "approval": "pending",
+   "decided_by": "",
+   "edits": {},
+   "original": {},
+   "edited_by": "",
+   "edited_on": "",
+   "next_start": "2027-03-31T18:00:00-04:00",
    "soon": false
   }
  ]
