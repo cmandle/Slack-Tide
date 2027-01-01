@@ -978,3 +978,25 @@
   venue: "North Dartmouth Public Library"
   edits:
     description: "Join DNRT and the Dartmouth Historical Society for this illustrated talk by Jane Hennedy as she provides a crystal-clear look into a process that was once commonplace for people in past centuries. The program includes examples from regional collections on food preservation methods used prior to ice"
+- id: "b16f20bec005"
+  status: approved
+  by: "cmandle015@gmail.com"
+  date: "2027-01-01"
+  title: "Fantasy Floral Collage Workshop"
+  venue: "Catherine Carter Art School"
+  edits:
+    description: "Enjoy a playful collage experience! We will work with watercolor paints, gel medium, colored markers and stretched canvas to illustrate unique flower arrangements that can be as realistic or fantastical as you choose. Adults of all levels of experience are welcome. Tuition is $75 for the three-hour"
+- id: "4c7e4e23d4b9"
+  status: approved
+  by: "cmandle015@gmail.com"
+  date: "2027-01-01"
+  title: "Bluejay in Colored Pencil Workshop"
+  venue: "Catherine Carter Art School, 210"
+  edits:
+    description: "Do you love Nature and drawing? Join Catherine for a colored pencil workshop, where we will practice layering techniques to capture the textures in this beautiful drawing of a bluejay perched in a pine tree. Adults of all levels of experience are welcome. Tuition is $85 for the three-hour workshop,"
+- id: "b6ac9dcc6a5a"
+  status: approved
+  by: "cmandle015@gmail.com"
+  date: "2027-01-01"
+  title: "Valentines Day Brunch"
+  venue: "Cisco Brewers Kitchen & Bar"
