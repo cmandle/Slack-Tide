@@ -1,40 +1,40 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 153,
-   "seconds": 4.95
+   "rows": 154,
+   "seconds": 4.8
   },
   "viva-fall-river": {
-   "rows": 198,
-   "seconds": 11.65
+   "rows": 200,
+   "seconds": 14.75
   },
   "zeiterion": {
    "rows": 21,
-   "seconds": 0.28
+   "seconds": 0.23
   },
   "buzzards-bay-coalition": {
    "rows": 1,
-   "seconds": 7.02
+   "seconds": 4.33
   },
   "cisco-live-music": {
    "rows": 1,
-   "seconds": 0.21
+   "seconds": 0.06
   },
   "south-coast-places-for-people": {
    "rows": 0,
-   "seconds": 0.37
+   "seconds": 0.21
   },
   "south-coast-girls-walk": {
    "rows": 0,
-   "seconds": 0.62
+   "seconds": 0.35
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.53
+   "seconds": 0.07
   },
   "sakonnet-vineyard": {
    "rows": 8,
-   "seconds": 0.84
+   "seconds": 0.47
   },
   "standing-new-bedford": {
    "rows": 63,
@@ -79,9 +79,9 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 351,
+  "check_total": 354,
   "check_matched": 17,
-  "check_missed_rows": 334,
+  "check_missed_rows": 337,
   "check_missed_series": 67,
   "check_missed": [
    {
@@ -96,7 +96,7 @@
     "venue": "The First Unitarian Church in New Bedford",
     "town": "New Bedford",
     "first_start": "2027-01-06T18:30:00-05:00",
-    "rows": 15
+    "rows": 16
    },
    {
     "title": "Figure Drawing Open Studio",
@@ -145,6 +145,13 @@
     "venue": "The Vault Performing Arts Center & Pub",
     "town": "New Bedford",
     "first_start": "2026-12-31T18:30:00-05:00",
+    "rows": 13
+   },
+   {
+    "title": "Musical Bingo (weekly)",
+    "venue": "The Liberal Club",
+    "town": "Fall River",
+    "first_start": "2027-01-06T19:00:00-05:00",
     "rows": 13
    },
    {
@@ -197,25 +204,18 @@
     "rows": 13
    },
    {
+    "title": "Wing Wednesday!!",
+    "venue": "St James Irish Pub",
+    "town": "Fall River",
+    "first_start": "2027-01-06T18:00:00-05:00",
+    "rows": 13
+   },
+   {
     "title": "Zach Guillette Thursdays",
     "venue": "Canned Heat Craft Beer Co.",
     "town": "Fall River",
     "first_start": "2026-12-31T18:00:00-05:00",
     "rows": 13
-   },
-   {
-    "title": "Musical Bingo (weekly)",
-    "venue": "The Liberal Club",
-    "town": "Fall River",
-    "first_start": "2027-01-06T19:00:00-05:00",
-    "rows": 12
-   },
-   {
-    "title": "Wing Wednesday!!",
-    "venue": "St James Irish Pub",
-    "town": "Fall River",
-    "first_start": "2027-01-06T18:00:00-05:00",
-    "rows": 12
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
