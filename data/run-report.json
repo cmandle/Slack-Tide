@@ -1,80 +1,70 @@
 {
  "sources": {
   "explore-new-bedford": {
-   "rows": 151,
-   "seconds": 5.7
+   "rows": 152,
+   "seconds": 5.24
   },
   "viva-fall-river": {
-   "rows": 197,
-   "seconds": 10.53
-  },
-  "dnrt": {
-   "rows": 18,
-   "seconds": 0.13
+   "rows": 201,
+   "seconds": 15.38
   },
   "zeiterion": {
    "rows": 21,
-   "seconds": 0.33
+   "seconds": 0.27
   },
   "buzzards-bay-coalition": {
    "rows": 1,
-   "seconds": 8.46
-  },
-  "aha-next-aha": {
-   "rows": 0,
-   "seconds": 11.15
+   "seconds": 8.13
   },
   "cisco-live-music": {
    "rows": 1,
-   "seconds": 0.11
+   "seconds": 0.18
   },
   "south-coast-places-for-people": {
    "rows": 0,
-   "seconds": 0.38
+   "seconds": 0.15
   },
   "south-coast-girls-walk": {
    "rows": 0,
-   "seconds": 0.27
+   "seconds": 0.63
   },
   "hatch-street-studios": {
    "rows": 3,
-   "seconds": 0.12
+   "seconds": 0.3
   },
   "sakonnet-vineyard": {
    "rows": 8,
-   "seconds": 0.6
+   "seconds": 0.41
   },
   "standing-new-bedford": {
    "rows": 62,
    "seconds": 0.0
   }
  },
- "errors": {},
- "primary_rows": 114,
+ "errors": {
+  "dnrt": "JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 11 (char 12)",
+  "aha-next-aha": "ValueError: no listings found at https://ahanewbedford.org/next-aha/; the selectors are probably stale"
+ },
+ "primary_rows": 96,
  "dropped": {},
- "series": 56,
+ "series": 38,
  "approval": {
-  "approved": 50,
-  "pending": 6
+  "approved": 38
  },
  "by_town": {
   "New Bedford": 30,
-  "Dartmouth": 17,
   "Wareham": 1,
-  "Little Compton": 7,
-  "Fall River": 1
+  "Little Compton": 7
  },
  "by_category": {
-  "Nightlife": 16,
-  "Seasonal": 3,
+  "Nightlife": 14,
+  "Seasonal": 1,
   "Arts": 20,
-  "Active": 10,
-  "Learn": 5,
-  "Community": 2
+  "Learn": 3
  },
  "by_cadence": {
   "weekly": 4,
-  "once": 46,
+  "once": 28,
   "monthly": 5,
   "weekends": 1
  },
@@ -88,10 +78,10 @@
   "passes": false
  },
  "reconcile": {
-  "check_total": 348,
+  "check_total": 353,
   "check_matched": 17,
-  "check_missed_rows": 331,
-  "check_missed_series": 65,
+  "check_missed_rows": 336,
+  "check_missed_series": 66,
   "check_missed": [
    {
     "title": "Weekend Brunch",
@@ -150,6 +140,13 @@
     "rows": 13
    },
    {
+    "title": "Musical Bingo",
+    "venue": "The Vault Performing Arts Center & Pub",
+    "town": "New Bedford",
+    "first_start": "2027-01-07T18:30:00-05:00",
+    "rows": 13
+   },
+   {
     "title": "Musical Bingo (weekly)",
     "venue": "The Liberal Club",
     "town": "Fall River",
@@ -199,6 +196,13 @@
     "rows": 13
    },
    {
+    "title": "Thursday Night Trivia",
+    "venue": "Saint James Irish Pub",
+    "town": "Fall River",
+    "first_start": "2027-01-07T20:00:00-05:00",
+    "rows": 13
+   },
+   {
     "title": "Wing Wednesday!!",
     "venue": "Saint James Irish Pub",
     "town": "Fall River",
@@ -206,25 +210,11 @@
     "rows": 13
    },
    {
-    "title": "Musical Bingo",
-    "venue": "The Vault Performing Arts Center & Pub",
-    "town": "New Bedford",
-    "first_start": "2027-01-07T18:30:00-05:00",
-    "rows": 12
-   },
-   {
-    "title": "Thursday Night Trivia",
-    "venue": "Saint James Irish Pub",
-    "town": "Fall River",
-    "first_start": "2027-01-07T20:00:00-05:00",
-    "rows": 12
-   },
-   {
     "title": "Zach Guillette Thursdays",
     "venue": "Canned Heat Craft Beer Co.",
     "town": "Fall River",
     "first_start": "2027-01-07T18:00:00-05:00",
-    "rows": 12
+    "rows": 13
    },
    {
     "title": "Planetarium Show: Moons Worlds of Mystery",
@@ -238,6 +228,13 @@
     "venue": "New Bedford Art Museum",
     "town": "New Bedford",
     "first_start": "2027-01-05T17:30:00-05:00",
+    "rows": 4
+   },
+   {
+    "title": "Open Mic Night",
+    "venue": "The Belmont Club",
+    "town": "Fall River",
+    "first_start": "2027-01-07T19:00:00-05:00",
     "rows": 4
    },
    {
@@ -273,13 +270,6 @@
     "venue": "The First Unitarian Church in New Bedford",
     "town": "New Bedford",
     "first_start": "2027-01-03T15:30:00-05:00",
-    "rows": 3
-   },
-   {
-    "title": "Open Mic Night",
-    "venue": "The Belmont Club",
-    "town": "Fall River",
-    "first_start": "2027-01-07T19:00:00-05:00",
     "rows": 3
    },
    {
@@ -399,6 +389,13 @@
     "venue": "New Bedford Whaling National Historical Park",
     "town": "New Bedford",
     "first_start": "2027-01-08T15:00:00-05:00",
+    "rows": 1
+   },
+   {
+    "title": "Jason Carter Band",
+    "venue": "Narrows Center for the Arts",
+    "town": "Fall River",
+    "first_start": "2027-04-01T20:00:00-04:00",
     "rows": 1
    },
    {
@@ -554,9 +551,9 @@
    "Fall River",
    "New Bedford"
   ],
-  "primary_only_count": 88,
-  "primary_only_series": 31,
-  "coverage_ratio": 0.049
+  "primary_only_count": 87,
+  "primary_only_series": 30,
+  "coverage_ratio": 0.048
  },
  "tide_error": null
 }
